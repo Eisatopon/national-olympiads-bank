@@ -7,7 +7,12 @@
 <meta name="description" content="A searchable archive of national, regional and international mathematical olympiad problems (IMO, EGMO, Balkan MO, APMO, Baltic Way, MEMO, Iberoamerican MO and more) and of national olympiads from Greece, Albania, Argentina, Armenia, Australia, Austria, Bangladesh, Belarus, Belgium, Bosnia and Herzegovina, Brazil, Bulgaria, Chile, China, Azerbaijan, Singapore, the UK, Canada, Colombia, Costa Rica, Croatia, Cuba, Cyprus, the Czech Republic and Slovakia, Ecuador, Estonia, Finland, France, Georgia, Germany, Honduras, Hong Kong, Hungary, Iceland, Ireland, India, Indonesia, Iran, Israel, Italy, Japan, Kazakhstan, Kosovo, Latvia, Kyrgyzstan, Lithuania, Malaysia, Mexico, Moldova, Mongolia, Montenegro, Morocco, Myanmar, the Netherlands, New Zealand, North Macedonia, Norway, Pakistan, Paraguay, Peru, the Philippines, Poland, Portugal, Puerto Rico, Romania, Russia, Saudi Arabia, Serbia, Slovenia, South Africa, South Korea, Spain, Sweden, Switzerland, Taiwan, Thailand, Turkey, Ukraine, Uruguay, the USA, the USSR, Uzbekistan, Venezuela and Vietnam. Build a printable problem set.">
 <meta name="theme-color" content="#0f2a44">
 <link rel="icon" type="image/png" href="assets/eisatopon-logo.png">
-<link rel="apple-touch-icon" href="assets/eisatopon-logo.png">
+<link rel="apple-touch-icon" href="assets/app/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pythagoras">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="canonical" href="https://pythagoras.eisatopon.gr/">
 <!-- Link previews (Facebook, X, LinkedIn, Reddit, Viber, WhatsApp) -->
 <meta property="og:type" content="website">
@@ -4537,6 +4542,8 @@ try {
 } catch (e) { /* no paint timing: the timer below starts the page */ }
 setTimeout(start, document.hidden ? 0 : 1000);
 })();
+// installable app: register the service worker after the page has loaded (sw.js)
+if ('serviceWorker' in navigator && location.protocol === 'https:') addEventListener('load', () => setTimeout(() => navigator.serviceWorker.register('sw.js').catch(() => {}), 3000));
 </script>
 </body>
 </html>
