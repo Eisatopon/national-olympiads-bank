@@ -16,4 +16,4 @@ The problems themselves remain the work and property of their authors and organi
 
 ## Support
 
-This is a free project. If you find it useful, you can support it at [ko-fi.com/olympiadproblems](https://ko-fi.com/olympiadproblems).
+This is a free project. If you find it useful, you can support it at [ko-fi.com/olympiadproblems](https://ko-fi.com/olympiadproblems) or sponsor it on GitHub at [github.com/sponsors/Eisatopon](https://github.com/sponsors/Eisatopon).
