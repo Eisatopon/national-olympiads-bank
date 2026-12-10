@@ -2489,6 +2489,18 @@ function gridEntries(list) {
 }
 
 /* A country with a single competition is shown by the country's name; the competition is in the tooltip and the results title. */
+// Full competition name for the grid tooltips (owner, 10 Dec 2026): COUNTRIES `full`, else the data file's
+// "competition" (manifest `name`), else the short row name.
+const fullName = c => c.full || (manifest && manifest.files && c.file && (manifest.files[c.file] || {}).name) || c.name;
+const fullTitle = c => esc(fullName(c));
+// The grid may be drawn before the manifest arrives: refresh the row tooltips once it is in.
+function refreshRowTitles() {
+    document.querySelectorAll('.rl[data-rl]').forEach(b => { const c = CBY[b.dataset.rl]; if (c) b.title = fullName(c); });
+    document.querySelectorAll('.rl[data-cg]').forEach(b => {
+        const t = [...document.querySelectorAll(`[data-sub="${b.dataset.cg}"] .rl[data-rl]`)].map(x => CBY[x.dataset.rl]).filter(Boolean).map(fullName);
+        if (t.length) b.title = t.join(' · ');
+    });
+}
 const countryLabel = c => state.tab !== 'national' ? c.name : c.parts ? c.country
     : c.name.replace(/\s+(?:TST|SMT|All-Union|Republican Final|Final V|OMB MAXI|IMONST 2 \(Senior\)|OMAPA \(Level 3\))$/, '').replace(' and Herzegovina', ' & Herzegovina');
 
@@ -2522,20 +2534,20 @@ function buildMatrix() {
         entries.forEach(e => {
             if (e.members.length === 1) {
                 const c = e.members[0];
-                html += `<div class="mx-row" data-region="${rk}"${open ? '' : ' hidden data-lazy'}><button type="button" class="rl" data-rl="${c.key}" tabindex="-1" aria-label="${c.name}, all years" title="${c.name}"><span class="flag" aria-hidden="true">${c.flag}</span><span class="nm">${countryLabel(c)}</span>${infoBtn(e)}</button>`;
+                html += `<div class="mx-row" data-region="${rk}"${open ? '' : ' hidden data-lazy'}><button type="button" class="rl" data-rl="${c.key}" tabindex="-1" aria-label="${c.name}, all years" title="${fullTitle(c)}"><span class="flag" aria-hidden="true">${c.flag}</span><span class="nm">${countryLabel(c)}</span>${infoBtn(e)}</button>`;
                 if (open) html += rowCells(c);
                 html += '</div>';
                 return;
             }
             entriesById.set(e.id, e);
             const ex = openCountries.has(e.id);
-            html += `<div class="mx-row mx-cg" data-region="${rk}" data-cg-row="${e.id}"${open ? '' : ' hidden data-lazy'}><button type="button" class="rl cg" data-cg="${e.id}" tabindex="-1" aria-expanded="${ex}" aria-label="${e.name}: ${e.members.length} competitions" title="${e.members.map(c => c.name).join(' · ')}"><span class="flag" aria-hidden="true">${e.flag}</span><span class="nm">${e.name}</span>${infoBtn(e)}<span class="cn" aria-hidden="true">${e.members.length}</span><span class="car" aria-hidden="true">&#9656;</span></button>`;
+            html += `<div class="mx-row mx-cg" data-region="${rk}" data-cg-row="${e.id}"${open ? '' : ' hidden data-lazy'}><button type="button" class="rl cg" data-cg="${e.id}" tabindex="-1" aria-expanded="${ex}" aria-label="${e.name}: ${e.members.length} competitions" title="${e.members.map(fullTitle).join(' · ')}"><span class="flag" aria-hidden="true">${e.flag}</span><span class="nm">${e.name}</span>${infoBtn(e)}<span class="cn" aria-hidden="true">${e.members.length}</span><span class="car" aria-hidden="true">&#9656;</span></button>`;
             if (open) html += groupCells(e);
             html += '</div>';
             e.members.forEach(c => {
                 entryOf[c.key] = e;
                 (c.parts || []).forEach(k => { entryOf[k] = e; });
-                html += `<div class="mx-row sub" data-region="${rk}" data-sub="${e.id}" data-lazy${open && ex ? '' : ' hidden'}><button type="button" class="rl" data-rl="${c.key}" tabindex="-1" aria-label="${c.name}, all years" title="${c.name}"><span class="nm">${e.sub(c)}</span></button></div>`;
+                html += `<div class="mx-row sub" data-region="${rk}" data-sub="${e.id}" data-lazy${open && ex ? '' : ' hidden'}><button type="button" class="rl" data-rl="${c.key}" tabindex="-1" aria-label="${c.name}, all years" title="${fullTitle(c)}"><span class="nm">${e.sub(c)}</span></button></div>`;
             });
         });
     });
@@ -4493,6 +4505,7 @@ async function init() {
         paintTab();
         renderTabs();
         syncMatrix();
+        refreshRowTitles();
     }).catch(() => { manifest = null; });
     collectionMetadataReady = getJson('./metadata/runtime/collections.json' + META_V).then(data => {
         if (data.schema_version !== 1 || !data.collections) throw new Error('Invalid metadata');
