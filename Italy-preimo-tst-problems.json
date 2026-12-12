@@ -860,6 +860,41 @@
           "problem": "A rational number $r>1$ and two distinct points $R,N$ on a line are given. Stefano plays a solitaire game. Initially a red counter is at $R$ and a black counter is at $N$. At each move, he chooses an integer $k$, which need not be positive, and one counter to move while the other stays fixed. If the chosen counter is at $X$ and the other is at $Y$, he moves the chosen counter to the point $X'$ on the line satisfying:\n\n• $X,X'$ are on the same side of $Y$;\n\n• $YX'=r^k\\cdot YX$.\n\nHis goal is to place the red counter at $N$. Determine all values of $r$ for which he can achieve this in at most $2022$ moves."
         }
       ]
+    },
+    {
+      "year": 2023,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "For every integer $k\\ge 2$, find the smallest integer $n\\ge k+1$ such that:\n\nthere exists a set $S$ comprising $n$ distinct real numbers such that every element $s\\in S$ can be written as the sum of $k$ elements of $S$, distinct from $s$ and one another."
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "A positive integer is seasoned if there exist three distinct positive divisors of it whose sum is $2022$.\nFind the smallest seasoned positive integer."
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Find all integers $n\\ge 3$ for which there exist $n$ points on the plane, no three of which lie on the same line, that can be numbered from $1$ to $n$ in two different ways such that:\n\nfor every triplet of distinct indices $1\\le i<j<k\\le n$, the triangle with vertices $ijk$ following the first numbering has the same orientation as the triangle with vertices $ijk$ following the second, with the sole exception of the triplet $\\{i,j,k\\}=\\{1,2,3\\}$."
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Let $a>1$ and $d>1$ be two coprime integers. Let $x_1,x_2,\\ldots,x_n,\\ldots$ be the sequence such that $x_1=1$ and\n$$x_{k+1}=\\begin{cases}x_k+d & \\text{if } a \\text{ does not divide } x_k,\\\\ x_k/a & \\text{if } a \\text{ divides } x_k\\end{cases}$$\nfor every $k\\ge 1$.\nFind the greatest positive integer $n$ such that $a^n$ divides at least one term of the sequence, i.e. there exists at least one index $k\\ge 1$ such that $x_k$ is divisible by $a^n$."
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Let $ABCD$ be a circumscribed quadrilateral, i.e. a convex quadrilateral whose sides are all tangent to a single circle. Let $X$ be the point of intersection of the diagonals $AC$ and $BD$. Let $I_1$, $I_2$, $I_3$, $I_4$ be the incenters of triangles $CXD$, $BXC$, $AXB$, $DXA$, respectively.\nThe circumcircle of triangle $CI_1I_2$ intersects $CB$ once more in $P$ and $CD$ in $Q$. The circumcircle of triangle $AI_3I_4$ intersects $AB$ once more in $M$ and $AD$ in $N$.\nShow that\n$$AM+CQ=AN+CP.$$"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "(a) Let $\\mathcal{F}_+$ be the set of functions $f:[0,+\\infty)\\to[0,+\\infty)$ such that\n$$f(x+f(y))=f(x)+f(y)$$\nfor every pair of real numbers $x\\ge 0$ and $y\\ge 0$.\nFind all rational numbers $q$ such that for every function $f\\in\\mathcal{F}_+$ there exists at least one real number $z\\ge 0$ such that $f(z)=qz$.\n(b) Now let $\\mathcal{F}$ be the set of functions $f:\\mathbb{R}\\to\\mathbb{R}$ that satisfy the functional equation for every pair of real numbers $x$ and $y$.\nFind all rational numbers $q$ such that for every function $f\\in\\mathcal{F}$ there exists at least one real number $z$ such that $f(z)=qz$."
+        }
+      ]
     }
   ]
 }
