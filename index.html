@@ -1401,7 +1401,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
    ========================================================== */
 const BASE = 'https://raw.githubusercontent.com/Eisatopon/national-olympiads-bank/main/';
 // Bump on every data change so browsers never mix old and new files.
-const DATA_VERSION = '20261216-lang-param';
+const DATA_VERSION = '20261216-lang-param-visit';
 const FIRST = 1894, LAST = 2027;
 const REGIONS = [['europe', 'Europe'], ['asia', 'Asia'], ['americas', 'Americas'], ['africa', 'Africa'], ['oceania', 'Oceania'], ['world', 'World'], ['other', 'Other']];
 const REGION_OF = {
@@ -2581,7 +2581,10 @@ function showSoon(open) {
     if (!open) $$('#mxTabs [data-tab]').forEach(b => b.setAttribute('aria-selected', String(b.dataset.tab === state.tab)));
 }
 // Bilingual records (problem_el, or problem_orig + orig_lang): EN / original-language switch, remembered per visitor ('el' = show the original).
+// urlLang: a ?lang= of the opening link; it holds only while that row stays open and is never saved (owner, 16 Dec 2026).
+let urlLang = null;
 function setLang(l) {
+    urlLang = null;
     document.body.classList.toggle('lang-el', l === 'el');
     try { localStorage.setItem('nob-lang', l); } catch (e) {}
 }
@@ -4022,11 +4025,17 @@ function viewQuery() {
     if (state.day !== 'all') p.set('d', state.day);
     if (state.topic !== 'all') p.set('t', state.topic);
     if (state.q.trim()) p.set('q', state.q.trim());
+    if (urlLang && urlLang.c && state.country === urlLang.c) p.set('lang', urlLang.lang);
     return p.toString();
 }
 let urlReady = false;
 function syncUrl() {
     if (!urlReady) return;
+    if (urlLang && (!urlLang.c || state.country !== urlLang.c)) {  // another row: back to the visitor's own choice
+        urlLang = null;
+        let saved = null; try { saved = localStorage.getItem('nob-lang'); } catch (e) {}
+        document.body.classList.toggle('lang-el', saved === 'el');
+    }
     const qs = viewQuery();
     const url = location.pathname + (qs ? '?' + qs : '') + location.hash;
     if (url !== location.pathname + location.search + location.hash) history.replaceState(null, '', url);
@@ -4498,7 +4507,7 @@ function centerPick() {
 
 async function init() {
     try { if (localStorage.getItem('nob-lang') === 'el') document.body.classList.add('lang-el'); } catch (e) {}
-    { const l = new URLSearchParams(location.search).get('lang'); if (l === 'el' || l === 'en') setLang(l); }  // ?lang=el opens bilingual rows in the original (e.g. ?c=grpan&lang=el from eisatopon.gr)
+    { const q = new URLSearchParams(location.search), l = q.get('lang'); if (l === 'el' || l === 'en') { urlLang = { lang: l, c: q.get('c') }; document.body.classList.toggle('lang-el', l === 'el'); } }  // ?c=grpan&lang=el (eisatopon.gr): this visit and row only, not saved
     { const y = $('#yr'); if (y) y.textContent = new Date().getFullYear(); }
 
     // Start every metadata request at once and draw the grid without waiting for them.
