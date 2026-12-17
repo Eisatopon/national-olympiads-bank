@@ -174,6 +174,35 @@
           "problem": "Let $S$ be a set of $2025$ distinct integers. A subset $T\\subseteq S$ is progression-free if it contains no three elements in arithmetic progression. Prove that $S$ has a progression-free subset of size at least (i) $37$, and (ii) $119$."
         }
       ]
+    },
+    {
+      "year": 2026,
+      "problems": [
+        {
+          "number": 1,
+          "problem": "Lara and Lily have identical rooms, each containing $n$ lights labeled from $1$ to $n$, where $n \\ge 3$. Lara turns on an arbitrary subset of her lights, which may include turning on none or all of them. Lily turns on exactly $k$ lights that are all consecutively labeled, where $k$ is an integer chosen such that $3 \\le k \\le n$. The ratio of the number of possible light configurations in Lara's room to the number of possible configurations in Lily's room, expressed in its simplest form, is $X : Y$. Find all pairs $(X, Y)$ for which there exist at least two distinct values of $n$ that result in this exact ratio."
+        },
+        {
+          "number": 2,
+          "problem": "A frog starts at the number $1$ on the number line. Its jumps are numbered $1, 2, 3, \\ldots$, and on its $k$-th jump it moves exactly $k$ units, either to the left or to the right. The frog is not allowed to land on any multiples of $3$, including $0$ and negative multiples of $3$.\n\n(a) Show that if the frog's $k$-th jump is to the left, then $k$ is a multiple of $3$. In other words, jumps $1, 2, 4, 5, 7, 8, \\ldots$ are always to the right.\n\n(b) Show that the frog can land on $2026$.\n\n(c) Prove that the frog can never land on $8$."
+        },
+        {
+          "number": 3,
+          "problem": "Let $ABC$ be an isosceles triangle such that $AB = AC$. Define a point $X$ to be the intersection between the angle bisector of $\\angle B$ and the angle bisector of $\\angle C$, point $Y$ to be the intersection between the angle bisector of $\\angle B$ and the perpendicular bisector of $AB$, and point $Z$ to be the intersection between the angle bisector of $\\angle C$ and the perpendicular bisector of $AC$. Prove that the triangle $ABC$ and the triangle $XYZ$ both share the same circumcenter."
+        },
+        {
+          "number": 4,
+          "problem": "Let $n \\ge 5$ be a positive integer. Prove that every positive integer not exceeding $n^2 - n$ can be expressed as the difference of two positive divisors of $n!$.\n\n(Note: $n! = 1 \\times 2 \\times 3 \\times \\cdots \\times n$.)"
+        },
+        {
+          "number": 5,
+          "problem": "Let $n \\ge 2$ be an integer. On an $n \\times n$ chessboard there are some assassins. Each assassin faces exactly one of north, east, south or west, parallel to the sides of the chessboard. If an assassin faces another assassin, then that other assassin is targeted. A board is called peaceful if no assassin is targeted. Determine, in terms of $n$, the maximum possible number of assassins on a peaceful board."
+        },
+        {
+          "number": 6,
+          "problem": "On the first line of a whiteboard, Jia Herng writes some positive integers. On the second line, he copies the first line but replaces each number with its nearest multiple of $10$. If a number is equally close to two multiples of $10$, he rounds upward. On the third line, he copies the first line and replaces every number with its nearest multiple of $100$. He continues this process for $100$ lines in total. On line $i$, each number from the first line is replaced by its nearest multiple of $10^{i-1}$, rounding upward whenever the number is equally close to two such multiples. For each $i$, Jia Herng calculates the sum of all numbers on line $i$, and finds that all $100$ sums are equal. Suppose that the sum of the last digits of all numbers on the first line is $20260$.\n\nFind the minimum possible sum of all digits of all numbers on the first line."
+        }
+      ]
     }
   ]
 }

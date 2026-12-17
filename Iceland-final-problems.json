@@ -435,6 +435,59 @@
           "problem": "Fix an integer $k>0$. Find all functions $f\\colon\\mathbb{Z}_+\\to\\mathbb{Z}_+$ such that for all $n>0$ $$f(f(n))=n+k.$$"
         }
       ]
+    },
+    {
+      "year": 2026,
+      "problems": [
+        {
+          "number": 1,
+          "problem": "We call a number palindromic if it is the same when read backwards in the decimal system. For example, $13531$ is palindromic but $12322$ is not. It is given that $x$ is a four-digit palindromic number and that $x + 852$ is a five-digit palindromic number. What is $x$?",
+          "problem_orig": "Við köllum tölu samhverfa ef hún er eins þegar hún er lesin afturábak í tugakerfi. Til dæmis er $13531$ samhverf en $12322$ er það ekki. Gefið er að $x$ sé fjögurra stafa samhverf tala og að $x + 852$ er fimm stafa samhverf tala. Hvað er $x$?",
+          "orig_lang": "is"
+        },
+        {
+          "number": 2,
+          "problem": "You start with a (finite) list $L$ of numbers. You replace this list $L$ with a new list that counts how often each number appeared in $L$. For example if a number appeared thrice in $L$ the new list contains a three. If $L = [7, 1, 1, 1, 4, 5, 4]$ then the new list is $[1, 1, 2, 3]$. Then we replace the new list with a newer one in the same way, repeatedly. Prove that the list eventually converges to containing just a single copy of the number $1$.",
+          "problem_orig": "Þú byrjar með (endanlegan) lista $L$ af tölum. Við skiptum þessum lista $L$ út fyrir nýjan lista sem gefur til kynna hversu oft hver tala kom fyrir í $L$. Til dæmis ef tala kemur þrisvar fyrir í $L$ mun nýji listinn innihalda þrist sem samsvarar þeim tölum. Til dæmis ef $L = [7, 1, 1, 1, 4, 5, 4]$ er nýji listinn $[1, 1, 2, 3]$. Svo skiptum við út nýja listanum fyrir enn annan lista með sama hætti, og svo framvegis. Sannið að á endanum verði listinn einfaldlega eitt eintak af tölunni $1$.",
+          "orig_lang": "is"
+        },
+        {
+          "number": 3,
+          "problem": "Gísli really likes the hot tub he has out in the countryside. There are three faucets for it, one red, one green and one blue. The flow rate and temperature of each faucet is fixed.\n\n1. If the red and green faucets are turned on it takes $70$ minutes to fill the tub with $41\\,^\\circ\\mathrm{C}$ water.\n2. If the red and blue faucets are turned on it takes $42$ minutes to fill the tub with $35\\,^\\circ\\mathrm{C}$ water.\n3. If the green and blue faucets are turned on it takes $35$ minutes to fill the tub with $39\\,^\\circ\\mathrm{C}$ water.\n\nIf we turned on all the faucets at once, what would the resulting water temperature in the hot tub be once it is full? (Note: If one liter of $20\\,^\\circ\\mathrm{C}$ water is mixed with two liters of $29\\,^\\circ\\mathrm{C}$ water you get three liters of $26\\,^\\circ\\mathrm{C}$ water.)",
+          "problem_orig": "Gísli hefur unun af heita pottinum í sveitinni sinni. Þar eru þrír kranar í litunum rauður, grænn og blár. Rennsli og hitastig hvers krana er fast.\n\n1. Ef skrúfað er frá rauða og græna krananum tekur $70$ mín að fylla pottinn af $41\\,^\\circ\\mathrm{C}$ vatni.\n2. Ef skrúfað er frá rauða og bláa krananum tekur $42$ mín að fylla pottinn af $35\\,^\\circ\\mathrm{C}$ vatni.\n3. Ef skrúfað er frá græna og bláa krananum tekur $35$ mín að fylla pottinn af $39\\,^\\circ\\mathrm{C}$ vatni.\n\nHvað væri hitastig pottsins í gráðum ef hann skrúfar frá öllum krönunum samtímis? (Ath: Ef einum lítra af $20\\,^\\circ\\mathrm{C}$ vatni er blandað við tvo lítra af $29\\,^\\circ\\mathrm{C}$ vatni þá fæst þrír lítrar af $26\\,^\\circ\\mathrm{C}$ vatni.)",
+          "orig_lang": "is"
+        },
+        {
+          "number": 4,
+          "problem": "A right-angled triangle with positive integer side lengths has circumference $1000$. What could its side lengths be?",
+          "problem_orig": "Rétthyrndur þríhyrningur með jákvæðar heiltöluhliðarlengdir hefur ummál $1000$. Hverjar eru mögulegu hliðarlengdir hans?",
+          "orig_lang": "is"
+        },
+        {
+          "number": 5,
+          "problem": "Magnea, Mía and Friðfinnur sit in a circle. A positive integer has been written on each of their foreheads, so they each see the other numbers but not their own. They are told that the sum of two of those numbers equals the third. Magnea is asked what her number is and she answers she does not know. Mía is asked the same, same answer. Friðfinnur is asked, same answer. Finally Magnea is asked again what her number is and answers $65$. What are the numbers on their foreheads? They all know the numbers are positive integers. They are all incredibly smart and know that the others are incredibly smart.",
+          "problem_orig": "Magnea, Mía og Friðfinnur sitja í hring. Það er búið að tússa jákvæða heiltölu á enni allra þeirra, svo þau sjá öll tölur hinna tveggja en ekki eigin tölu. Þeim er sagt að summa tveggja talnanna er jöfn þeirri þriðju. Magnea er spurð hver tala sín er, en svarar að hún viti ekki. Mía er spurð hver tala sín er, en svarar að hún viti ekki. Friðfinnur er spurður hver tala hans er, en svarar að hann viti ekki. Loks er Magnea spurð aftur og segir að tala sín er $65$. Hverjar eru tölurnar á ennum þeirra?",
+          "orig_lang": "is"
+        },
+        {
+          "number": 6,
+          "problem": "Let $p$ be a prime and $S$ be the set of integers from $0$ to $p - 1$. We repeatedly replace the set $S$ with the set\n$$\\{x \\cdot x \\pmod{p} \\mid x \\in S\\}$$\nuntil $S$ stops changing. At the end of this process, what is the size of $S$?",
+          "problem_orig": "Lát $p$ vera frumtölu og $S$ vera mengi heiltalna frá $0$ til $p - 1$. Við skiptum menginu $S$ endurtekið út fyrir mengið\n$$\\{x \\cdot x \\pmod{p} \\mid x \\in S\\}$$\nþar til $S$ hættir að breytast. Í lok þessa ferlis, hver er stærð $S$?",
+          "orig_lang": "is"
+        },
+        {
+          "number": 7,
+          "problem": "Let $\\Gamma$ be a circle and $P$ be some point outside that circle. Let the two tangents from $P$ to the circle $\\Gamma$ touch $\\Gamma$ at the points $A, B$. Show that the center of the inscribed circle of $ABP$ is on $\\Gamma$.",
+          "problem_orig": "Látum $\\Gamma$ vera hring, og $P$ vera einhvern punkt utan hringsins. Látum snertlana tvo við hringinn $\\Gamma$ gegnum punktinn $P$ snerta $\\Gamma$ í punktum $A$ og $B$. Sýnið að miðja innritaðs hrings í $ABP$ liggi á hringnum $\\Gamma$.",
+          "orig_lang": "is"
+        },
+        {
+          "number": 8,
+          "problem": "A hacker is hiding in one of $2^N$ servers, each of which is specified by $N$ bits. For example if $N = 5$ one server is specified with $01101$. To catch him, $K$ policemen connect to $K$ servers. Then the hacker and police alternate taking moves. They may choose to stay in place or move to a server with one bit different, for example one can move from $01101$ to $11101$. What does $K$ need to be at a minimum to ensure a policeman can be at the same server as the hacker after a finite amount of time? You may assume everyone employs the best strategy possible. Everyone knows where everyone is. All police move at once, but each policeman can choose individually whether they move or not.",
+          "problem_orig": "Ósvífinn hakkari er að fela sig í einum af $2^N$ vefþjónum, sem hver er tilgreindur með $N$ bitum. Til dæmis ef $N = 5$ er einn vefþjónninn gefinn með nafninu $01101$.\n\nTil að góma hann tengjast $K$ lögreglumenn við $K$ vefþjóna. Svo skiptast hakkarinn og lögreglumenn á að hreyfast. Þeir geta annað hvort staðið í stað eða fært sig á vefþjón sem hefur einn bita öðruvísi. Til dæmis má fara úr $01101$ í $11101$. Hvað $K$ að vera að lágmarki til að einhver lögreglumaður nái að vera á sama vefþjón og hakkarinn eftir endanlega langan tíma sama hvar hakkarinn og lögreglumennirnir byrja? Gerum ráð fyrir að allir beiti bestu mögulegu strategíu. Allir vita ávallt hvar allir aðrir eru.",
+          "orig_lang": "is"
+        }
+      ]
     }
   ]
 }
