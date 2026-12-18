@@ -1,6 +1,6 @@
 {
  "competition": "Miklós Schweitzer Memorial Competition",
- "problem_count": 475,
+ "problem_count": 486,
  "held_years": [
   1949,
   1950,
@@ -45,12 +45,13 @@
   2022,
   2023,
   2024,
-  2025
+  2025,
+  2026
  ],
  "source_archive": "https://real-eod.mtak.hu/14558/1/AkademiaiKiado_007070.pdf",
  "publication_basis": "Owner approved finishing the Undergraduate section with Schweitzer 1949-1961 on 2026-10-13; statements are transcribed from the English edition of the official historical volume.",
  "archive_checked_on": "2026-10-13",
- "archive_note": "Contests in Higher Mathematics, Hungary 1949-1961, In Memoriam Miklos Schweitzer (Akademiai Kiado, Budapest, 1968), Chapter 1. Year totals agree with the book's Chapter 2 table: 1949 8, 1950/I 10, 1950/II 9, 1951 17, 1952-1957 10 each, 1958 11, 1959-1961 10 each (145). 1950 had two separate rounds, stored as day 1 (First round) and day 2 (Second round). book_section is the book's solution-chapter mark. Footnotes (1949 P3 Polya-Szego reference, 1955 P6 Erdos Monthly reference) are omitted. From 1962 on, the 1962-1991 book (Springer, 1995) is not openly accessible; 1987 and 1995 onward come from the annual problem papers (Szeged archive of M. Maróti and the Bolyai Society), translated from Hungarian where no English paper exists. 1962-1986, 1988-1994 and 1996 are not yet available.",
+ "archive_note": "Contests in Higher Mathematics, Hungary 1949-1961, In Memoriam Miklos Schweitzer (Akademiai Kiado, Budapest, 1968), Chapter 1. Year totals agree with the book's Chapter 2 table: 1949 8, 1950/I 10, 1950/II 9, 1951 17, 1952-1957 10 each, 1958 11, 1959-1961 10 each (145). 1950 had two separate rounds, stored as day 1 (First round) and day 2 (Second round). book_section is the book's solution-chapter mark. Footnotes (1949 P3 Polya-Szego reference, 1955 P6 Erdos Monthly reference) are omitted. From 1962 on, the 1962-1991 book (Springer, 1995) is not openly accessible; 1987 and 1995 onward come from the annual problem papers (Szeged archive of M. Maróti and the Bolyai Society), translated from Hungarian where no English paper exists. 1962-1986, 1988-1994 and 1996 are not yet available. 2026: the Bolyai Society ran a \"problem-solving programme\" (22 Oct – 2 Nov 2026) instead of an official competition, because of AI; its problem paper (11 problems) is stored as 2026.",
  "years": [
   {
    "year": 1949,
@@ -10150,6 +10151,242 @@
      "verified_on": "2026-10-13",
      "source_document_sha256": "b3106463d0276a335b71f8e6f359d8fb6530e6e73d05e256cdbba269e7a61fc9",
      "statement_sha256": "d41278ccdd5f7c4c6447027177acac89dd6e35660ab6c8808b7040c69048f4c3",
+     "review_flags": []
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "problems": [
+    {
+     "number": 1,
+     "category": "Analysis",
+     "topics": [
+      "Analysis"
+     ],
+     "problem": "Let $A \\subseteq [0,1]$ be of full measure, that is, suppose that $[0,1] \\setminus A$ is a set of Lebesgue measure zero. Is it true that then there exist pairwise disjoint open intervals $I_1, I_2, \\ldots \\subseteq [0,1]$ such that the length of $I_n$ is $2^{-n}$ $(n = 1, 2, \\ldots)$ and both endpoints of every $I_n$ lie in $A$?",
+     "statement_format": "english_text_latex",
+     "source_language": "Hungarian",
+     "translated": true,
+     "statement_verified": true,
+     "text_transcription_verified": true,
+     "source_url": "https://www.bolyai.hu/files/Schweitzer_%202026_magyar.pdf",
+     "verification_pages": [
+      1
+     ],
+     "verified_on": "2026-12-18",
+     "source_document_sha256": "df11765bfdab8dc9a3e4db203eaafa6479a399c3fa6457fbba9b4ad721508edf",
+     "statement_sha256": "5cd9035a1effdab432024d4d6114035e8fa776ac6180aa07a703847f523b59d0",
+     "review_flags": []
+    },
+    {
+     "number": 2,
+     "category": "Algebra",
+     "topics": [
+      "Algebra"
+     ],
+     "problem": "Determine all quadruples of polynomials $a, b, c, d \\in \\mathbb{C}[x]$ for which $ab = cd$ holds and\n$$a^4 + b^4 + c^4 + d^4$$\nis the fourth power of a polynomial with complex coefficients.",
+     "statement_format": "english_text_latex",
+     "source_language": "Hungarian",
+     "translated": true,
+     "statement_verified": true,
+     "text_transcription_verified": true,
+     "source_url": "https://www.bolyai.hu/files/Schweitzer_%202026_magyar.pdf",
+     "verification_pages": [
+      1
+     ],
+     "verified_on": "2026-12-18",
+     "source_document_sha256": "df11765bfdab8dc9a3e4db203eaafa6479a399c3fa6457fbba9b4ad721508edf",
+     "statement_sha256": "8961422b186aca0a2a2370e7a5b5376d884d7710aa6cdbf035d37befdaad7a46",
+     "review_flags": []
+    },
+    {
+     "number": 3,
+     "category": "Combinatorics",
+     "topics": [
+      "Combinatorics"
+     ],
+     "problem": "We would like to assign to every element $\\gamma$ of $\\mathbb{Z}_2^d$ (that is, to every $0$–$1$ sequence of length $d$) a unit vector $v(\\gamma) \\in \\mathbb{R}^d$ such that for any two elements $\\gamma, \\gamma'$ that differ in exactly two coordinates, the vectors $v(\\gamma)$ and $v(\\gamma')$ are orthogonal. Show that if $d > 1$ is odd, then this cannot be done.",
+     "statement_format": "english_text_latex",
+     "source_language": "Hungarian",
+     "translated": true,
+     "statement_verified": true,
+     "text_transcription_verified": true,
+     "source_url": "https://www.bolyai.hu/files/Schweitzer_%202026_magyar.pdf",
+     "verification_pages": [
+      1
+     ],
+     "verified_on": "2026-12-18",
+     "source_document_sha256": "df11765bfdab8dc9a3e4db203eaafa6479a399c3fa6457fbba9b4ad721508edf",
+     "statement_sha256": "40977009588f5ec4c43865b10d1b6a6d5ab78c52dd928608d452199040c09f3d",
+     "review_flags": []
+    },
+    {
+     "number": 4,
+     "category": "Algebra",
+     "topics": [
+      "Algebra"
+     ],
+     "problem": "Does the alternating group $A_5$ have a nontrivial continuous action on the closed orientable surface of genus $9$?",
+     "statement_format": "english_text_latex",
+     "source_language": "Hungarian",
+     "translated": true,
+     "statement_verified": true,
+     "text_transcription_verified": true,
+     "source_url": "https://www.bolyai.hu/files/Schweitzer_%202026_magyar.pdf",
+     "verification_pages": [
+      1
+     ],
+     "verified_on": "2026-12-18",
+     "source_document_sha256": "df11765bfdab8dc9a3e4db203eaafa6479a399c3fa6457fbba9b4ad721508edf",
+     "statement_sha256": "7af68f09202d874aad129f00d52cc8b75ec66a9430e184d0d458cd899122b265",
+     "review_flags": []
+    },
+    {
+     "number": 5,
+     "category": "Analysis",
+     "topics": [
+      "Analysis"
+     ],
+     "problem": "Call a function $f\\colon [0,1] \\to [0,1]$ balanced if it is monotone increasing, $f(0) = 0$, and there exist $n \\ge 1$ and real numbers $0 = x_0 < x_1 < \\cdots < x_{n-1} < x_n = 1$ such that for every $1 \\le i \\le n$\n$$f\\left(\\frac{x_{i-1} + x_i}{2}\\right) \\ge x_i.$$\nDetermine the function $F\\colon [0,1] \\to [0,1]$ for which\n$$F(x) = \\inf\\{f(x) : f \\text{ balanced}\\}.$$",
+     "statement_format": "english_text_latex",
+     "source_language": "Hungarian",
+     "translated": true,
+     "statement_verified": true,
+     "text_transcription_verified": true,
+     "source_url": "https://www.bolyai.hu/files/Schweitzer_%202026_magyar.pdf",
+     "verification_pages": [
+      1
+     ],
+     "verified_on": "2026-12-18",
+     "source_document_sha256": "df11765bfdab8dc9a3e4db203eaafa6479a399c3fa6457fbba9b4ad721508edf",
+     "statement_sha256": "3fd8d007e90c89d6dba5d3fd5914120acaed294f3c3262bfc3f790c1d8394b6b",
+     "review_flags": []
+    },
+    {
+     "number": 6,
+     "category": "Combinatorics",
+     "topics": [
+      "Combinatorics"
+     ],
+     "problem": "Let $\\mathbb{T}_3$ denote the infinite $3$-regular tree, and let $E$ be its edge set. A connected edge set $A \\subseteq E$ is called branching if there is a vertex from which infinitely many different infinite paths start.\n\nFor a given $A \\subseteq E$, let $A_p$ denote the random edge set obtained from $A$ by deleting each of its edges independently with probability $p$.\n\na) Suppose that $A$ has a branching component. Is it true that for a suitable $p > 0$\n$$\\mathbb{P}\\big(A_p \\text{ has a branching component}\\big) > \\frac{1}{2}\\,?$$\n\nb) Suppose now that $A$ itself is a random edge set whose distribution is invariant under the automorphisms of $\\mathbb{T}_3$, and which has a branching component with probability $1$. Is it true in this case that for a suitable $p > 0$\n$$\\mathbb{P}\\big(A_p \\text{ has a branching component}\\big) > \\frac{1}{2}\\,?$$",
+     "statement_format": "english_text_latex",
+     "source_language": "Hungarian",
+     "translated": true,
+     "statement_verified": true,
+     "text_transcription_verified": true,
+     "source_url": "https://www.bolyai.hu/files/Schweitzer_%202026_magyar.pdf",
+     "verification_pages": [
+      1
+     ],
+     "verified_on": "2026-12-18",
+     "source_document_sha256": "df11765bfdab8dc9a3e4db203eaafa6479a399c3fa6457fbba9b4ad721508edf",
+     "statement_sha256": "f18eaa250541ee9e2ece82e99ef6b26c8f18d3f47361b2bc024ba61d9df03281",
+     "review_flags": []
+    },
+    {
+     "number": 7,
+     "category": "Algebra",
+     "topics": [
+      "Algebra"
+     ],
+     "problem": "Let $F$ be a field, $n \\ge 1$ an integer and $K \\subset (\\mathbb{Z}^{>0})^n$ a finite nonempty set. Consider the formal Laurent series in $n$ variables\n$$f = \\sum_{\\mathbf{j} \\in \\mathbb{Z}^n} \\lambda_{\\mathbf{j}} x^{\\mathbf{j}}, \\qquad \\lambda_{\\mathbf{j}} \\in F,$$\nwhere $x^{\\mathbf{j}} = x_1^{j_1} \\cdots x_n^{j_n}$. Let $R$ be the set of those Laurent series $f$ that satisfy the following condition: for every $M \\in \\mathbb{R}$ and $\\mathbf{k} \\in K$ there are only finitely many $\\mathbf{j} \\in \\mathbb{Z}^n$ for which $\\lambda_{\\mathbf{j}} \\ne 0$ and $\\mathbf{j} \\cdot \\mathbf{k} \\le M$, where $\\mathbf{j} \\cdot \\mathbf{k} = j_1k_1 + \\cdots + j_nk_n$ if $\\mathbf{j} = (j_1, \\ldots, j_n)$ and $\\mathbf{k} = (k_1, \\ldots, k_n)$. Prove that $R$ is a Noetherian ring with respect to the usual addition and multiplication.",
+     "statement_format": "english_text_latex",
+     "source_language": "Hungarian",
+     "translated": true,
+     "statement_verified": true,
+     "text_transcription_verified": true,
+     "source_url": "https://www.bolyai.hu/files/Schweitzer_%202026_magyar.pdf",
+     "verification_pages": [
+      1
+     ],
+     "verified_on": "2026-12-18",
+     "source_document_sha256": "df11765bfdab8dc9a3e4db203eaafa6479a399c3fa6457fbba9b4ad721508edf",
+     "statement_sha256": "afd2bc608ba62982216e803fd8bbcf52fee8f63a5301ffc36790967f93cdd2b2",
+     "review_flags": []
+    },
+    {
+     "number": 8,
+     "category": "Geometry",
+     "topics": [
+      "Geometry"
+     ],
+     "problem": "A coin standing at a point $x$ of a horizontal plane in space is a closed disc which lies above the horizontal plane, whose plane is vertical, and which meets the horizontal plane only at the point $x$. Is it possible to stand pairwise disjoint coins at every point of a horizontal plane?",
+     "statement_format": "english_text_latex",
+     "source_language": "Hungarian",
+     "translated": true,
+     "statement_verified": true,
+     "text_transcription_verified": true,
+     "source_url": "https://www.bolyai.hu/files/Schweitzer_%202026_magyar.pdf",
+     "verification_pages": [
+      1
+     ],
+     "verified_on": "2026-12-18",
+     "source_document_sha256": "df11765bfdab8dc9a3e4db203eaafa6479a399c3fa6457fbba9b4ad721508edf",
+     "statement_sha256": "35c0119c53e31c18336d27a502862e48ca4d4c320276c235b2c821ea05045c59",
+     "review_flags": []
+    },
+    {
+     "number": 9,
+     "category": "Analysis",
+     "topics": [
+      "Analysis"
+     ],
+     "problem": "The coefficients of a trigonometric polynomial $P(t) = a_0 + a_1 \\cos t + \\cdots + a_N \\cos Nt$ are the numbers $a_m$, and its number of terms is the number of nonzero coefficients. For a fixed real number $q > 1$, a sequence $N_1, \\ldots, N_n$ of natural numbers is called $q$-separated if $N_{k+1}/N_k \\ge q$ for every $1 \\le k \\le n-1$. For every $q > 1$, give numbers $c(q)$ and $n_0(q)$ such that for any natural number $n > n_0(q)$, if $b_1, \\ldots, b_n$ are real numbers of absolute value at most $1$ and $N_1, \\ldots, N_n$ is a $q$-separated sequence, then there exists a trigonometric polynomial $P(t)$ with at most $q^n$ terms such that $a_{N_k} = b_k$ for every $1 \\le k \\le n$, and moreover\n$$\\int_0^{2\\pi} |P(t)|\\, dt \\le c(q).$$",
+     "statement_format": "english_text_latex",
+     "source_language": "Hungarian",
+     "translated": true,
+     "statement_verified": true,
+     "text_transcription_verified": true,
+     "source_url": "https://www.bolyai.hu/files/Schweitzer_%202026_magyar.pdf",
+     "verification_pages": [
+      1
+     ],
+     "verified_on": "2026-12-18",
+     "source_document_sha256": "df11765bfdab8dc9a3e4db203eaafa6479a399c3fa6457fbba9b4ad721508edf",
+     "statement_sha256": "d539062881d56bed891f101c74dadefee77d9f4b35ac4b333595127bd39c6ab8",
+     "review_flags": []
+    },
+    {
+     "number": 10,
+     "category": "Combinatorics",
+     "topics": [
+      "Combinatorics"
+     ],
+     "problem": "A finite simple graph is called a graph built from triangles if it can be obtained by starting from the complete graph on two vertices and, in each step, either adding a new vertex joined to two earlier vertices that are adjacent to each other, or adding a new edge between two existing vertices. A graph is called nice if its vertices can be represented by pairwise distinct points of the plane so that the square of the distance between the points representing adjacent vertices is always an odd integer. Prove that a graph built from triangles is nice if and only if its vertices can be properly coloured with four colours.",
+     "statement_format": "english_text_latex",
+     "source_language": "Hungarian",
+     "translated": true,
+     "statement_verified": true,
+     "text_transcription_verified": true,
+     "source_url": "https://www.bolyai.hu/files/Schweitzer_%202026_magyar.pdf",
+     "verification_pages": [
+      2
+     ],
+     "verified_on": "2026-12-18",
+     "source_document_sha256": "df11765bfdab8dc9a3e4db203eaafa6479a399c3fa6457fbba9b4ad721508edf",
+     "statement_sha256": "a4601b371efa6ad6bb37cdc04a9dc89c89f921fcc5026727eba04e90157d919f",
+     "review_flags": []
+    },
+    {
+     "number": 11,
+     "category": "Combinatorics",
+     "topics": [
+      "Combinatorics"
+     ],
+     "problem": "Show that for all positive integers $k, \\ell$ there exists a positive integer $N$ with the following property. Let $G$ be a finite directed graph that contains $k$ pairwise edge-disjoint directed $s$–$t$ paths. A partition $(A, B)$ of the vertex set $V(G)$ is called a tight cut if $s \\in A$, $t \\in B$, and exactly $k$ edges go from $A$ to $B$. (There may also be edges going from $B$ to $A$.) A cut $(A, B)$ splits a directed cycle if the cycle has vertices both in $A$ and in $B$. Suppose that $G$ contains $N$ pairwise vertex-disjoint directed cycles, each of which is split by some tight cut. Then $\\ell$ of these cycles can be chosen and ordered as $C_1, \\ldots, C_\\ell$ so that for every index $1 \\le i \\le \\ell$ and every tight cut $(A, B)$ that splits the cycle $C_i$,\n$$V(C_j) \\subseteq A \\ (j < i), \\qquad V(C_j) \\subseteq B \\ (j > i).$$",
+     "statement_format": "english_text_latex",
+     "source_language": "Hungarian",
+     "translated": true,
+     "statement_verified": true,
+     "text_transcription_verified": true,
+     "source_url": "https://www.bolyai.hu/files/Schweitzer_%202026_magyar.pdf",
+     "verification_pages": [
+      2
+     ],
+     "verified_on": "2026-12-18",
+     "source_document_sha256": "df11765bfdab8dc9a3e4db203eaafa6479a399c3fa6457fbba9b4ad721508edf",
+     "statement_sha256": "d0d747a037fde6956924f36bc5d20700eacaec86e21e867f0abd40babb1da3d8",
      "review_flags": []
     }
    ]
