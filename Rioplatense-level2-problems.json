@@ -1,0 +1,1215 @@
+{
+  "competition": "Olimpíada Matemática Rioplatense (Rioplatense Mathematical Olympiad), Level 2",
+  "years": [
+    {
+      "year": 1997,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "Let $n$ be an integer, $n\\ge 2$. Each square of an $n\\times n$ board is colored white, yellow or green according to the following criteria:\n1. the squares in positions $(i,i)$ for $1\\le i\\le n$ are colored white;\n2. the squares in positions $(i,j)$ for $i\\ne j$ are colored yellow or green;\n3. for any $i,j,k$ such that the squares in positions $(i,j)$ and $(j,k)$ have the same color, the square in position $(i,k)$ also has that same color.\na) Show that there is a row with $n-1$ yellow squares.\nb) Show that different rows have different numbers of yellow squares.\nRemark: the square in position $(i,j)$ is the one in the $i$-th row and $j$-th column.",
+          "problem_orig": "Sea $n$ un entero, $n\\ge 2$. Cada uno de los cuadros de un tablero $n\\times n$ se colorea de blanco, amarillo o verde de acuerdo con los siguientes criterios:\n1. los cuadros en las posiciones $(i,i)$ para $1\\le i\\le n$ se colorean de blanco;\n2. los cuadros en las posiciones $(i,j)$ para $i\\ne j$ se colorean de amarillo o verde;\n3. para cualesquiera $i,j,k$ tales que los cuadros en las posiciones $(i,j)$ y $(j,k)$ son del mismo color, el cuadro en la posición $(i,k)$ también es de ese mismo color.\na) Muestre que existe una fila que posee $n-1$ cuadros amarillos.\nb) Muestre que filas distintas poseen cantidades distintas de cuadros amarillos.\nAclaración: el cuadro en la posición $(i,j)$ es el que está en la $i$-ésima fila y en la $j$-ésima columna.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Prove that there exists a unique nonempty set $S$ of integers with the following properties:\n1. If $998x+999y\\in S$ for some pair of integers $x,y$, then $998y+999x\\in S$.\n2. If $1\\le |c|\\le 998$, then $c\\notin S$.",
+          "problem_orig": "Demostrar que existe un único conjunto no vacío $S$ de enteros con las siguientes propiedades:\n1. Si $998x+999y\\in S$ para algún par de enteros $x,y$, entonces $998y+999x\\in S$.\n2. Si $1\\le |c|\\le 998$, entonces $c\\notin S$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Let $ABCD$ be a regular tetrahedron, and let $P$ and $Q$ be distinct points in the planes $BCD$ and $ACD$ respectively. Prove that there exists a triangle whose sides have lengths $AP$, $PQ$ and $QB$.",
+          "problem_orig": "Sea $ABCD$ un tetraedro regular, $P$ y $Q$ puntos distintos en los planos $BCD$ y $ACD$ respectivamente. Demostrar que existe un triángulo cuyos lados miden $AP$, $PQ$ y $QB$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Compute the sum\n$$\\sqrt{1+\\frac{1}{2^2}+\\frac{1}{3^2}}+\\sqrt{1+\\frac{1}{3^2}+\\frac{1}{4^2}}+\\cdots+\\sqrt{1+\\frac{1}{999^2}+\\frac{1}{1000^2}}.$$",
+          "problem_orig": "Calcular la suma\n$$\\sqrt{1+\\frac{1}{2^2}+\\frac{1}{3^2}}+\\sqrt{1+\\frac{1}{3^2}+\\frac{1}{4^2}}+\\cdots+\\sqrt{1+\\frac{1}{999^2}+\\frac{1}{1000^2}}.$$",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Let $S$ be an infinite set of points in the plane with the following property: if $A$, $B$, $C$ are distinct points of $S$, then the distance from $A$ to the line $BC$ is an integer.\nProve that all the points of $S$ lie on one line.",
+          "problem_orig": "Sea $S$ un conjunto infinito de puntos del plano con la siguiente propiedad: Si $A$, $B$, $C$ son puntos distintos de $S$, entonces la distancia desde $A$ hasta la recta $BC$ es un número entero.\nDemostrar que todos los puntos de $S$ están en una misma recta.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "Given an infinite sequence of digits $a_1,a_2,a_3,\\ldots,a_n,\\ldots$, infinitely many signs $\\uparrow$ are inserted into the sequence, and for each pair of consecutive signs $\\uparrow$ we consider the number formed by the digits lying between the two signs $\\uparrow$.\na) Let $\\mathbb{N}$ be the set of natural numbers. Prove that for any sets $A$ and $B$ such that $A\\cup B=\\mathbb{N}$ and $A\\cap B=\\emptyset$, it is always possible to insert the signs $\\uparrow$ so that the numbers thus obtained all belong to $A$ or all belong to $B$.\nb) Prove that for any sets $A$, $B$ and $C$ such that $A\\cup B\\cup C=\\mathbb{N}$, where $A\\cap B=\\emptyset$, $A\\cap C=\\emptyset$ and $B\\cap C=\\emptyset$, it is always possible to insert the signs $\\uparrow$ so that the numbers thus obtained all belong to $A$, or all belong to $B$, or all belong to $C$.\nRemark: there may be terms of the sequence to the left of the first sign $\\uparrow$. These are not between two signs $\\uparrow$.",
+          "problem_orig": "Dada una sucesión infinita de dígitos $a_1,a_2,a_3,\\ldots,a_n,\\ldots$, se intercalan infinitos signos $\\uparrow$ en la sucesión y para cada par de signos $\\uparrow$ consecutivos se considera el número formado por los dígitos comprendidos entre ambos signos $\\uparrow$.\na) Sea $\\mathbb{N}$ el conjunto de los números naturales. Demostrar que cualesquiera sean los conjuntos $A$ y $B$ tales que $A\\cup B=\\mathbb{N}$ y $A\\cap B=\\emptyset$, siempre es posible intercalar los signos $\\uparrow$ de tal manera que los números así obtenidos pertenezcan todos a $A$ o pertenezcan todos a $B$.\nb) Demostrar que cualesquiera sean los conjuntos $A$, $B$ y $C$ tales que $A\\cup B\\cup C=\\mathbb{N}$, donde $A\\cap B=\\emptyset$, $A\\cap C=\\emptyset$ y $B\\cap C=\\emptyset$, siempre es posible intercalar los signos $\\uparrow$ de tal manera que los números así obtenidos pertenezcan todos a $A$ o pertenezcan todos a $B$ o pertenezcan todos a $C$.\nAclaración: Puede haber términos de la sucesión a la izquierda del primer signo $\\uparrow$. Éstos no están comprendidos entre dos signos $\\uparrow$.",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 1998,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "To each positive integer $n$ a non-negative integer $f(n)$ is associated, so that the following conditions hold:\ni. $f(ab)=f(a)+f(b)$,\nii. $f(n)=0$ if $n$ is a prime greater than $10$, and\niii. $f(1)<f(243)<f(2)<10$.\nFind $f(1998)$, knowing that it is less than $10$.",
+          "problem_orig": "A cada número entero positivo $n$ se le asocia un entero no negativo $f(n)$, de modo que se cumplen las siguientes condiciones:\ni. $f(ab)=f(a)+f(b)$,\nii. $f(n)=0$, si $n$ es primo mayor que $10$ y\niii. $f(1)<f(243)<f(2)<10$.\nHalle $f(1998)$ sabiendo que es menor que $10$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "A man walks stepping on the sleepers (railway ties) of a railway track, covering a straight stretch of track $1$ km long. (Sleepers or ties are the wooden beams that support the rails of the track.) The characteristics of this stretch are:\ni. it begins and ends at sleepers,\nii. it contains exactly $2001$ sleepers, and\niii. the distance between two consecutive sleepers is variable and at most $60$ cm.\nIf at each step the man advances at most $80$ cm, determine the smallest number of steps needed to cover the whole stretch.\nJustify the answer and give an example of a distribution of sleepers for which, with that number of steps, the whole stretch is completed.\nIMPORTANT: Do not take into account the width of the sleepers or the length of the foot.",
+          "problem_orig": "Un hombre camina pisando los durmientes de la vía del ferrocarril, recorriendo un tramo rectilíneo de vía de $1$ km de longitud. (Los durmientes o traviesas son los maderos que soportan los rieles de la vía). Las características de este tramo son:\ni. empieza y finaliza en durmientes,\nii. contiene exactamente $2001$ durmientes y\niii. la distancia entre dos durmientes consecutivos es variable y no mayor que $60$ cm.\nSi en cada paso el hombre avanza no más de $80$ cm, determine el menor número de pasos para recorrer todo el tramo.\nJustifique la respuesta y dé un ejemplo con una distribución de durmientes para la cual, con dicho número de pasos, se complete todo el tramo.\nIMPORTANTE: No tome en consideración ni el ancho de los durmientes ni la longitud del pie.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Given a circle $C$, choose a diameter $AB$ and mark on it an arbitrary point $P$, different from $A$ and $B$. On one of the two arcs determined by the diameter $AB$, consider two points $M$ and $N$ such that $\\angle APM=\\angle BPN=60^\\circ$. Draw the segments $MP$ and $NP$ to obtain three curvilinear triangles $APM$, $MPN$ and $NPB$. (The sides of the curvilinear triangle $APM$ are the segments $AP$ and $PM$ and the arc $AM$.) In each triangle inscribe a circle.\nProve that the sum of the radii of the three circles constructed is less than or equal to the radius of $C$.",
+          "problem_orig": "Dada una circunferencia $C$ elija un diámetro $AB$ y marque en éste un punto $P$ arbitrario, distinto de $A$ y $B$. En uno de los dos arcos determinados por el diámetro $AB$, considere dos puntos $M$ y $N$ tales que $\\angle APM=\\angle BPN=60^\\circ$. Trace los segmentos $MP$ y $NP$ para obtener así tres triángulos curvilíneos $APM$, $MPN$ y $NPB$. (Los lados del triángulo curvilíneo $APM$ son los segmentos $AP$ y $PM$ y el arco $AM$). En cada triángulo inscriba una circunferencia.\nDemuestre que la suma de los radios de las tres circunferencias construidas es menor o igual que el radio de $C$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Let $ABCD$ be a square. In the half-plane determined by $AC$ that contains $B$, a point $P$ is chosen such that $\\angle APC=90^\\circ$ and $\\angle PAC>45^\\circ$. Let $Q$ be the intersection point of $PC$ with $AB$ and $H$ the foot of the altitude from $Q$ in triangle $AQC$. Prove that the points $P$, $H$ and $D$ are collinear.",
+          "problem_orig": "Sea $ABCD$ un cuadrado. En el semiplano determinado por $AC$ que contiene a $B$ se escoge un punto $P$ tal que $\\angle APC=90^\\circ$ y $\\angle PAC>45^\\circ$. Sean $Q$ el punto de corte de $PC$ con $AB$ y $H$ el pie de la altura correspondiente a $Q$ en el triángulo $AQC$. Demuestre que los puntos $P$, $H$ y $D$ están alineados.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Let $a$, $b$ and $c$ be positive real numbers such that\n$$a+b+c=1.$$\nProve that\n$$\\frac{a^7+b^7}{a^5+b^5}+\\frac{b^7+c^7}{b^5+c^5}+\\frac{c^7+a^7}{c^5+a^5}\\ge\\frac13.$$",
+          "problem_orig": "Sean $a$, $b$ y $c$ números reales positivos tales que:\n$$a+b+c=1.$$\nDemuestre que:\n$$\\frac{a^7+b^7}{a^5+b^5}+\\frac{b^7+c^7}{b^5+c^5}+\\frac{c^7+a^7}{c^5+a^5}\\ge\\frac13.$$",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "An $m\\times n$ board divided into square cells of size $1\\times 1$ has been completely covered with rectangular pieces of size $2\\times 1$, which do not overlap or stick out of the edges of the board.\nConsider the $2\\times 2$ squares formed by four cells of the board. A $2\\times 1$ piece is said to shade a ($2\\times 2$) square if it covers at least one of its four cells. The number of pieces shading each $2\\times 2$ square can be $2$, $3$ or $4$.\nProve that the number of squares shaded by exactly two pieces is greater than the number of squares shaded by four pieces.",
+          "problem_orig": "Un tablero de tamaño $m\\times n$ dividido en casillas cuadradas de tamaño $1\\times 1$ se ha cubierto completamente con piezas rectangulares de tamaño $2\\times 1$, que no se solapan ni sobresalen de los bordes del tablero.\nSe consideran los cuadrados de tamaño $2\\times 2$ formados por cuatro casillas del tablero. Se dice que una pieza de tamaño $2\\times 1$ sombrea un cuadrado (de tamaño $2\\times 2$) si cubre al menos una de sus cuatro casillas. El número de piezas que sombrean cada cuadrado $2\\times 2$ puede ser $2$, $3$ ó $4$.\nDemuestre que el número de cuadrados sombreados por, exactamente, dos piezas es mayor que el número de cuadrados sombreados por cuatro piezas.",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 1999,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "Consider two points $A$ and $B$ in the plane and a line $l$ such that $A$ and $B$ lie in the same half-plane determined by $l$. Let $C$ be such that $A$ and $C$ are symmetric with respect to the line $l$, $D$ the foot of the perpendicular from $B$ to $l$, and $s$ the perpendicular bisector of $BC$. The circle with diameter $BC$ meets $s$ at $E$ and $F$. Let $G$ and $H$ be the intersections of $l$ with the segments $CE$ and $CF$, respectively. Prove that the following relation between the angle measures holds:\n$$\\angle AGC=2\\angle BGE\\quad\\text{and}\\quad\\angle AHC=2\\angle BHF.$$",
+          "problem_orig": "Considere dos puntos $A$ y $B$ en el plano y $l$ una recta tal que $A$ y $B$ se encuentran en un mismo semiplano determinado por $l$. Sean $C$ tal que $A$ y $C$ son simétricos con respecto a la recta $l$, $D$ el pie de la perpendicular de $B$ a $l$, y $s$ la mediatriz de $BC$. La circunferencia de diámetro $BC$ intersecta a $s$ en $E$ y $F$. Sean $G$ y $H$ las intersecciones de $l$ con los segmentos $CE$ y $CF$, respectivamente. Demuestre que se cumple la siguiente relación entre las medidas de los ángulos:\n$$\\angle AGC=2\\angle BGE\\quad\\text{y}\\quad\\angle AHC=2\\angle BHF.$$",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Find all integers $n$, $n>1$, such that every prime divisor of $n^6-1$ is a divisor of $n^2-1$ or of $n^3-1$.",
+          "problem_orig": "Hallar todos los enteros $n$, $n>1$, tales que cada divisor primo de $n^6-1$ es divisor de $n^2-1$ o de $n^3-1$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "In a chess tournament each player faces each of the others exactly once, and receives $1$, $\\tfrac12$ or $0$ points for a win, a draw or a loss, respectively. We say that a chess tournament was logical if, once it is over, for every pair of participants $A$ and $B$ such that $A$ won the game against $B$, the final score of $A$ is greater than the final score of $B$. We define the result of a tournament as the sequence of final scores obtained by the participants, ordered from highest to lowest (there may be repeated scores).\nProve that the result of any tournament is also the result of some logical tournament.",
+          "problem_orig": "En un torneo de ajedrez cada jugador enfrenta exactamente una vez a cada uno de los restantes, y recibe $1$, $\\tfrac12$ o $0$ puntos por una victoria, un empate o una derrota, respectivamente. Diremos que un torneo de ajedrez fue lógico si, una vez finalizado, para cada pareja de participantes $A$ y $B$, tales que $A$ ganó el partido contra $B$, se verifica que el puntaje final de $A$ es mayor que el puntaje final de $B$. Definimos el resultado de un torneo como la sucesión de los puntajes finales obtenidos por cada uno de los participantes, ordenados de mayor a menor (pueden haber puntajes repetidos).\nDemuestre que el resultado de cualquier torneo es también el resultado de algún torneo lógico.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Each night three people from a group of $n$ people go out to dinner together. After a certain period of time it is observed that every pair of people has dined together exactly once. Prove that $n$ leaves a remainder of $1$ or $3$ when divided by $6$.",
+          "problem_orig": "Cada noche tres personas de un grupo de $n$ personas salen a cenar juntas. Después de cierto período de tiempo se observa que cada par de personas han cenado juntas exactamente una vez. Demuestre que $n$ deja un resto de $1$ o de $3$ al dividirlo por $6$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Let $ABC$ be a triangle and $D$, $E$ and $F$ points on the sides $BC$, $CA$ and $AB$, respectively. Let $D'$, $E'$ and $F'$ be the points symmetric to $D$, $E$ and $F$ with respect to the midpoints of $BC$, $CA$ and $AB$, respectively. Prove that if the triangle $DEF$ is congruent to the triangle $D'E'F'$ and the following angles are equal: $\\angle D=\\angle D'$, $\\angle E=\\angle E'$ and $\\angle F=\\angle F'$, then the triangle $DEF$ is similar to the triangle $ABC$.",
+          "problem_orig": "Sean $ABC$ un triángulo y $D$, $E$ y $F$ puntos sobre los lados $BC$, $CA$ y $AB$, respectivamente. Sean $D'$, $E'$ y $F'$ los puntos simétricos a $D$, $E$ y $F$ con respecto de los puntos medios de $BC$, $CA$ y $AB$, respectivamente. Demuestre que si el triángulo $DEF$ es congruente al triángulo $D'E'F'$ y los siguientes ángulos son iguales: $\\angle D=\\angle D'$, $\\angle E=\\angle E'$ y $\\angle F=\\angle F'$, entonces el triángulo $DEF$ es semejante al triángulo $ABC$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "A square of side $1$ is divided into two parts by a straight line. Then one of these two parts is divided into two parts by another straight line, leaving three pieces in total. Continuing in this way, at each step a piece is taken and divided in two by a straight line. After $1999$ such divisions, the square is divided into $2000$ pieces. Prove that among the $2000$ pieces there is at least one that can completely cover a square of side $1/2000$.",
+          "problem_orig": "Se divide un cuadrado de lado $1$ en dos partes, mediante una línea recta. Después, una de esas dos partes se divide en dos partes mediante otra línea recta, y quedan en total tres pedazos. Así siguiendo, en cada paso se toma un pedazo y se le divide en dos, mediante una línea recta. Después de $1999$ de estas divisiones, el cuadrado queda dividido en $2000$ pedazos. Demuestre que entre los $2000$ pedazos existe por lo menos uno que puede cubrir totalmente un cuadrado de lado $1/2000$.",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "Let $n>1$ be an integer. Compute the number of permutations $(p_1,p_2,\\ldots,p_n)$ of $(1,2,\\ldots,n)$ such that $p_{i+1}-p_i\\le 1$ for all $i$, $1\\le i\\le n-1$.",
+          "problem_orig": "Sea $n>1$ un entero. Calcular la cantidad de permutaciones $(p_1,p_2,\\ldots,p_n)$ de $(1,2,\\ldots,n)$ tales que $p_{i+1}-p_i\\le 1$ para todo $i$, $1\\le i\\le n-1$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Given a triangle $ABC$, let $D$ and $E$ be interior points of the sides $AB$ and $AC$ respectively, such that $B$, $D$, $E$ and $C$ are concyclic. Let $F$ be the intersection of the lines $BE$ and $CD$. The circumcircles of triangles $ADF$ and $BCD$ meet at $G$ and $D$.\nProve that the line $GE$ meets the segment $AF$ at its midpoint.",
+          "problem_orig": "Dado un triángulo $ABC$, sean $D$ y $E$ puntos interiores de los lados $AB$ y $AC$ respectivamente, tales que $B$, $D$, $E$ y $C$ son concíclicos. Sea $F$ la intersección de las rectas $BE$ y $CD$. Las circunferencias circunscriptas a los triángulos $ADF$ y $BCD$ se cortan en $G$ y en $D$.\nDemostrar que la recta $GE$ corta al segmento $AF$ en su punto medio.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Let $m\\ge 3$ be an integer. Compute the smallest positive integer $r$ with the property: in every partition of the set $\\{1,2,\\ldots,r\\}$ into two subsets, there is one of the subsets in which one can choose elements $a_1,a_2,\\ldots,a_m$ (possibly repeated) such that $a_1+a_2+\\cdots+a_{m-1}=a_m$.",
+          "problem_orig": "Sea $m\\ge 3$ un entero. Calcular el mínimo entero positivo $r$ con la propiedad: en cada partición del conjunto $\\{1,2,\\ldots,r\\}$ en dos subconjuntos, hay alguno de los subconjuntos en el cual se pueden elegir elementos $a_1,a_2,\\ldots,a_m$ (eventualmente repetidos) tales que $a_1+a_2+\\cdots+a_{m-1}=a_m$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Find all triples $(x,y,z)$ of positive integers such that\n$$1+2^x+3^y=z^3.$$",
+          "problem_orig": "Encontrar todas las ternas $(x,y,z)$ de enteros positivos tales que\n$$1+2^x+3^y=z^3.$$",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Consider a triangle $ABC$ with angles $A$ and $B$ acute. The bisectors of angles $A$ and $B$ meet $BC$ and $AC$ at $M$ and $N$ respectively. Let $P$ and $Q$ be points on side $AB$ such that $MP$ is perpendicular to $AB$ and $NQ$ is perpendicular to $AB$.\nKnowing that the angle $C\\ge 2\\cdot\\angle PCQ$, compute the measure of angle $C$.",
+          "problem_orig": "Se considera un triángulo $ABC$ con los ángulos $A$ y $B$ agudos. Las bisectrices de los ángulos $A$ y $B$ cortan a $BC$ y $AC$ en $M$ y $N$ respectivamente. Sean $P$ y $Q$ puntos del lado $AB$ tales que $MP$ es perpendicular a $AB$ y $NQ$ es perpendicular a $AB$.\nSabiendo que el ángulo $C\\ge 2\\cdot\\angle PCQ$, calcular la medida del ángulo $C$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "Let $l$ be a segment with the following property: for any set consisting of red and blue segments such that the sum of the lengths of the red segments is $1$ and the sum of the lengths of the blue segments is also $1$, there is a way to place all the segments on $l$ so that:\n• two segments of the same color have no interior points in common,\n• two segments of different colors either have no interior points in common or one is contained in the other.\nCompute the smallest possible length of the segment $l$.",
+          "problem_orig": "Sea $l$ un segmento con la siguiente propiedad: para cualquier conjunto formado por segmentos rojos y azules tales que la suma de las longitudes de los segmentos rojos es $1$ y la suma de las longitudes de los segmentos azules es también $1$, hay una forma de ubicar todos los segmentos sobre $l$ de manera que:\n• dos segmentos del mismo color no tienen puntos interiores en común,\n• dos segmentos de distinto color no tienen puntos interiores en común o uno está incluido en el otro.\nCalcular la menor longitud posible del segmento $l$.",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 2001,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "Let $n$ be an integer with $n>1$. For each nonempty subset $X$ of $\\{1,2,\\ldots,n\\}$ let $m_X$ be its smallest element and $M_X$ its largest element.\nLet $A$ be the sum of all the $m_X$.\nLet $B$ be the sum of all the $M_X$.\nProve that $n+1$ divides $A+B$.",
+          "problem_orig": "Sea $n$ un entero, con $n>1$. Para cada subconjunto no vacío $X$ de $\\{1,2,\\ldots,n\\}$ sean $m_X$ su menor elemento y $M_X$ su mayor elemento.\nSea $A$ la suma de todos los $m_X$.\nSea $B$ la suma de todos los $M_X$.\nProbar que $n+1$ divide a $A+B$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Find all positive integer values of $m$, $n$ and $p$, with $p$ prime, such that\n$$\\frac{7^m+p\\cdot 2^n}{7^m-p\\cdot 2^n}$$\nis a positive integer.",
+          "problem_orig": "Encontrar todos los valores enteros positivos de $m$, $n$ y $p$, con $p$ primo, tales que\n$$\\frac{7^m+p\\cdot 2^n}{7^m-p\\cdot 2^n}$$\nsea un entero positivo.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Two people $A$ and $B$ play a variant of the game \"cold or hot\": initially $B$ places a box of chocolates somewhere in the plane and only tells $A$ that the box is at a distance of at most $2001$ from $A$'s initial position. $A$ is nearsighted and can only see the box if it is at distance less than or equal to $1$. $A$'s goal is to find the box by means of a sequence of steps of length less than or equal to $1$, which may be in any direction. After each step, $A$ may ask $B$ \"cold or hot?\", and $B$ is obliged to answer. The answer must be \"hot\" if the final point of the last step made by $A$ is closer to the box than the initial point of that last step, and \"cold\" otherwise.\nProve that $A$ can find the box by making at most $2016$ steps and asking at most $13$ times.",
+          "problem_orig": "Dos personas $A$ y $B$ juegan una variante del juego \"frío o caliente\": inicialmente $B$ coloca una caja de bombones en algún lugar del plano y solo le informa a $A$ que la caja está a una distancia a lo sumo $2001$ de la posición inicial de $A$. $A$ es miope y solo puede ver la caja si esta se encuentra a distancia menor o igual que $1$. Su objetivo es hallar la caja mediante una secuencia de pasos de longitud menor o igual que $1$, que pueden ser en cualquier dirección. Después de cada paso, $A$ puede preguntarle a $B$ \"¿frío o caliente?\", y $B$ está obligado a responderle. La respuesta debe ser \"caliente\" si el punto final del último paso hecho por $A$ está más cerca de la caja que el punto inicial de este último paso, y \"frío\" en otro caso.\nDemostrar que $A$ puede hallar la caja haciendo a lo sumo $2016$ pasos y preguntando a lo sumo $13$ veces.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Compute the value of the following sum\n$$\\frac{9}{1+\\sqrt2}+\\frac{10-\\lfloor\\sqrt2\\rfloor}{\\sqrt2+\\sqrt3}+\\frac{10-\\lfloor\\sqrt3\\rfloor}{\\sqrt3+\\sqrt4}+\\cdots+\\frac{10-\\lfloor\\sqrt{99}\\rfloor}{\\sqrt{99}+\\sqrt{100}},$$\nwhere $\\lfloor x\\rfloor$ denotes the integer part of $x$.",
+          "problem_orig": "Calcular el valor de la siguiente suma\n$$\\frac{9}{1+\\sqrt2}+\\frac{10-\\lfloor\\sqrt2\\rfloor}{\\sqrt2+\\sqrt3}+\\frac{10-\\lfloor\\sqrt3\\rfloor}{\\sqrt3+\\sqrt4}+\\cdots+\\frac{10-\\lfloor\\sqrt{99}\\rfloor}{\\sqrt{99}+\\sqrt{100}},$$\ndonde $\\lfloor x\\rfloor$ denota la parte entera de $x$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "The points $A$, $B$, $C$ and $D$, in that order, lie on a line $r$. We consider all triples of circles $\\Gamma_1$, $\\Gamma_2$ and $\\Gamma$ with the property that $\\Gamma_1$ passes through $A$ and $B$, $\\Gamma_2$ passes through $C$ and $D$, and $\\Gamma$ passes through $B$ and $D$ and meets $\\Gamma_1$ and $\\Gamma_2$ at the points $X$ and $Y$, which lie in different half-planes with respect to $r$ and satisfy $\\angle AXB=\\angle CYD$.\nProve that the lines $XY$ pass through a fixed point.",
+          "problem_orig": "Los puntos $A$, $B$, $C$ y $D$, en ese orden, pertenecen a una misma recta $r$. Consideramos todas las ternas de circunferencias $\\Gamma_1$, $\\Gamma_2$ y $\\Gamma$ con la propiedad de que $\\Gamma_1$ pasa por $A$ y $B$, $\\Gamma_2$ pasa por $C$ y $D$, y $\\Gamma$ pasa por $B$ y $D$, e intersecta a $\\Gamma_1$ y $\\Gamma_2$ en los puntos $X$ e $Y$ que están en semiplanos distintos con respecto a $r$ y satisfacen $\\angle AXB=\\angle CYD$.\nDemostrar que las rectas $XY$ pasan por un punto fijo.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "In a tournament each participant played exactly once against each of the others, and there were no draws. There were $k$ participants in the tournament, where $k>n$, $n\\ge 2$ being a given integer. It is known that for each group of $n$ participants there is a participant who does not belong to the group and lost against each of the $n$ participants of the group. Prove that:\na) for each group $A$ of $n-1$ participants there is a group $B$ of $n+1$ participants such that each participant of $A$ beat each participant of $B$.\nb) $k\\ge (n+2)2^{n-1}-1$.",
+          "problem_orig": "En un torneo cada participante jugó exactamente una vez contra cada uno de los restantes, y no hubo empates. En el torneo hubo $k$ participantes, donde $k>n$, siendo $n\\ge 2$ un entero dado. Se sabe que para cada grupo de $n$ participantes existe un participante que no pertenece al grupo y perdió contra cada uno de los $n$ participantes del grupo. Demostrar que:\na) para cada grupo $A$ de $n-1$ participantes existe un grupo $B$ de $n+1$ participantes tales que cada participante de $A$ le ganó a cada participante de $B$.\nb) $k\\ge (n+2)2^{n-1}-1$.",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 2002,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "Let $a$, $b$ and $c$ be positive real numbers. Prove that\n$$\\left(\\frac{a}{b+c}+\\frac12\\right)\\left(\\frac{b}{c+a}+\\frac12\\right)\\left(\\frac{c}{a+b}+\\frac12\\right)\\ge 1.$$",
+          "problem_orig": "Sean $a$, $b$ y $c$ números reales positivos. Demostrar que\n$$\\left(\\frac{a}{b+c}+\\frac12\\right)\\left(\\frac{b}{c+a}+\\frac12\\right)\\left(\\frac{c}{a+b}+\\frac12\\right)\\ge 1.$$",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Let $A$ be a subset of the set $\\mathbb{N}$ of positive integers. We say that a subset $B$ of $\\mathbb{N}$ is a basis of $A$ if the sums of the elements of the nonempty subsets of $B$ are all distinct and each element of $A$ is equal to one of these sums. Prove that for each $n=1,2,3,\\ldots$ there exists a $k(n)$ such that every subset of $\\mathbb{N}$ with $n$ elements has a basis with at most $k(n)$ elements, and determine (for each $n$) the minimum value of $k(n)$.",
+          "problem_orig": "Sea $A$ un subconjunto del conjunto $\\mathbb{N}$ de los números enteros positivos. Diremos que un subconjunto $B$ de $\\mathbb{N}$ es una base de $A$ si las sumas de los elementos de cada subconjunto no vacío de $B$ son distintas y cada elemento de $A$ es igual a una de estas sumas. Demostrar que para cada $n=1,2,3,\\ldots$ existe un $k(n)$ tal que cada subconjunto de $\\mathbb{N}$ con $n$ elementos tiene una base con a lo sumo $k(n)$ elementos, y determinar (para cada $n$) el valor mínimo de $k(n)$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Let $ABC$ be a triangle such that the angle $\\angle BAC=45^\\circ$. Let $P$ and $Q$ be interior points of triangle $ABC$ such that $\\angle ABQ=\\angle QBP=\\angle PBC$ and $\\angle ACQ=\\angle QCP=\\angle PCB$. Let $D$ and $E$ be the feet of the perpendiculars drawn from $P$ to the sides $CA$ and $AB$, respectively. Prove that $Q$ is the orthocenter of triangle $ADE$.",
+          "problem_orig": "Sea $ABC$ un triángulo tal que el ángulo $\\angle BAC=45^\\circ$. Sean $P$ y $Q$ puntos interiores del triángulo $ABC$ tales que $\\angle ABQ=\\angle QBP=\\angle PBC$ y $\\angle ACQ=\\angle QCP=\\angle PCB$. Sean $D$ y $E$ los pies de las perpendiculares trazadas desde $P$ a los lados $CA$ y $AB$, respectivamente. Demostrar que $Q$ es el ortocentro del triángulo $ADE$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Decide whether it is possible to place $99$ squares of size $3\\times 3$ on a $48\\times 48$ board so that each square covers exactly $9$ cells of the board and there is no room left on the board to place another $3\\times 3$ square covering exactly $9$ cells of the board and not overlapping any of the $99$ already placed.",
+          "problem_orig": "Decidir si es posible colocar $99$ cuadrados de $3\\times 3$ en un tablero de $48\\times 48$ de modo que cada cuadrado cubra exactamente $9$ casillas del tablero y que no quede lugar en el tablero para colocar otro cuadrado de $3\\times 3$ que cubra exactamente $9$ casillas del tablero y que no se superponga con ninguno de los $99$ ya colocados.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Given a quadrilateral $ABCD$, isosceles triangles $ABK$, $BCL$, $CDM$ and $DAN$ are constructed, whose bases are the sides $AB$, $BC$, $CD$ and $DA$, and such that $K$, $L$, $M$ and $N$ are distinct points and no three of them are collinear. The perpendicular to the line $KL$ drawn through $B$ meets the perpendicular to the line $LM$ drawn through $C$ at the point $P$; the perpendicular to the line $MN$ drawn through $D$ meets the perpendicular to the line $NK$ drawn through $A$ at the point $Q$. Prove that, if $P$ and $Q$ are distinct points, then $PQ$ is perpendicular to $KM$.",
+          "problem_orig": "Dado un cuadrilátero $ABCD$ se construyen triángulos isósceles $ABK$, $BCL$, $CDM$ y $DAN$, cuyas bases son los lados $AB$, $BC$, $CD$ y $DA$, y tales que $K$, $L$, $M$ y $N$ son puntos distintos y no hay tres de ellos alineados. La perpendicular a la recta $KL$ trazada por $B$ corta a la perpendicular a la recta $LM$ trazada por $C$ en el punto $P$; la perpendicular a la recta $MN$ trazada por $D$ corta a la perpendicular a la recta $NK$ trazada por $A$ en el punto $Q$. Demostrar que, si $P$ y $Q$ son puntos distintos, entonces $PQ$ es perpendicular a $KM$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "Let $1=a_1\\le a_2\\le\\cdots\\le a_n\\le\\cdots$ be integers such that there are infinitely many positive integers $k$ with $k=\\dfrac{i}{a_i}$ for some $i$.\nProve that for each positive integer $n$ there exists a positive integer $j$ such that $n=\\dfrac{j}{a_j}$.",
+          "problem_orig": "Sean $1=a_1\\le a_2\\le\\cdots\\le a_n\\le\\cdots$ números enteros tales que existen infinitos enteros positivos $k$ con $k=\\dfrac{i}{a_i}$ para algún $i$.\nDemostrar que para cada entero positivo $n$, existe un entero positivo $j$ tal que $n=\\dfrac{j}{a_j}$.",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 2003,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "Let $ABC$ be a triangle with $AB=30$, $BC=50$, $CA=40$. The lines $\\ell_a$, $\\ell_b$, $\\ell_c$ are parallel to $BC$, $CA$, $AB$, respectively, and cut the triangle. The distances between $\\ell_a$ and $BC$, $\\ell_b$ and $CA$, $\\ell_c$ and $AB$ are $1$, $2$, $3$, respectively. Find the sides of the triangle determined by $\\ell_a$, $\\ell_b$, $\\ell_c$.",
+          "problem_orig": "Sea $ABC$ un triángulo con $AB=30$, $BC=50$, $CA=40$. Las rectas $\\ell_a$, $\\ell_b$, $\\ell_c$ son paralelas a $BC$, $CA$, $AB$, respectivamente, y cortan al triángulo. Las distancias entre $\\ell_a$ y $BC$, $\\ell_b$ y $CA$, $\\ell_c$ y $AB$ son $1$, $2$, $3$, respectivamente. Hallar los lados del triángulo que determinan $\\ell_a$, $\\ell_b$, $\\ell_c$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Decide whether for some integer $n\\ge 3$ there exist $n$ positive integers such that for each pair of them, their sum divides the sum of the $n$ integers.",
+          "problem_orig": "Decidir si para algún entero $n\\ge 3$ existen $n$ enteros positivos tales que para cada par de ellos, su suma divida a la suma de los $n$ enteros.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "There is an infinite sequence using the digits $1,2,\\ldots,9$. We consider each stretch of consecutive digits of the sequence as a positive integer written in base $10$.\nProve that for any integer $n\\ge 2$ at least one of the following two statements is true:\n(i) One can find $n$ numbers $A_1,A_2,\\ldots,A_n$ formed by consecutive digits of the sequence, each one strictly to the right of the previous one, each with $n^2$ digits, and such that $A_1<A_2<\\cdots<A_n$.\n(ii) The sequence contains a number of at most $n-1$ digits that repeats consecutively at least $n+2$ times.",
+          "problem_orig": "Se tiene una sucesión infinita que utiliza los dígitos $1,2,\\ldots,9$. Consideramos cada tramo de dígitos consecutivos de la sucesión como un entero positivo escrito en base $10$.\nDemostrar que para cualquier entero $n\\ge 2$ al menos una de las siguientes dos afirmaciones es verdadera:\n(i) Se pueden encontrar $n$ números $A_1,A_2,\\ldots,A_n$ formados por dígitos consecutivos de la sucesión, cada uno estrictamente a la derecha del anterior, cada uno con $n^2$ dígitos y tales que $A_1<A_2<\\cdots<A_n$.\n(ii) La sucesión contiene un número de a lo sumo $n-1$ dígitos que se repite consecutivamente por lo menos $n+2$ veces.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "A sum contains $1669$ fractions and the denominators run through the integers from $1$ to $1669$. If the denominator is a multiple of $5$, then the numerator is $4$ and the fraction appears with a $-$ sign; if the denominator is not a multiple of $5$, then the numerator is $1$ and the fraction appears with a $+$ sign:\n$$1+\\frac12+\\frac13+\\frac14-\\frac45+\\cdots+\\frac1{1661}+\\frac1{1662}+\\frac1{1663}+\\frac1{1664}-\\frac4{1665}+\\frac1{1666}+\\frac1{1667}+\\frac1{1668}+\\frac1{1669}.$$\nIf the sum is written as an irreducible (simplified) fraction, prove that the numerator of this fraction is divisible by $2003$.",
+          "problem_orig": "En una suma hay $1669$ fracciones y los denominadores recorren los enteros desde $1$ hasta $1669$. Si el denominador es múltiplo de $5$, entonces el numerador es $4$ y la fracción figura con signo $-$; si el denominador no es múltiplo de $5$, entonces el numerador es $1$ y la fracción figura con signo $+$:\n$$1+\\frac12+\\frac13+\\frac14-\\frac45+\\cdots+\\frac1{1661}+\\frac1{1662}+\\frac1{1663}+\\frac1{1664}-\\frac4{1665}+\\frac1{1666}+\\frac1{1667}+\\frac1{1668}+\\frac1{1669}.$$\nSi la suma se escribe como fracción irreducible (simplificada), demuestre que el numerador de esta fracción es divisible por $2003$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "The quadrilateral $ABCD$ has perpendicular diagonals and is inscribed in a circle $\\Gamma$ with center $O$. A line parallel to $BD$ meets the segments $AO$ and $AD$ at $P$ and $Q$, respectively. Prove that the lines $BP$ and $CQ$ meet at a point of $\\Gamma$.",
+          "problem_orig": "El cuadrilátero $ABCD$ tiene sus diagonales perpendiculares y está inscrito en una circunferencia $\\Gamma$ de centro $O$. Una recta paralela a $BD$ corta los segmentos $AO$ y $AD$ en $P$ y $Q$, respectivamente. Demuestre que las rectas $BP$ y $CQ$ se cortan en un punto de $\\Gamma$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "On a table there are $n\\ge 2$ plastic bags, all of different colors. Each of them is either in contact with the table or inside one of the other bags. The allowed operation is to choose one of the bags that is in contact with the table and perform the following exchange: all the bags it contains are put in contact with the table, and all the other bags that are in contact with the table are put inside the chosen bag (without changing the contents of any of the bags that change place). Determine how many different configurations can be obtained by using this operation repeatedly.\nRemark: Two configurations are considered the same if each bag contains the same bags in one configuration and in the other.",
+          "problem_orig": "Sobre una mesa se tienen $n\\ge 2$ bolsas de plástico, todas de diferente color. Cada una de ellas está en contacto con la mesa o está adentro de una de las otras bolsas. La operación permitida es elegir una de las bolsas que está en contacto con la mesa y realizar el siguiente intercambio, todas las bolsas que tenga adentro se ponen en contacto con la mesa, y todas las demás bolsas que están en contacto con la mesa se meten dentro de la bolsa elegida (sin modificar el contenido de ninguna de las bolsas que cambian de lugar). Determine cuántas configuraciones diferentes se pueden obtener utilizando repetidas veces esta operación.\nAclaración: Dos configuraciones se consideran la misma si cada bolsa contiene las mismas bolsas en una y otra configuración.",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "Let $O$ be the circumcenter of triangle $ABC$, $c_1$ the circle passing through $B$ and tangent to side $AC$ at the point $A$, and $c_2$ the circle passing through $C$ and tangent to side $AB$ at the point $A$; $c_1$ and $c_2$ meet at the points $A$ and $P$. Prove that if $O\\ne P\\ne A$ then $\\angle OPA=90^\\circ$.",
+          "problem_orig": "Sean $O$ el circuncentro del triángulo $ABC$, $c_1$ la circunferencia que pasa por $B$ y es tangente al lado $AC$ en el punto $A$ y $c_2$ la circunferencia que pasa por $C$ y es tangente al lado $AB$ en el punto $A$; $c_1$ y $c_2$ se cortan en los puntos $A$ y $P$. Demostrar que si $O\\ne P\\ne A$ entonces $\\angle OPA=90^\\circ$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Find all strictly positive integer values of $k$, $n$ and $p$ satisfying the following equation:\n$$5^k-3^n=p^2.$$",
+          "problem_orig": "Encontrar todos los valores enteros estrictamente positivos de $k$, $n$ y $p$ que satisfacen la siguiente ecuación:\n$$5^k-3^n=p^2.$$",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Consider all sequences of $2004$ marbles placed in a row such that each marble is white, green or red. The allowed operation consists of choosing $200$ consecutive marbles of the sequence and moving the block of the first $100$ to place it right after the block of the second $100$ marbles chosen. Two sequences are equivalent if one can be obtained from the other by a sequence of allowed operations. Determine the maximum number of non-equivalent sequences.",
+          "problem_orig": "Se consideran todas las sucesiones de $2004$ bolitas puestas en fila tales que cada bolita es blanca, verde o roja. La operación permitida consiste en elegir $200$ bolitas consecutivas de la sucesión y trasladar el bloque de las primeras $100$ para colocarlas justo detrás del bloque de las segundas $100$ bolitas elegidas. Dos sucesiones son equivalentes si una puede obtenerse de la otra mediante una secuencia de operaciones permitidas. Determinar cuál es la máxima cantidad de sucesiones no equivalentes.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Given a right triangle $ABC$ with $\\angle C=90^\\circ$, $BC=3$, $AC=4$, let $D$ be the midpoint of $AC$ and let $E$, $F$ be points on the sides $AB$, $BC$, respectively, such that\n$$\\angle DEA=\\angle FEB,\\qquad \\angle EFB=\\angle AFC.$$\nCompute\n$$\\frac{DE+EF}{AF}.$$",
+          "problem_orig": "Dado un triángulo rectángulo $ABC$ con $\\angle C=90^\\circ$, $BC=3$, $AC=4$, sea $D$ el punto medio de $AC$ y sean $E$, $F$ puntos de los lados $AB$, $BC$, respectivamente, tales que\n$$\\angle DEA=\\angle FEB,\\qquad \\angle EFB=\\angle AFC.$$\nCalcular\n$$\\frac{DE+EF}{AF}.$$",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "There are $100$ boxes numbered consecutively from $1$ to $100$. Marbles are placed in each box and a number is written on each marble. In each box there must be marbles of at least $13$ different numbers, and every three consecutive boxes contain marbles of at most $21$ different numbers. Determine the maximum number of marbles with different numbers that there can be in the $100$ boxes altogether. (It is allowed to use more than one marble with the same number.)",
+          "problem_orig": "Se tienen $100$ cajas numeradas consecutivamente de $1$ a $100$. En cada caja se colocan bolitas y en cada bolita se escribe un número. En cada caja debe haber bolitas de al menos $13$ números distintos, y cada tres cajas consecutivas contienen bolitas de a lo sumo $21$ números distintos. Determinar el máximo número de bolitas con números distintos que puede haber en las $100$ cajas en conjunto. (Está permitido usar más de una bolita con el mismo número.)",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "A closed broken line in the plane has $2004$ vertices, no three of which are collinear. Moreover, no three of its sides meet at one point. Determine the maximum number of crossings that this broken line can have.",
+          "problem_orig": "Una línea quebrada cerrada del plano tiene $2004$ vértices, entre los que no hay tres alineados. Además no hay tres de sus lados que se corten en un punto. Determinar el máximo número de entrecruzamientos que puede tener esta línea quebrada.",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "Let $ABC$ be a triangle whose angles $\\angle CAB$ and $\\angle ABC$ are greater than $45^\\circ$. $PQRS$ is a square such that $P$ and $Q$ lie in the interior of side $AB$ in the order $APQB$, $R$ lies in the interior of side $BC$, and $S$ lies in the interior of side $CA$. Let $M$ and $N$ be the feet of the perpendiculars drawn from $P$ to side $CB$ and from $Q$ to side $CA$, respectively. If $H$ is the intersection of $PM$ and $QN$, prove that $CH$ is perpendicular to $AB$.",
+          "problem_orig": "Sea $ABC$ un triángulo cuyos ángulos $\\angle CAB$ y $\\angle ABC$ son mayores que $45^\\circ$. $PQRS$ es un cuadrado tal que $P$ y $Q$ están en el interior del lado $AB$ en el orden $APQB$, $R$ está en el interior del lado $BC$, $S$ está en el interior del lado $CA$. Sean $M$ y $N$ los pies de las perpendiculares trazadas desde $P$ al lado $CB$ y desde $Q$ al lado $CA$, respectivamente. Si $H$ es la intersección de $PM$ y $QN$, demostrar que $CH$ es perpendicular a $AB$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Let $a$, $b$, $c$, $d$ be four distinct elements of the set $\\{1,2,3,\\ldots,2005\\}$ such that the sum of each three of them is a multiple of the fourth. Determine the largest value that $a+b+c+d$ can take.",
+          "problem_orig": "Sean $a$, $b$, $c$, $d$ cuatro elementos distintos del conjunto $\\{1,2,3,\\ldots,2005\\}$, de modo que la suma de cada tres de ellos sea múltiplo del cuarto. Determinar el mayor valor que puede tomar $a+b+c+d$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Around a circle a certain number of zeros and the same number of ones have been written. It is known that there are exactly $99$ triples of consecutive numbers containing two or three zeros. Determine the minimum number of triples of consecutive numbers containing two or three ones.",
+          "problem_orig": "Alrededor de una circunferencia se han escrito cierta cantidad de ceros y la misma cantidad de unos. Se sabe que hay exactamente $99$ ternas de números consecutivos que contienen dos o tres ceros. Determinar el mínimo número de ternas de números consecutivos que contienen dos o tres unos.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Let $n$ be a positive integer such that there are $k$ positive divisors of $n$, $k>1$, whose sum is a prime number. Prove that the product of those $k$ divisors is less than or equal to $n^{k-1}$.",
+          "problem_orig": "Sea $n$ un entero positivo tal que hay $k$ divisores positivos de $n$, $k>1$, cuya suma es un número primo. Demostrar que el producto de esos $k$ divisores es menor o igual que $n^{k-1}$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Let $ABC$ be a triangle such that when the squares $ABB_1A_2$, $BCC_1B_2$ and $CAA_1C_2$ are constructed externally to the triangle, the points $A$, $B$ and $C$ lie in the interior of the triangles $A_1B_1C_1$ and $A_2B_2C_2$. Prove that the triangles $A_1B_1C_1$ and $A_2B_2C_2$ have the same area.",
+          "problem_orig": "Sea $ABC$ un triángulo tal que al construir exteriormente al triángulo los cuadrados $ABB_1A_2$, $BCC_1B_2$ y $CAA_1C_2$, los puntos $A$, $B$ y $C$ quedan en el interior de los triángulos $A_1B_1C_1$ y $A_2B_2C_2$. Demostrar que los triángulos $A_1B_1C_1$ y $A_2B_2C_2$ tienen la misma área.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "We want to color each positive integer with a color, using the largest possible number of colors, so that the following condition holds: If, in decimal notation, the number $B$ can be obtained from the number $A$ by deleting from $A$ two equal consecutive digits ($aa$) or by deleting from $A$ four consecutive digits forming two equal consecutive pairs ($abab$), then $A$ and $B$ have the same color.\nFor example, $8$, $833$ and $22811$ must have the same color, and also $72$, $676772$ and $1173329898$ have the same color.\nDetermine the largest number of colors that can be used.",
+          "problem_orig": "Se desea colorear cada entero positivo con un color utilizando la mayor cantidad posible de colores de manera que se verifique la siguiente condición: Si, en notación decimal, el número $B$ se puede obtener a partir del número $A$, suprimiéndole a $A$ dos dígitos iguales consecutivos ($aa$) o suprimiéndole a $A$ cuatro dígitos consecutivos que formen dos pares iguales y consecutivos ($abab$), entonces $A$ y $B$ son del mismo color.\nPor ejemplo, $8$, $833$ y $22811$ deben ser del mismo color y también $72$, $676772$ y $1173329898$ son del mismo color.\nDeterminar cuál es la mayor cantidad de colores que se puede utilizar.",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 2006,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "Let $ABC$ be a triangle right-angled at $A$. Consider all triangles $XYZ$, isosceles right-angled at $X$, where $X$ lies on segment $BC$, $Y$ on segment $AB$, and $Z$ on segment $AC$.\nDetermine the locus of the midpoints of the hypotenuses $YZ$ of such triangles $XYZ$.",
+          "problem_orig": "Sea $ABC$ un triángulo rectángulo en $A$. Considere todos los triángulos $XYZ$, rectángulos isósceles en $X$, donde $X$ está sobre el segmento $BC$, $Y$ sobre el segmento $AB$, y $Z$ sobre el segmento $AC$.\nDeterminar el lugar geométrico de los puntos medios de las hipotenusas $YZ$ de tales triángulos $XYZ$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Carlitos wrote down all the subsets of $\\{1,2,\\ldots,2006\\}$ in which the difference between the number of even numbers and of odd numbers is a multiple of $3$. How many subsets did Carlitos write down?",
+          "problem_orig": "Carlitos escribió todos los subconjuntos de $\\{1,2,\\ldots,2006\\}$ en los que la diferencia entre la cantidad de números pares y de números impares es múltiplo de $3$. ¿Cuántos subconjuntos escribió Carlitos?",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Several segments have been chosen on a line (possibly overlapping). If for each segment its left two thirds is colored blue, the set of blue points is a segment of length $31$. If for each segment its right two thirds is colored red, the set of red points is a segment of length $23$. Let $M$ and $m$ be the maximum and the minimum length of a segment of the collection, respectively.\nWhat is the minimum value that $M-m$ can have?",
+          "problem_orig": "Se han elegido varios segmentos en una recta (con posibles superposiciones). Si a cada segmento se le colorea de azul sus dos terceras partes de la izquierda, el conjunto de los puntos azules es un segmento de longitud $31$. Si a cada segmento se le colorea de rojo sus dos terceras partes de la derecha, el conjunto de los puntos rojos es un segmento de longitud $23$. Sean $M$ y $m$ la máxima y la mínima longitud de un segmento de la colección, respectivamente.\n¿Cuál es el valor mínimo que puede tener $M-m$?",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Let $a_1,a_2,\\ldots,a_n$ be positive numbers, not necessarily distinct. The sum of all the products taken two at a time ($a_ia_j$ with $i<j$) equals $1$. Prove that there is a number among them such that the sum of the remaining numbers is less than $\\sqrt2$.",
+          "problem_orig": "Sean $a_1,a_2,\\ldots,a_n$ números positivos no necesariamente distintos. La suma de todos los productos tomados dos a dos ($a_ia_j$ con $i<j$) es igual a $1$. Demostrar que existe un número entre ellos tal que la suma de los números restantes es menor que $\\sqrt2$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "The circle $\\Gamma$ is tangent to the sides $AB$ and $AC$ of triangle $ABC$ at $E$ and $F$, respectively. Let $X$ be the intersection of $BF$ and $EC$, and let $H$ be the intersection of $\\Gamma$ with $AX$. Let $Z$ and $T$ be the intersections of $EH$ and $FH$ with $BC$, respectively. The lines $ET$ and $FZ$ meet at $Q$. Prove that the point $Q$ lies on the line $AX$.",
+          "problem_orig": "La circunferencia $\\Gamma$ es tangente a los lados $AB$ y $AC$ del triángulo $ABC$ en $E$ y $F$, respectivamente. Sea $X$ la intersección de $BF$ y $EC$, y sea $H$ la intersección de $\\Gamma$ con $AX$. Sean $Z$ y $T$ las intersecciones de $EH$ y $FH$ con $BC$, respectivamente. Las rectas $ET$ y $FZ$ se cortan en $Q$. Demostrar que el punto $Q$ está sobre la recta $AX$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "For each permutation $(x_1,x_2,\\ldots,x_{99})$ of $\\{1,2,\\ldots,99\\}$, let\n$$L=|x_1-x_2\\sqrt3|+|x_2-x_3\\sqrt3|+\\cdots+|x_{98}-x_{99}\\sqrt3|+|x_{99}-x_1\\sqrt3|.$$\nDetermine the maximum value of $L$ and for how many permutations of $\\{1,2,\\ldots,99\\}$ this value is attained.",
+          "problem_orig": "Para cada permutación $(x_1,x_2,\\ldots,x_{99})$ de $\\{1,2,\\ldots,99\\}$, sea\n$$L=|x_1-x_2\\sqrt3|+|x_2-x_3\\sqrt3|+\\cdots+|x_{98}-x_{99}\\sqrt3|+|x_{99}-x_1\\sqrt3|.$$\nDeterminar el valor máximo de $L$ y para cuántas permutaciones de $\\{1,2,\\ldots,99\\}$ se alcanza este valor.",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "In the year $2007$ a tortoise died, and the number of years it lived coincides with the product of the digits of its year of birth. It is known that the tortoise lived at least one year and at most $2000$ years. In which year was the tortoise born?",
+          "problem_orig": "En el año $2007$ murió una tortuga y la cantidad de años que vivió coincide con el producto de los dígitos de su año de nacimiento. Se sabe que la tortuga vivió al menos un año y a lo más $2000$ años. ¿En qué año nació la tortuga?",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Let $\\Gamma$ be the circumcircle of the acute triangle $ABC$ and $P$ a point on the arc $BC$ not containing $A$. Let $K$, $L$ and $S$ be the feet of the perpendiculars from $P$ to the lines $AB$, $AC$ and $BC$ respectively. Let $M\\ne P$ and $N\\ne P$ be the intersections of $PK$ and $PL$ with $\\Gamma$ respectively, and $T$ the intersection of the lines $KL$ and $MN$. Prove that $OS=OT$, where $O$ is the center of $\\Gamma$.",
+          "problem_orig": "Sea $\\Gamma$ la circunferencia circunscrita al triángulo acutángulo $ABC$ y $P$ un punto sobre el arco $BC$ que no contiene a $A$. Sean $K$, $L$ y $S$ los pies de las perpendiculares desde $P$ a las rectas $AB$, $AC$ y $BC$ respectivamente. Sean $M\\ne P$ y $N\\ne P$ las intersecciones de $PK$ y $PL$ con $\\Gamma$ respectivamente y $T$ la intersección de las rectas $KL$ y $MN$. Demuestre que $OS=OT$, donde $O$ es el centro de $\\Gamma$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "For $n=1,2,\\ldots$ let $1+\\dfrac12+\\cdots+\\dfrac1n=\\dfrac{u_n}{v_n}$ where $u_n$ and $v_n$ are coprime positive integers. Find all $n$ for which $u_n$ is divisible by $5$.",
+          "problem_orig": "Para $n=1,2,\\ldots$ sea $1+\\dfrac12+\\cdots+\\dfrac1n=\\dfrac{u_n}{v_n}$ donde $u_n$ y $v_n$ son enteros positivos primos entre sí. Halle todos los $n$ para los cuales $u_n$ es divisible por $5$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Let $ABC$ be an acute triangle such that $AB<AC$. A circle with diameter $AC$ is drawn, and on it a point $P$ such that $AP=AB$ and $P$ lies in the half-plane determined by $AC$ that does not contain $B$. $BP$ meets the circle again at $Q$, and $AQ$ meets at $R$ the line perpendicular to $BC$ through $B$. Prove that $BC$ and the bisectors of the angles $\\angle BRC$ and $\\angle BAC$ are concurrent.",
+          "problem_orig": "Sea $ABC$ un triángulo acutángulo, tal que $AB<AC$. Se traza una circunferencia con diámetro $AC$, y sobre ella un punto $P$ tal que $AP=AB$ y $P$ está en el semiplano determinado por $AC$ que no contiene a $B$. $BP$ corta a la circunferencia nuevamente en $Q$, y $AQ$ corta en $R$ a la recta perpendicular a $BC$ que pasa por $B$. Demuestre que $BC$ y las bisectrices de los ángulos $\\angle BRC$ y $\\angle BAC$ son concurrentes.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Let $n$ be a positive integer not divisible by $3$. Prove that $n$ admits a representation of the form $n=\\dfrac{3xy}{x+y}$ where $x,y$ are positive integers if and only if $n$ has at least one divisor of the form $3k+2$ for some $k=0,1,2,\\ldots$.",
+          "problem_orig": "Sea $n$ un entero positivo no divisible por $3$. Demuestre que $n$ admite una representación de la forma $n=\\dfrac{3xy}{x+y}$ donde $x,y$ son enteros positivos, si y sólo si $n$ tiene al menos un divisor de la forma $3k+2$ para algún $k=0,1,2,\\ldots$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "There are $48$ positive integers less than $70$ whose sum is $140$. Prove that it is possible to choose some of these numbers whose sum is exactly $70$. Give a counterexample with $47$ positive integers.",
+          "problem_orig": "Se tienen $48$ enteros positivos menores que $70$ cuya suma es $140$. Demuestre que es posible elegir algunos de estos números tales que su suma sea exactamente $70$. Dé un contraejemplo con $47$ enteros positivos.",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "In each cell of a board with $101$ rows and $11$ columns one of the numbers $1,2,\\ldots,11$ is written. If the number $a$ is immediately to the left of $b$ and immediately above $c$, then $a\\le b\\le c$. Can there be on the board exactly one row of equal numbers?",
+          "problem_orig": "En cada casilla de un tablero de $101$ filas y $11$ columnas se escribe uno de los números $1,2,\\ldots,11$. Si el número $a$ está inmediatamente a la izquierda de $b$ e inmediatamente arriba de $c$, entonces $a\\le b\\le c$. ¿Puede haber en el tablero exactamente una fila de números iguales?",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Two people take part in a game with black chips, white chips and two boxes. The first player puts several of his chips in one of the boxes and several others in the other box. It is allowed to put no chips in one of the boxes and, moreover, it is not obligatory to put all the available chips in the boxes. Then the second player chooses a box and takes all the chips in that box. From the other box, he doubles the number of chips of each color and gives them to the first player, leaving both boxes empty. They continue playing in turns like this.\nThe goal of the first player is to get his chips of one of the colors to be exactly double his chips of the other color (in particular, if he is left without chips, he wins). If the first player starts with $a$ black chips and $b$ white chips, for which values of $a$ and $b$ can the first player achieve his goal, regardless of the second player's strategy?",
+          "problem_orig": "Dos personas participan en un juego donde hay fichas negras, fichas blancas y dos cajas. El primer jugador pone varias de sus fichas en una de las cajas, y otras varias en otra caja. Está permitido no poner ninguna ficha en una de las cajas y, además, no es obligatorio poner todas las fichas disponibles en las cajas. A continuación el segundo jugador elige una caja y toma todas las fichas de esa caja. De la otra caja, duplica el número de fichas de cada color y se las da al primer jugador, quedando ambas cajas vacías. Por turnos continúan jugando así.\nEl objetivo del primer jugador es lograr que sus fichas de uno de los colores sean exactamente el doble que sus fichas del otro color (en particular, si se queda sin fichas, gana). Si el primer jugador empieza con $a$ fichas negras y $b$ fichas blancas, ¿para qué valores de $a$ y $b$ el primer jugador puede lograr su objetivo, sin importar la estrategia del segundo jugador?",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Let $ABC$ be a triangle with $BC=1$ and angle $\\angle BAC$ acute. Let $D$ be the intersection of the interior bisector of the angle $\\angle BAC$ and the side $BC$, $H$ the orthocenter and $O$ the circumcenter of $ABC$. Find the value of $AB\\times AC$ in the case that $HOCB$ and $AHDO$ are cyclic.",
+          "problem_orig": "Sea $ABC$ un triángulo con $BC=1$ y ángulo $\\angle BAC$ agudo. Sean $D$ la intersección de la bisectriz interior del ángulo $\\angle BAC$ y el lado $BC$, $H$ el ortocentro y $O$ el circuncentro de $ABC$. Encuentre el valor de $AB\\times AC$ en el caso de que $HOCB$ y $AHDO$ sean cíclicos.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "We say that a group of three people is symmetric if each one knows the other two, or else each one knows neither of the other two. At a party there are $20$ people and each one knows exactly $9$ other people at the party. Find the number of symmetric groups of three people at the party.",
+          "problem_orig": "Diremos que un grupo de tres personas es simétrico si cada una conoce a las otras dos o bien cada una no conoce a ninguna de las otras dos. En una fiesta hay $20$ personas y cada una conoce a exactamente otras $9$ personas de la fiesta. Halle el número de grupos simétricos de tres personas que hay en la fiesta.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Find all sequences $x_1,x_2,\\ldots,x_{50}$ of $50$ positive integers, with greatest common divisor equal to $1$, such that, for each pair of distinct indices $i$, $j$, the least common multiple of $x_i$ and $x_j$ divides the sum of the squares of the remaining $48$ terms.",
+          "problem_orig": "Encuentre todas las sucesiones $x_1,x_2,\\ldots,x_{50}$ de $50$ enteros positivos, con máximo común divisor igual a $1$, tales que, para cada par de índices distintos $i$, $j$, el mínimo común múltiplo de $x_i$ y $x_j$ divide a la suma de los cuadrados de los restantes $48$ términos.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "A square of $2n\\times 2n$ is covered, without going outside the square, without gaps or overlaps, with $1\\times 2$ rectangles and pieces like the one in the figure (which cover exactly $4$ unit squares). The figures may be rotated or flipped. Prove that in the covering there are at least $n+1$ rectangles of $1\\times 2$.\n\nhttps://raw.githubusercontent.com/Eisatopon/national-olympiads-bank/main/images/rio2_2008_d2_p6_fig.png",
+          "problem_orig": "Un cuadrado de $2n\\times 2n$ se cubre, sin salirse del cuadrado, sin huecos ni superposiciones, con rectángulos de $1\\times 2$ y piezas como las de la figura (que cubren exactamente $4$ cuadrados de $1\\times 1$). Las figuras se pueden girar o dar vueltas. Demuestre que en el recubrimiento hay al menos $n+1$ rectángulos de $1\\times 2$.",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 2009,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "Let $X$ be an interior point of triangle $ABC$, and let $Y$ be an interior point of triangle $AXC$ such that $\\angle YAC=\\angle XAB$ and $\\angle YCA=\\angle XCB$. Let $P$ be the reflection of $X$ in the line $AB$. Let $Q$ be the reflection of $X$ in the line $BC$. Prove that the segments $PY$ and $QY$ are equal.",
+          "problem_orig": "Sea $X$ un punto interior del triángulo $ABC$, y sea $Y$ un punto interior del triángulo $AXC$ tal que $\\angle YAC=\\angle XAB$ e $\\angle YCA=\\angle XCB$. Sea $P$ el simétrico de $X$ respecto de la recta $AB$. Sea $Q$ el simétrico de $X$ respecto de la recta $BC$. Demostrar que los segmentos $PY$ y $QY$ son iguales.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "There are $2009$ finite sequences of $0$s and $1$s. None of them coincides with the beginning of another. If $n$ is the total number of $0$s and $1$s contained in the $2009$ sequences, find the smallest possible value of $n$.",
+          "problem_orig": "Se tienen $2009$ sucesiones finitas de $0$ y $1$. Ninguna de ellas coincide con el comienzo de otra. Si $n$ es el total de $0$ y $1$ contenidos en las $2009$ sucesiones, hallar el menor valor posible de $n$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "There are $2009$ marbles, some white and the others black. All marbles of the same color should have the same weight, the white ones lighter than the black ones. However, it is known that there is exactly one marble with the wrong color, that is, it has the weight of a marble of the other color.\nProve that it can be identified with $7$ weighings on a two-pan balance. (The balance shows whether the two pans weigh the same or which of the two weighs more.)",
+          "problem_orig": "Se tienen $2009$ bolitas, algunas blancas y las otras, negras. Todas las bolitas de un mismo color deberían tener el mismo peso, las blancas más livianas que las negras. Sin embargo se sabe que hay exactamente una bolita con el color equivocado, o sea, tiene el peso de una bolita del otro color.\nDemostrar que se la puede identificar mediante $7$ pesadas en una balanza de dos platos. (la balanza indica si los dos platos pesan lo mismo o cuál de los dos pesa más)",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Find all integers $n>1$ that can be represented as a sum of $4$ positive, pairwise distinct divisors of $n-1$.",
+          "problem_orig": "Hallar todos los enteros $n>1$ que se pueden representar como suma de $4$ divisores de $n-1$ positivos y distintos entre sí.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Let $ABCD$ be a convex quadrilateral, let $I_1$ be the incenter of triangle $ABD$ and let $I_2$ be the incenter of triangle $BDC$. It is known that the quadrilaterals $ABI_2D$ and $CBI_1D$ are cyclic.\nProve that the lines $AC$, $BD$ and $I_1I_2$ are concurrent if and only if $ABCD$ is a parallelogram.",
+          "problem_orig": "Sea $ABCD$ un cuadrilátero convexo, sea $I_1$ el incentro del triángulo $ABD$ y sea $I_2$ el incentro del triángulo $BDC$. Se sabe que los cuadriláteros $ABI_2D$ y $CBI_1D$ son cíclicos.\nDemostrar que las rectas $AC$, $BD$ e $I_1I_2$ son concurrentes si y sólo si $ABCD$ es un paralelogramo.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "There are $4$ vertical rods. On rod $1$ there are $2009$ CDs of color $a$, on rod $2$ there are $2009$ CDs of color $b$ and on rod $3$ there are $2009$ CDs of color $c$, forming three towers. Rod $4$ is empty.\nThe allowed move is to take the top disc of a tower and move it to another rod so that it lies on top of the discs of that tower, or to move it to an empty rod.\nThe goal is to end with $2009$ discs on rod $1$ with alternating colors $b, c, a, b, c, a, \\ldots$ (from bottom to top), $2009$ discs on rod $2$ with alternating colors $c, a, b, c, a, b, \\ldots$ (from bottom to top) and $2009$ discs on rod $3$ with alternating colors $a, b, c, a, b, c, \\ldots$ (from bottom to top).\nShow how the goal can be achieved with the smallest possible number of moves.",
+          "problem_orig": "Se tienen $4$ varillas verticales. En la varilla $1$ hay $2009$ CD's de color $a$, en la varilla $2$ hay $2009$ CD's de color $b$ y en la varilla $3$ hay $2009$ CD's de color $c$, formando tres torres. La varilla $4$ está vacía.\nLa movida permitida es pasar el disco superior de una torre a otra varilla de modo que quede encima de los discos de esa torre, o pasarlo a una varilla vacía.\nEl objetivo es que queden $2009$ discos en la varilla $1$ con colores alternados $b, c, a, b, c, a, \\ldots$ (de abajo hacia arriba), $2009$ discos en la varilla $2$ con colores alternados $c, a, b, c, a, b, \\ldots$ (de abajo hacia arriba) y $2009$ discos en la varilla $3$ con colores alternados $a, b, c, a, b, c, \\ldots$ (de abajo hacia arriba).\nMostrar cómo se puede lograr el objetivo en el menor número posible de movidas.",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "Compute the sum $$\\left\\lfloor\\frac{1}{13}\\right\\rfloor+\\left\\lfloor\\frac{3}{13}\\right\\rfloor+\\left\\lfloor\\frac{3^2}{13}\\right\\rfloor+\\cdots+\\left\\lfloor\\frac{3^{101}}{13}\\right\\rfloor.$$\nNOTE: $\\lfloor x\\rfloor$ denotes the greatest integer less than or equal to $x$.",
+          "problem_orig": "Calcular la suma $$\\left\\lfloor\\frac{1}{13}\\right\\rfloor+\\left\\lfloor\\frac{3}{13}\\right\\rfloor+\\left\\lfloor\\frac{3^2}{13}\\right\\rfloor+\\cdots+\\left\\lfloor\\frac{3^{101}}{13}\\right\\rfloor.$$\nACLARACIÓN: $\\lfloor x\\rfloor$ indica el mayor entero menor o igual que $x$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "In the parallelogram $ABCD$ the point $G$ is located on side $AB$. Consider the circle that passes through $A$ and $G$ and is tangent to the extension of $CB$ at a point $P$. The extension of $DG$ meets the circle at $L$. If the quadrilateral $GLBC$ is cyclic, prove that $AB=PC$.",
+          "problem_orig": "En el paralelogramo $ABCD$ se ubica $G$ en el lado $AB$. Se considera la circunferencia que pasa por $A$ y $G$ y es tangente a la prolongación de $CB$ en un punto $P$. La prolongación de $DG$ interseca a la circunferencia en $L$. Si el cuadrilátero $GLBC$ es cíclico, demostrar que $AB=PC$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Let $N\\geq 4$ be a fixed integer. Two players, $A$ and $B$, write numbers on the blackboard, one after the other, with the following rules: $A$ writes $+1$ or $-1$; then $B$ writes $+2$ or $-2$; on the next move $A$ writes $+3$ or $-3$, and so on; on move $k$, the player whose turn it is writes $+k$ or $-k$. The goal of each is that at the end of one of his moves the sum of some consecutive terms of the expression obtained, taken with their signs, is divisible by $N$. For each $N$ determine which of the two players has a winning strategy, if there is any.",
+          "problem_orig": "Sea $N\\geq 4$ un entero fijo. Dos jugadores, $A$ y $B$, escriben números en el pizarrón, un número a continuación del otro, con las siguientes reglas: $A$ escribe $+1$ o $-1$; luego $B$ escribe $+2$ o $-2$; en la jugada siguiente $A$ escribe $+3$ o $-3$ y así sucesivamente, en la jugada $k$, el jugador que tiene el turno escribe $+k$ o $-k$. El objetivo de cada uno es que al cabo de una de sus jugadas la suma de algunos términos consecutivos de la expresión obtenida, tomados con sus signos, sea divisible por $N$. Para cada $N$ determinar cuál de los dos jugadores tiene estrategia ganadora, si es que hay alguno.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "There are $1000$ distinct points on a circle. We have to select $k$ of them so that no two of the chosen ones are adjacent. In how many ways can this be done?",
+          "problem_orig": "Hay $1000$ puntos distintos sobre una circunferencia. Tenemos que seleccionar $k$ de ellos de modo que no haya entre los elegidos dos adyacentes. ¿De cuántas maneras se puede hacer?",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "On an infinite sheet of squared paper, $999$ unit squares have been colored black. We call a rectangle with sides on the grid lines special if it has two black cells at opposite corners (rectangles with one side equal to $1$ are also considered). Let $N$ be the maximum number of black squares inside a special rectangle for a given configuration. Find the minimum of $N$ over all configurations.",
+          "problem_orig": "En una hoja infinita de papel cuadriculado se han coloreado $999$ cuadraditos de negro. Llamamos especial a un rectángulo con lados en la cuadrícula si tiene dos casillas negras en esquinas opuestas (se consideran también los rectángulos con uno de sus lados igual a $1$). Sea $N$ el máximo número de cuadrados negros dentro de un rectángulo especial para una configuración dada. Hallar el mínimo de $N$ sobre todas las configuraciones.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "Let $n$ be a positive integer. We say that a sequence of integers $a_1,a_2,\\ldots,a_k$, with $1\\leq a_i\\leq n$, is smooth if there is an integer $m$, with $1\\leq m<k$, such that $a_1=a_{k-m+1}$, $a_2=a_{k-m+2}$, $\\ldots$, $a_m=a_k$. Moreover, we say that the sequence is universal if each of the sequences obtained by replacing $a_k$ by each of the numbers $1, 2, \\ldots, n$ is smooth. For each $n$ find a universal sequence of minimal length.",
+          "problem_orig": "Sea $n$ un entero positivo. Diremos que una sucesión de números enteros $a_1,a_2,\\ldots,a_k$, con $1\\leq a_i\\leq n$, es suave si existe un entero $m$, con $1\\leq m<k$, tal que $a_1=a_{k-m+1}$, $a_2=a_{k-m+2}$, $\\ldots$, $a_m=a_k$. Además, diremos que la sucesión es universal si cada una de las sucesiones que se obtienen al reemplazar $a_k$ por cada uno de los números $1, 2, \\ldots, n$ es suave. Para cada $n$ hallar una sucesión universal de longitud mínima.",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "The positive integers $a, b, c, d, e, f$ satisfy $$a^2+b^2+c^2+ab+bc+ca=de+ef+fd.$$\nProve that $a^2+b^2+c^2+d^2+e^2+f^2$ is a composite number.",
+          "problem_orig": "Los enteros positivos $a, b, c, d, e, f$ satisfacen $$a^2+b^2+c^2+ab+bc+ca=de+ef+fd.$$\nDemostrar que $a^2+b^2+c^2+d^2+e^2+f^2$ es un número compuesto.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Is it possible to assemble a $6\\times 6\\times 6$ cube in the following cases?\na) using only pieces of the first shape in the figure;\nb) using only pieces of the second shape in the figure.\n\nhttps://raw.githubusercontent.com/Eisatopon/national-olympiads-bank/main/images/rio2_2011_d1_p2_fig.png",
+          "problem_orig": "¿Es posible ensamblar un cubo de $6\\times 6\\times 6$ en los siguientes casos?\na) usando solamente fichas de la primera forma de la figura;\nb) usando solamente fichas de la segunda forma de la figura.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Let $ABCD$ be a convex quadrilateral. Let $M$ be a point in the interior of segment $AB$. Let $\\Gamma_1$ and $\\Gamma_2$ be the circumcircles of triangles $ACM$ and $BDM$ respectively. Let $N$ be the other intersection point of $\\Gamma_1$ and $\\Gamma_2$. Prove that as $M$ varies, the line $MN$ passes through a fixed point.",
+          "problem_orig": "Sea $ABCD$ un cuadrilátero convexo. Consideramos $M$ un punto en el interior del segmento $AB$. Sean $\\Gamma_1$ y $\\Gamma_2$ las circunferencias circunscritas a los triángulos $ACM$ y $BDM$ respectivamente. Sea $N$ el otro punto de intersección de $\\Gamma_1$ y $\\Gamma_2$. Demostrar que al variar $M$, la recta $MN$ pasa por un punto fijo.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Given three collinear points $A$, $B$, $C$, in that order, with $BC=2AB$, consider the circle $\\Gamma$ with diameter $AB$. Given $P$ on $\\Gamma$, let $Q$ be the reflection of $B$ in $P$, and let $R$ be the reflection of $Q$ in $A$. Finally, let $D$ be the intersection point of lines $CR$ and $BQ$. Prove that the triangles $BDC$ and $QPR$ are congruent.",
+          "problem_orig": "Dados tres puntos alineados $A$, $B$, $C$, en ese orden, con $BC=2AB$, consideramos la circunferencia $\\Gamma$ de diámetro $AB$. Dado $P$ en $\\Gamma$, sea $Q$ el simétrico de $B$ respecto de $P$, y sea $R$ el simétrico de $Q$ respecto de $A$. Por último, sea $D$ el punto de intersección de las rectas $CR$ y $BQ$. Demostrar que los triángulos $BDC$ y $QPR$ son congruentes.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Let $N$ be greater than or equal to $59$. Around a circle there are written $N$ real numbers, not necessarily positive, whose sum is $224$. Every $52$ consecutive numbers have sum greater than $14$; every $59$ consecutive numbers have sum less than $16$. Find all possible values of $N$.",
+          "problem_orig": "Sea $N$ mayor o igual que $59$. Alrededor de una circunferencia hay escritos $N$ números reales, no necesariamente positivos, cuya suma es $224$. Cada $52$ números consecutivos tienen suma mayor que $14$; cada $59$ números consecutivos tienen suma menor que $16$. Hallar todos los valores posibles de $N$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "A cube $Q$ of edge $2011$ is divided into $2011^3$ unit cubes by planes parallel to its faces. Consider all the cubes composed of unit cubes of $Q$. Some of them must be chosen so that every face of every unit cube is contained in the surface of some of the chosen cubes. What is the smallest number of cubes that must be chosen?",
+          "problem_orig": "Un cubo $Q$ de arista $2011$ está dividido en $2011^3$ cubitos unitarios mediante planos paralelos a sus caras. Consideramos todos los cubos compuestos por cubitos unitarios de $Q$. Se deben elegir algunos de ellos de modo tal que cada cara de cada cubito unitario esté contenida en la superficie de alguno de los cubos elegidos. ¿Cuál es la menor cantidad de cubos que se deben elegir?",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 2012,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "In triangle $ABC$ the points $M$ and $N$ lie on segments $AB$ and $AC$, respectively, so that $MN$ is parallel to $BC$ and tangent to the incircle of triangle $ABC$. Let $K$ be the point at which the incircle of triangle $AMN$ is tangent to $MN$. It is known that $MN=4$, $BC=12$ and that $MK$ and $KN$ have integer lengths. Prove that triangle $ABC$ is equilateral or right-angled.",
+          "problem_orig": "En el triángulo $ABC$ los puntos $M$ y $N$ están en los segmentos $AB$ y $AC$, respectivamente, de modo que $MN$ sea paralelo a $BC$ y tangente a la circunferencia inscrita al triángulo $ABC$. Sea $K$ el punto en el que la circunferencia inscrita del triángulo $AMN$ es tangente a $MN$. Se sabe que $MN=4$, $BC=12$ y que $MK$ y $KN$ tienen longitudes enteras. Demostrar que el triángulo $ABC$ es equilátero o rectángulo.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "On a square board of $2012\\times 2012$ trominoes, like those in the figure, are placed without overlapping (each tromino covers exactly $3$ cells of the board). Determine the maximum number of trominoes that can be placed on the board if it is required that for any two rows and any two columns, at least one of the four cells of the intersection is not covered by a tromino.\n\nhttps://raw.githubusercontent.com/Eisatopon/national-olympiads-bank/main/images/rio2_2012_d1_p2_fig.png",
+          "problem_orig": "Sobre un tablero cuadrado de $2012\\times 2012$ se ubican triminós, como los de la figura, sin que se superpongan (cada triminó cubre exactamente $3$ casillas del tablero). Determinar cuántos triminós se pueden colocar como máximo en el tablero si se cumple que para cualesquiera dos filas y cualesquiera dos columnas, al menos una de las cuatro casillas de la intersección no está cubierta por un triminó.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Let $n\\in\\mathbb{N}$ be such that $n^3+1$ is divisible by $56$, and $d_1^6+d_2^6+\\cdots+d_k^6$ is divisible by $112$, where $d_1,d_2,\\ldots,d_k$ are all the positive divisors of $n$. What is the smallest number of positive divisors that $n$ can have?",
+          "problem_orig": "Sea $n\\in\\mathbb{N}$ tal que $n^3+1$ es divisible por $56$, y $d_1^6+d_2^6+\\cdots+d_k^6$ es divisible por $112$, donde $d_1,d_2,\\ldots,d_k$ son todos los divisores positivos de $n$. ¿Cuál es el menor número de divisores positivos que puede tener $n$?",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "For each positive integer $n$ define $s(n)$ as the sum of the digits of $n$. Find the smallest positive integer $k$ such that $$s(k)=s(2k)=s(3k)=\\ldots=s(2011k)=s(2012k).$$",
+          "problem_orig": "Para cada entero positivo $n$ definimos $s(n)$ como la suma de los dígitos de $n$. Encontrar el menor entero positivo $k$ tal que $$s(k)=s(2k)=s(3k)=\\ldots=s(2011k)=s(2012k).$$",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "An integer $n>2$ is called $k$-beta if two distinct numbers can be chosen from the set $\\{1,2,3,\\ldots,n\\}$ such that their product equals $k$ times the sum of the other $n-2$ numbers. For each positive integer $k$, find all $k$-beta numbers.",
+          "problem_orig": "Un número entero $n>2$ se dice $k$-beta si se pueden elegir dos números distintos del conjunto $\\{1,2,3,\\ldots,n\\}$ tales que su producto sea igual a $k$ veces la suma de los otros $n-2$ números. Para cada entero positivo $k$, encontrar todos los números $k$-beta.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "Given several nonnegative integers, a legal move is to change a positive integer $a$ chosen among them as follows. If $a$ is odd, it is replaced by $a-1$; if $a$ is even, it is replaced by $a-1$ or by $a-2$. Two players $A$ and $B$ make legal moves in turns, starting with the numbers $1, 2, \\ldots, n$; $A$ plays first. A player wins if after one of his moves the sequence of $n$ zeros is obtained (so no more moves are possible). For each $n$, determine who has a winning strategy.",
+          "problem_orig": "Dados varios enteros no negativos, una movida legal es cambiar un entero positivo $a$ elegido entre ellos de la siguiente manera. Si $a$ es impar, se lo reemplaza por $a-1$; si $a$ es par, se lo reemplaza por $a-1$ o por $a-2$. Dos jugadores $A$ y $B$ hacen movidas legales por turnos, comenzando con los números $1, 2, \\ldots, n$; $A$ juega primero. Un jugador gana si al cabo de una movida suya se obtiene la sucesión de $n$ ceros (así que no hay más movidas posibles). Para cada $n$, determinar quién tiene estrategia ganadora.",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "There are $n$ coins on a table, all face up, and $n>101$. The only allowed operation is to choose any $n-101$ coins and flip them. Find all $n$ for which it is possible to achieve that, after performing the allowed operation several times, all the coins are face down.",
+          "problem_orig": "Hay $n$ monedas sobre una mesa, todas con su cara hacia arriba, y $n>101$. La única operación permitida es elegir cualesquiera $n-101$ monedas y voltearlas. Hallar todos los $n$ para los cuales es posible lograr que, después de efectuar varias veces la operación permitida, todas las monedas queden con su cara hacia abajo.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Let $n>1$ be an integer and $p_1,p_2,\\ldots,p_n$ distinct positive primes. Let $A$ be the set of positive integers whose prime factors lie exclusively in the set $\\{p_1,p_2,\\ldots,p_n\\}$. We say that $R\\subseteq A$ is interesting if it satisfies the following two conditions:\n(i) $R$ is square-free, that is, if $x\\in R$ then $p_i^2$ does not divide $x$ for $i=1,2,\\ldots,n$.\n(ii) For every $a\\in A$ there exist two finite sequences $(x_i)$ and $(y_j)$ of elements of $R$, not necessarily distinct, such that $a$ equals the product of the $x_i$ divided by the product of the $y_j$.\nDetermine the smallest positive integer $k$ such that if $R\\subseteq A$ is square-free and has at least $k$ elements, then $R$ is interesting.",
+          "problem_orig": "Sean $n>1$ un entero y $p_1,p_2,\\ldots,p_n$ primos positivos todos distintos. Sea $A$ el conjunto de los enteros positivos cuyos factores primos se encuentran exclusivamente en el conjunto $\\{p_1,p_2,\\ldots,p_n\\}$. Diremos que $R\\subseteq A$ es interesante si verifica las siguientes dos condiciones:\n(i) $R$ es libre de cuadrados, es decir, si $x\\in R$ entonces $p_i^2$ no divide a $x$ para $i=1,2,\\ldots,n$.\n(ii) Para todo $a\\in A$ existen dos sucesiones finitas $(x_i)$ e $(y_j)$ de elementos de $R$, no necesariamente distintos, tales que $a$ es igual al producto de los $x_i$ dividido por el producto de los $y_j$.\nDeterminar el menor entero positivo $k$ tal que si $R\\subseteq A$ es libre de cuadrados y tiene por lo menos $k$ elementos, entonces $R$ es interesante.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Let $ABCD$ be a convex cyclic quadrilateral with all its sides distinct. Let $I$ and $J$ be the incenters of triangles $ABC$ and $ADC$, respectively. Prove that $ABCD$ is tangential (that is, it has a circle tangent to its four sides) if and only if the quadrilateral $BIJD$ is cyclic.",
+          "problem_orig": "Sea $ABCD$ un cuadrilátero convexo cíclico con todos sus lados distintos. Sean $I$ y $J$ los incentros de los triángulos $ABC$ y $ADC$, respectivamente. Probar que $ABCD$ es circunscriptible (es decir, tiene una circunferencia tangente a sus cuatro lados) si y sólo si el cuadrilátero $BIJD$ es cíclico.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Find all triples $(a,b,c)$ of positive integers such that $ab+ac=2bc$ and $bc-a^2$ is a positive prime number.",
+          "problem_orig": "Hallar todas las ternas $(a,b,c)$ de enteros positivos tales que $ab+ac=2bc$ y $bc-a^2$ es un número primo positivo.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Let $ABC$ be a triangle. The excircle of $ABC$ relative to vertex $A$ is tangent to side $BC$ at $D$, and to the extensions of sides $AC$ and $AB$ at $E$ and $F$, respectively. Let $M$ be a point on the circumcircle of triangle $ABC$ such that arcs $BM$ and $CM$ are equal, and $A$ and $M$ lie in the same half-plane with respect to line $BC$. Line $MD$ meets the circumcircle of $ABC$ again at $G$, and line $AG$ meets $EF$ at $H$. Prove that $HD$ is perpendicular to $EF$.",
+          "problem_orig": "Sea $ABC$ un triángulo. La circunferencia exinscripta a $ABC$ relativa al vértice $A$ es tangente al lado $BC$ en $D$, y a las prolongaciones de los lados $AC$ y $AB$ en $E$ y $F$, respectivamente. Sea $M$ un punto sobre la circunferencia circunscripta al triángulo $ABC$, tal que los arcos $BM$ y $CM$ son iguales, y que $A$ y $M$ pertenecen al mismo semiplano respecto a la recta $BC$. La recta $MD$ corta a la circunferencia circunscripta a $ABC$ nuevamente en $G$, y la recta $AG$ corta a $EF$ en $H$. Demostrar que $HD$ es perpendicular a $EF$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "Consider a convex polygon with $2013$ sides, in which no three diagonals have a common point in the interior of the polygon. Several diagonals are drawn so that all the parts into which the polygon is divided are triangles. Find the maximum number of diagonals drawn.",
+          "problem_orig": "Se considera un polígono convexo de $2013$ lados, en el cual no hay tres diagonales que tengan un punto común en el interior del polígono. Se trazan varias diagonales de manera que todas las partes en las que queda dividido el polígono son triángulos. Hallar el máximo número de diagonales trazadas.",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "Determine the smallest integer that consists only of digits $1$ and is divisible by the number $\\underbrace{33\\ldots33}_{100}$, formed by $100$ digits $3$.",
+          "problem_orig": "Determinar el menor número entero que consiste solamente de dígitos $1$ y que es divisible por el número $\\underbrace{33\\ldots33}_{100}$, formado por $100$ dígitos $3$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Around a circle there are $17$ jars labeled consecutively $1,2,\\ldots,17$, with a total of $7$ liters of water in them. From jar $1$, one half, one third and one seventh of the water are transferred to jars $2$, $3$ and $4$ respectively. Next, $\\frac{1}{2}$, $\\frac{1}{3}$ and $\\frac{1}{7}$ of the water of jar $2$ are passed to jars $3$, $4$ and $5$ respectively. The same is done with jars $3,4,\\ldots,17$, in this order: $\\frac{1}{2}$, $\\frac{1}{3}$ and $\\frac{1}{7}$ of the water of jar $k=3,\\ldots,17$ are passed to jars $k+1$, $k+2$ and $k+3$ respectively (indices are taken modulo $17$). It turns out that at the end of the process each jar contains the same amount of water it had initially. Determine that amount for each jar. Find all possibilities.",
+          "problem_orig": "Alrededor de una circunferencia hay $17$ jarras rotuladas consecutivamente $1,2,\\ldots,17$, con un total de $7$ litros de agua en ellas. Desde la jarra $1$ se traspasan un medio, un tercio y un séptimo del agua a las jarras $2$, $3$ y $4$ respectivamente. A continuación, $\\frac{1}{2}$, $\\frac{1}{3}$ y $\\frac{1}{7}$ del agua de la jarra $2$ se pasa a las jarras $3$, $4$ y $5$ respectivamente. Lo mismo se hace con las jarras $3,4,\\ldots,17$, en este orden: $\\frac{1}{2}$, $\\frac{1}{3}$ y $\\frac{1}{7}$ del agua de la jarra $k=3,\\ldots,17$ se pasa a las jarras $k+1$, $k+2$ y $k+3$ respectivamente (los índices se toman módulo $17$). Resulta que al final del proceso cada jarra contiene la misma cantidad de agua que tenía inicialmente. Determinar esa cantidad para cada jarra. Hallar todas las posibilidades.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "In the plane $77$ lines in general position are given (no two are parallel and no three are concurrent). The plane is divided into disjoint regions that none of those lines crosses. Two of the bounded regions they determine are polygons of $k$ sides each. What is the largest value of $k$ for which this is possible?",
+          "problem_orig": "En el plano son dadas $77$ rectas en posición general (no hay dos paralelas y no hay tres concurrentes). El plano queda dividido en regiones disjuntas que ninguna de esas rectas cruza. Dos de esas regiones acotadas que determinan son polígonos de $k$ lados cada uno. ¿Cuál es el mayor valor de $k$ para el que esto es posible?",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "The diagonals $AC$ and $BD$ of a parallelogram $ABCD$ meet at $O$. The circle through points $A$, $B$ and $O$ meets line $AD$ at $E$. The circle through points $D$, $O$ and $E$ meets line $BE$ at $F$. Prove that $\\angle BCA=\\angle FCD$.",
+          "problem_orig": "Las diagonales $AC$ y $BD$ de un paralelogramo $ABCD$ se cortan en $O$. La circunferencia que pasa por los puntos $A$, $B$ y $O$ corta a la recta $AD$ en $E$. La circunferencia que pasa por los puntos $D$, $O$ y $E$ corta a la recta $BE$ en $F$. Demostrar que $\\angle BCA=\\angle FCD$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Given an integer $n\\geq 2$, find the smallest $k$ with the following property: if $a_1,\\ldots,a_n;\\ b_1,\\ldots,b_n\\in\\mathbb{R}$ are such that $k$ of the sums $a_i+b_j$ are integers, $1\\leq i,j\\leq n$, then all the sums $a_i+b_j$ are integers.",
+          "problem_orig": "Dado un entero $n\\geq 2$, hallar el menor $k$ con la siguiente propiedad: si $a_1,\\ldots,a_n;\\ b_1,\\ldots,b_n\\in\\mathbb{R}$ son tales que $k$ de las sumas $a_i+b_j$ son números enteros, $1\\leq i,j\\leq n$, entonces todas las sumas $a_i+b_j$ son números enteros.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "Hugo and Vicente play on a rectangular grid board of $2\\times n$ with $n\\geq 250$. They take turns placing dominoes that cover exactly two cells of the board. Hugo always places his domino horizontally, and Vicente always places his vertically. No cell can be covered by more than one domino. The one who cannot make a move on his turn loses. Determine which of the two players has a winning strategy. Consider both cases: the one in which Hugo moves first and the one in which Vicente moves first.",
+          "problem_orig": "Hugo y Vicente juegan en un tablero cuadriculado rectangular de $2\\times n$ con $n\\geq 250$. Por turnos colocan piezas de dominó que cubren exactamente dos casillas del tablero. Hugo siempre coloca su dominó de forma horizontal, y Vicente siempre lo coloca en forma vertical. Ninguna casilla se puede cubrir con más de un dominó. Aquel que no puede hacer una movida en su turno pierde. Determinar cuál de los dos jugadores tiene estrategia ganadora. Considerar ambos casos: aquel en el que Hugo mueve primero y aquel en el que Vicente mueve primero.",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "Pedro wants to color the vertices of a regular polygon with $2015$ sides with $3$ colors so that there is no triangle with vertices of three different colors that contains the center of the polygon. Decide whether this can be achieved.\nNote: Each of the three colors must be used at least once.",
+          "problem_orig": "Pedro quiere colorear los vértices de un polígono regular de $2015$ lados con $3$ colores de modo que no exista un triángulo con vértices de tres colores distintos que contenga el centro del polígono. Decidir si esto se puede lograr.\nAclaración: Cada uno de los tres colores se debe usar por lo menos una vez.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Let $d$ be a positive integer. A sequence $a_1,\\ldots,a_n$ of nonnegative integers is a $d$-sequence if $a_1=a_n=0$ and for each $j=2,\\ldots,n$, either $a_j=a_{j-1}+d$ or $a_j=a_{j-1}+d-1$. Find the smallest $d$ for which there exists a $d$-sequence with the sum of all its terms equal to $1334$.",
+          "problem_orig": "Sea $d$ un número entero positivo. Una sucesión $a_1,\\ldots,a_n$ de enteros no negativos es una $d$-sucesión si $a_1=a_n=0$ y para cada $j=2,\\ldots,n$, o bien $a_j=a_{j-1}+d$ o $a_j=a_{j-1}+d-1$. Hallar el menor $d$ para el cual existe una $d$-sucesión con la suma de todos los términos igual a $1334$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Let $B$ and $C$ be two fixed points and $\\Gamma$ a fixed circle such that the line $BC$ has no points in common with $\\Gamma$. A point $A$ is chosen on $\\Gamma$ such that $AB\\neq AC$. Let $H$ be the orthocenter of triangle $ABC$. Let $X\\neq H$ be the second intersection point of the circumcircle of triangle $BHC$ and the circle with diameter $AH$. Find the locus of the point $X$ as $A$ varies on $\\Gamma$.",
+          "problem_orig": "Sean $B$ y $C$ dos puntos fijos y $\\Gamma$ una circunferencia fija tal que la recta $BC$ no tiene puntos comunes con $\\Gamma$. Se elige un punto $A$ en $\\Gamma$ tal que $AB\\neq AC$. Sea $H$ el ortocentro del triángulo $ABC$. Sea $X\\neq H$ el segundo punto de intersección de la circunferencia circunscrita del triángulo $BHC$ y la circunferencia de diámetro $AH$. Hallar el lugar geométrico del punto $X$ cuando $A$ varía en $\\Gamma$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "$A$ and $B$ play the following game on a $13\\times 13$ square grid board. $A$ has a sufficient supply of tokens of $n$ different colors. He starts the game by placing a token on an empty cell. Then $B$ moves this token to another empty cell, but may also choose not to touch it (pass). The two repeat the same moves alternately. $A$ places a token and $B$ decides whether or not to move it. If a move by either player leads to $7$ or more tokens of the same color being placed consecutively in a vertical or horizontal line, these tokens are removed from the board before the next move. $A$'s goal is to cover all the cells of the board with tokens, in which case the game stops and $A$ wins. $B$'s goal is to make sure the game continues indefinitely. Determine the values of $n$ for which $A$ can guarantee his victory.\nNOTE: If the board is full at the end of a move but there are $7$ consecutive tokens of the same color in a line, these are removed and the game continues.",
+          "problem_orig": "$A$ y $B$ juegan al siguiente juego en un tablero cuadrado cuadriculado de $13\\times 13$. $A$ tiene suficiente cantidad de fichas de $n$ colores distintos. Él comienza el juego colocando una ficha en una casilla vacía. Luego $B$ mueve esta ficha a otra casilla vacía, pero también puede elegir no tocarla (pasar). Los dos repiten las mismas movidas alternadamente. $A$ coloca una ficha y $B$ decide si moverla o no. Si una movida de cualquier jugador lleva a $7$ o más fichas del mismo color a quedar ubicadas consecutivamente en forma vertical u horizontal, estas fichas se quitan del tablero antes de la siguiente movida. El objetivo de $A$ es cubrir todas las casillas del tablero con fichas, en cuyo caso el juego se detiene y $A$ gana. El objetivo de $B$ es asegurarse de que el juego continúe indefinidamente. Determinar los valores de $n$ para los que $A$ podrá garantizar su victoria.\nACLARACIÓN: Si el tablero está completo al cabo de una movida pero hay $7$ fichas consecutivas del mismo color en una línea, estas se quitan y el juego continúa.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Let $ABC$ be a triangle, $I$ its incenter and $D$ the foot of the perpendicular from $I$ to side $BC$. Let $P$ and $Q$ be the orthocenters of triangles $AIB$ and $AIC$, respectively. Prove that $P$, $Q$ and $D$ are collinear.",
+          "problem_orig": "Sea $ABC$ un triángulo, $I$ su incentro y $D$ el pie de la perpendicular desde $I$ al lado $BC$. Sean $P$ y $Q$ los ortocentros de los triángulos $AIB$ y $AIC$, respectivamente. Demostrar que $P$, $Q$ y $D$ son colineales.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "Around a table there are $n$ people numbered $1, 2, \\ldots, n$ counterclockwise. Each one has a coin of $1$ peso. Person $1$ gives his coin to his neighbor on the right, number $2$. Then person $2$ gives two coins to his neighbor on the right, person number $3$. Continuing this way, each person who receives $1$ coin gives $2$ coins to his neighbor on the right, and each person who receives $2$ coins gives $1$ to his neighbor on the right. If someone is left without coins, he immediately leaves the table and takes no further part in the process. Find all positive integers $n$ for which some person will gather all the coins after some time.",
+          "problem_orig": "Alrededor de una mesa hay $n$ personas numeradas $1, 2, \\ldots, n$ en sentido contrario al de las agujas del reloj. Cada uno tiene una moneda de $1$ peso. La persona $1$ le da su moneda a su vecino de la derecha, el número $2$. Luego la persona $2$ le da dos monedas a su vecino de la derecha, la persona número $3$. Así siguiendo, cada persona que recibe $1$ moneda le da $2$ monedas a su vecino de la derecha, y cada persona que recibe $2$ monedas le da $1$ a su vecino de la derecha. Si alguno se queda sin monedas, inmediatamente abandona la mesa y no toma parte del proceso nunca más. Hallar todos los enteros positivos $n$ para los cuales alguna persona reunirá todas las monedas al cabo de un cierto tiempo.",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "A positive integer must be written in each cell of a $2016\\times 2016$ board so that the $4032$ sums of the rows and of the columns are distinct. Find the minimum possible value of the sum of all the numbers on the board.",
+          "problem_orig": "Hay que escribir un número entero positivo en cada casilla de un tablero de $2016\\times 2016$ de modo que las $4032$ sumas de las filas y de las columnas sean distintas. Hallar el mínimo valor posible de la suma de todos los números del tablero.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Let $ABC$ be an acute triangle and $X$ an interior point such that $\\angle AXB=90^\\circ+\\angle ACB$. Let $M$ and $N$ be the feet of the perpendiculars from $X$ to sides $BC$ and $CA$, respectively. Let $Y$ be the intersection point of the lines through $M$ and $N$ perpendicular to $AC$ and $BC$ respectively. Prove that $\\angle AYB=90^\\circ$.",
+          "problem_orig": "Sean $ABC$ un triángulo acutángulo y $X$ un punto interior tal que $\\angle AXB=90^\\circ+\\angle ACB$. Sean $M$ y $N$ los pies de las perpendiculares trazadas desde $X$ hacia los lados $BC$ y $CA$, respectivamente. Sea $Y$ el punto de intersección de las rectas que pasan por $M$ y $N$ perpendiculares a $AC$ y $BC$ respectivamente. Demostrar que $\\angle AYB=90^\\circ$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Let $p$ and $q$ be real numbers such that $0<q<1<p$. An infinite sequence of rectangles $R_n=a_n\\times b_n$, $n=1,2,\\ldots$, is admissible if:\n(i) $a_{n+1}=qa_n$ for each $n\\geq 1$;\n(ii) $b_n\\leq b_{n+1}\\leq 2$ for each $n\\geq 1$;\n(iii) each rectangle $R_n$ is white or black, $n=1,2,\\ldots$;\n(iv) for each $n\\geq 2$ the rectangle $R_n$ is black if and only if $qb_n\\geq pb_{n-1}$.\nLet $N$ be the sum of the areas of the black rectangles and $B$ that of the white ones in an admissible sequence. Find the smallest number $r$ such that $\\frac{N}{B}<r$ for every admissible sequence.",
+          "problem_orig": "Sean $p$ y $q$ números reales tales que $0<q<1<p$. Una sucesión infinita de rectángulos $R_n=a_n\\times b_n$, $n=1,2,\\ldots$, es admisible si:\n(i) $a_{n+1}=qa_n$ para cada $n\\geq 1$;\n(ii) $b_n\\leq b_{n+1}\\leq 2$ para cada $n\\geq 1$;\n(iii) cada rectángulo $R_n$ es blanco o negro, $n=1,2,\\ldots$;\n(iv) para cada $n\\geq 2$ el rectángulo $R_n$ es negro si y sólo si $qb_n\\geq pb_{n-1}$.\nSea $N$ la suma de las áreas de los rectángulos negros y $B$ la de los blancos en una sucesión admisible. Hallar el menor número $r$ tal que $\\frac{N}{B}<r$ para toda sucesión admisible.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Given an odd positive integer $n$, the list of distinct remainders of the powers of $2$ upon division by $n$ is written on a blackboard in increasing order. For example, if $n=9$, then the numbers $1, 2, 4, 5, 7, 8$ are written on the blackboard. Determine whether it is always possible to find $n$ from this list of numbers.",
+          "problem_orig": "Dado un entero positivo $n$ impar, se escribe en una pizarra en orden creciente la lista de restos distintos de las potencias de $2$ en la división por $n$. Por ejemplo, si $n=9$, entonces se escribe en la pizarra los números $1, 2, 4, 5, 7, 8$. Determinar si a partir de esta lista de números siempre es posible hallar $n$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Let $n$ be a positive integer. In the interior of a convex polygon there are exactly $4n^2+1$ points with integer coordinates. Each of these points is painted red or blue. Prove that it is possible to choose $n+1$ points of the same color that are collinear.",
+          "problem_orig": "Sea $n$ un entero positivo. En el interior de un polígono convexo hay exactamente $4n^2+1$ puntos de coordenadas enteras. Cada uno de estos puntos se pinta de rojo o de azul. Demostrar que es posible elegir $n+1$ puntos del mismo color que sean colineales.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "Two players $A$ and $B$ play the following game: $A$ places several indistinguishable coins on the table, some genuine and others fake. He announces that there are more genuine coins than fake ones; moreover, $A$ knows exactly which coins are genuine. A move of the game goes as follows: $B$ chooses any two coins; $A$ tells him whether they are of the same type (both genuine or both fake) or of different types (one genuine and one fake); finally $A$ removes from the game forever one of the two coins that $B$ chose. $B$ has to choose exactly one coin after some moves, and at that moment the game ends. $B$ wins if the coin he chose is genuine, and loses if the coin is fake. Determine whether $B$ has a winning strategy.",
+          "problem_orig": "Dos jugadores $A$ y $B$ juegan al siguiente juego: $A$ coloca varias monedas indistinguibles sobre la mesa, algunas auténticas y otras falsas. Anuncia que hay más monedas auténticas que falsas; además, $A$ sabe exactamente cuáles son las monedas auténticas. Una movida del juego se desarrolla de la siguiente manera: $B$ elige cualesquiera dos monedas; $A$ le dice si son del mismo tipo (ambas auténticas o ambas falsas) o si son de tipos diferentes (una auténtica y una falsa); finalmente $A$ remueve del juego para siempre una de las dos monedas que $B$ eligió. $B$ tiene que elegir exactamente una moneda después de algunas movidas, y en ese instante el juego termina. $B$ gana si la moneda que eligió es auténtica, y pierde si la moneda es falsa. Determinar si $B$ tiene estrategia ganadora.",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "There are $1500$ nonnegative integers written at positions $1, 2, \\ldots, 1500$ around a circle. An allowed move consists of selecting $3$ numbers $a, b, c$ at consecutive positions, with $a\\geq 2$ (ordered in that order in one of the two possible directions) and replacing them by $a-2, b+1, c+1$. Initially the given numbers are $1000$ at position $1$ and $0$ at the rest.\n(a) Can we obtain zeros at all positions except $101$ and $102$?\n(b) Can we obtain $800$ and $200$ at positions $100$ and $101$ respectively?\n(c) Can we obtain $700$ and $300$ at positions $100$ and $101$ respectively?",
+          "problem_orig": "Se tienen $1500$ enteros no negativos escritos en las posiciones $1, 2, \\ldots, 1500$ alrededor de una circunferencia. Una movida permitida consiste en seleccionar $3$ números $a, b, c$ en posiciones consecutivas, con $a\\geq 2$ (ordenados en ese orden en una de las dos posibles direcciones) y reemplazarlos por $a-2, b+1, c+1$. Inicialmente los números dados son $1000$ en la posición $1$ y $0$ en las restantes.\n(a) ¿Podemos obtener ceros en todas las posiciones excepto la $101$ y la $102$?\n(b) ¿Podemos obtener $800$ y $200$ en las posiciones $100$ y $101$ respectivamente?\n(c) ¿Podemos obtener $700$ y $300$ en las posiciones $100$ y $101$ respectivamente?",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Let $ABCD$ be a convex quadrilateral with sides $AB$, $BC$, $CD$, $DA$, inscribed in a circle. The lines $BC$ and $AD$ meet at $G$ ($C$ is between $B$ and $G$). The lines $AB$ and $CD$ meet at $E$ ($A$ is between $B$ and $E$). The circle with diameter $EG$ meets line $BC$ at $H$ ($H\\neq G$) and $EC$ at $I$ ($I\\neq E$). Prove that the line $HI$ passes through the midpoint of $BD$.",
+          "problem_orig": "Sea $ABCD$ un cuadrilátero convexo con lados $AB$, $BC$, $CD$, $DA$, inscrito en una circunferencia. Las rectas $BC$ y $AD$ se cortan en $G$ ($C$ está entre $B$ y $G$). Las rectas $AB$ y $CD$ se cortan en $E$ ($A$ está entre $B$ y $E$). La circunferencia de diámetro $EG$ corta a la recta $BC$ en $H$ ($H\\neq G$) y a $EC$ en $I$ ($I\\neq E$). Demostrar que la recta $HI$ pasa por el punto medio de $BD$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Find all positive integers $a, b$ such that each cell of an $a\\times b$ board can be colored white or black, with at least one black cell, in such a way that every cell has an even number of black neighbors.\nNote: Two cells are neighbors if they have exactly one side in common.",
+          "problem_orig": "Hallar todos los enteros positivos $a, b$ tales que cada casilla de un tablero $a\\times b$ se puede colorear de blanco o negro, con al menos una casilla negra, de modo tal que cada casilla tenga una cantidad par de vecinas negras.\nAclaración: Dos casillas son vecinas si tienen exactamente un lado en común.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Let $ABCD$ be a convex quadrilateral with sides $AB$, $BC$, $CD$, $DA$, such that $\\angle A=\\angle C$ and $AB=AD$. On the bisector of angle $\\angle BCD$ lie the points $P$ and $Q$, different from $C$, such that $BC=BP$ and $DC=DQ$. Prove that $AP=AQ$.",
+          "problem_orig": "Sea $ABCD$ un cuadrilátero convexo, con lados $AB$, $BC$, $CD$, $DA$, tal que $\\angle A=\\angle C$ y $AB=AD$. Sobre la bisectriz del ángulo $\\angle BCD$ están los puntos $P$ y $Q$, distintos de $C$, tales que $BC=BP$ y $DC=DQ$. Demostrar que $AP=AQ$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Two players, $A$ and $B$, play on a rectangular board of $1\\times 2017$. In turns, they write $+1$ or $-1$ in an empty cell; $A$ plays first. If someone writes a number in a cell adjacent to another one that has the opposite number, that player loses and the game ends. If this does not happen and the whole board is filled, then $B$ wins. Determine which of the players has a winning strategy, that is, who can ensure victory independently of how his opponent plays.",
+          "problem_orig": "Dos jugadores, $A$ y $B$ juegan en un tablero rectangular de $1\\times 2017$. Por turnos, escriben $+1$ o $-1$ en una casilla vacía; $A$ juega primero. Si alguno escribe un número en una casilla adyacente a otra que tiene el número opuesto, dicho jugador pierde y el juego finaliza. Si esto no ocurre y se completa todo el tablero, entonces gana $B$. Determinar cuál de los jugadores tiene una estrategia ganadora, o sea, quién puede asegurarse la victoria independientemente de cómo juegue su rival.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "Let $a_1, a_2, \\ldots, a_n$ be fixed real numbers, all different from $0$. Find all $n$-tuples $(r_1, r_2, \\ldots, r_n)$ of real numbers for which the inequality $$\\sum_{i=1}^{n} r_i(x_i-a_i)\\leq\\sqrt{\\sum_{i=1}^{n}x_i^2}-\\sqrt{\\sum_{i=1}^{n}a_i^2}$$ holds for all real numbers $x_1, x_2, \\ldots, x_n$.",
+          "problem_orig": "Sean $a_1, a_2, \\ldots, a_n$ números reales fijos, todos distintos de $0$. Encontrar todas las $n$-uplas $(r_1, r_2, \\ldots, r_n)$ de números reales para las cuales la desigualdad $$\\sum_{i=1}^{n} r_i(x_i-a_i)\\leq\\sqrt{\\sum_{i=1}^{n}x_i^2}-\\sqrt{\\sum_{i=1}^{n}a_i^2}$$ se cumple para todos los números reales $x_1, x_2, \\ldots, x_n$.",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "A positive integer is written in each box of a $4\\times 4$ board, so that the $16$ numbers are all different. For every row and every column, the number written in one of its boxes equals the sum of the remaining three. Let $M$ be the greatest of the $16$ numbers.\nFind the minimum possible value of $M$."
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Consider $2018$ points placed on the vertices of regular hexagons as shown in the picture:\nA bee and a beetle play the following game: initially, the bee chooses one of the $2018$ points and paints it yellow; then, the beetle chooses one of the $2017$ points that have not been painted and paints it green. They continue playing in this way: the bee chooses one unpainted point and paints it yellow and, then, the beetle chooses one unpainted point and paints it green. When all points have been painted, if there is an equilateral triangle with its three vertices painted the same color, the bee wins. Otherwise, the beetle wins.\nDetermine which of them has a winning strategy.\n\nhttps://raw.githubusercontent.com/Eisatopon/national-olympiads-bank/main/images/rio2_2018_d1_p2_fig.png"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Let $ABC$ be an acute-angled and scalene triangle, $\\omega$ its incircle and $\\omega'$ the excircle relative to the vertex $A$. The circles $\\omega$ and $\\omega'$ are tangent to $BC$ at $P$ and $P'$ respectively. Let $\\Gamma$ be the circumference passing through $B$ and $C$ that is tangent to $\\omega$ in a point $Q$, and $\\Gamma'$ be the circumference passing through $B$ and $C$ that is tangent to $\\omega'$ in a point $Q'$. The lines $PQ$ and $P'Q'$ intersect in $N$. Prove that $AN$ is perpendicular to $BC$."
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Let $n$ be a positive integer. Prove that $n(2^n-1)$ can be expressed as a sum of $n$ distinct powers of $2$."
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Let $ABC$ be an acute-angled and scalene triangle. Consider the altitudes $BE$ and $CD$, that intersect in $H$. The bisector of the angle $\\angle BAC$ intersects the altitudes $BE$ and $CD$ in $P$ and $Q$ respectively. Let $T$ be the orthocenter of the triangle $HPQ$. Prove that the triangles $TDA$ and $TEA$ have the same area."
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "Each cell in an $8\\times 8$ board is painted white or black, in such a way that every $2\\times 3$ or $3\\times 2$ rectangle contains at least two black cells having a common edge. What is the minimum number of black cells that there can be in the board?"
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "Let $a, b, c$ be positive integers such that $$a^2+b^2+c^2=(a-b)^2+(b-c)^2+(c-a)^2.$$\nSuppose that one of the numbers $a, b, c$ is a perfect square. Prove that the other two are also perfect squares.",
+          "problem_orig": "Sean $a, b, c$ enteros positivos tales que $$a^2+b^2+c^2=(a-b)^2+(b-c)^2+(c-a)^2.$$\nSuponga que uno de los números $a, b, c$ es cuadrado perfecto. Demuestre que los otros dos también lo son.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "On a circle the points $A, B, C, D, E$ and $F$ are marked, in order, such that $AB=BD$, $CE=EF$ and $BC>DE$.\nLet $H$ be a point on $AC$ such that $BH$ is perpendicular to $AE$.\nProve that the lines $CD$, $BE$ and the parallel to $AF$ through $H$ are concurrent.",
+          "problem_orig": "En una circunferencia se marcan, en orden, los puntos $A, B, C, D, E$ y $F$, de modo que $AB=BD$, $CE=EF$ y $BC>DE$.\nSea $H$ un punto en $AC$ tal que $BH$ es perpendicular a $AE$.\nDemuestre que las rectas $CD$, $BE$ y la paralela a $AF$ por $H$ concurren.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Let $S$ be a collection of $2n+1$ numbers less than or equal to $2^n$ with the following property: the product of any $n$ numbers of $S$ divides the product of the remaining $n+1$ numbers of $S$.\nProve that $S$ contains at least one repeated number.",
+          "problem_orig": "Sea $S$ una colección de $2n+1$ números menores o iguales que $2^n$ con la siguiente propiedad: el producto de cualesquiera $n$ números de $S$ divide al producto de los restantes $n+1$ números de $S$.\nDemuestre que $S$ contiene al menos un número repetido.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "In how many ways can the numbers from $1$ to $2019$ be placed on a circle so that there exists some positive integer $m$, $2\\leq m\\leq 2018$, such that any sum of $m$ consecutive numbers on the circle is a multiple of $m$?\nNote: Two configurations are considered equal if one can be obtained from the other by a rotation.",
+          "problem_orig": "¿De cuántas maneras se pueden colocar los números del $1$ al $2019$ en una circunferencia de modo que exista algún entero positivo $m$, $2\\leq m\\leq 2018$, tal que cualquier suma de $m$ números consecutivos de la circunferencia sea múltiplo de $m$?\nAclaración: Dos configuraciones se consideran iguales si una se puede obtener a partir de la otra por medio de una rotación.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Determine whether there exists a positive integer $n$ such that $3^n+101n$ is a perfect square.",
+          "problem_orig": "Determine si existe un entero positivo $n$ tal que $3^n+101n$ es un cuadrado perfecto.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "A sequence $a_1,a_2,\\ldots,a_n$ of $n\\geq 2$ positive integers is called steep if it satisfies $$\\frac{a_n}{a_{n-1}}\\geq\\frac{a_{n-1}}{a_{n-2}}\\geq\\cdots\\geq\\frac{a_2}{a_1}>1.$$\na) Find, for each $n$, a steep sequence $a_1,a_2,\\ldots,a_n$ with $a_n<n^2$.\nb) Prove that if $a_1,a_2,\\ldots,a_n$ is steep then $a_n\\geq\\frac{3}{4}n^2-n$.",
+          "problem_orig": "Una sucesión $a_1,a_2,\\ldots,a_n$ de $n\\geq 2$ enteros positivos se dice empinada si satisface $$\\frac{a_n}{a_{n-1}}\\geq\\frac{a_{n-1}}{a_{n-2}}\\geq\\cdots\\geq\\frac{a_2}{a_1}>1.$$\na) Halle, para cada $n$, una sucesión empinada $a_1,a_2,\\ldots,a_n$ con $a_n<n^2$.\nb) Demuestre que si $a_1,a_2,\\ldots,a_n$ es empinada entonces $a_n\\geq\\frac{3}{4}n^2-n$.",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "In how many ways can the integers from $2$ to $2022$ inclusive be arranged so that the first is a multiple of $1$, the second is a multiple of $2$, the third is a multiple of $3$, and so on until the last one is a multiple of $2021$?",
+          "problem_orig": "¿De cuántas maneras se pueden ordenar los números enteros desde el $2$ hasta el $2022$ inclusive de modo que el primero sea múltiplo de $1$, el segundo sea múltiplo de $2$, el tercero sea múltiplo de $3$, y así sucesivamente hasta que el último sea múltiplo de $2021$?",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Let $m,n\\geq 2$. We want to completely cover an $m\\times n$ grid board, without gaps or overlaps, using exclusively pieces of the following two types:\n• type $A$: a $2\\times 2$ square.\n• type $B$: an L-shaped piece with five cells, in other words, the $3\\times 3$ square without its upper right $2\\times 2$ square.\nEach piece of type $A$ must cover exactly $4$ cells of the board and each piece of type $B$ must cover exactly $5$ cells of the board. Rotating the pieces is allowed. Determine all pairs $(m,n)$ for which this can be done.",
+          "problem_orig": "Sean $m,n\\geq 2$. Se desea cubrir completamente un tablero cuadriculado de $m\\times n$, sin huecos ni superposiciones, usando exclusivamente piezas de los siguientes dos tipos:\n• tipo $A$: Un cuadrado $2\\times 2$.\n• tipo $B$: Un piezo en forma de $L$ con cinco celdas, en otras palabras, el cuadrado $3\\times 3$ sin el cuadrado superior derecho $2\\times 2$.\nCada pieza de tipo $A$ debe cubrir exactamente $4$ casillas del tablero y cada pieza de tipo $B$ debe cubrir exactamente $5$ casillas del tablero. Está permitido girar las piezas. Determine todos los pares $(m,n)$ para los cuales esto se puede hacer.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Let $ABC$ be a triangle with $AB<AC$. On the bisector of angle $\\angle BAC$ two points $X$ and $Y$ are marked such that $X$ is between $A$ and $Y$ and $BX$ is parallel to $CY$. Let $Z$ be the reflection of $X$ in $BC$. Let $P$ be the intersection point of lines $YZ$ and $BC$. If the lines $BY$ and $CX$ meet at $K$, prove that $KA=KP$.",
+          "problem_orig": "Sea $ABC$ un triángulo con $AB<AC$. En la bisectriz del ángulo $\\angle BAC$ se marcan dos puntos $X$ e $Y$ tales que $X$ está entre $A$ e $Y$ y $BX$ es paralela a $CY$. Sea $Z$ el simétrico de $X$ con respecto a $BC$. Sea $P$ el punto de intersección de las rectas $YZ$ y $BC$. Si las rectas $BY$ y $CX$ se cortan en $K$, demuestre que $KA=KP$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Let $ABCD$ be a parallelogram whose diagonals meet at $M$. The point $N$ lies in the interior of triangle $AMB$ such that $\\angle AND=\\angle BNC$. Prove that $\\angle MNC=\\angle NDA$ and that $\\angle MND=\\angle NCB$.",
+          "problem_orig": "Sea $ABCD$ un paralelogramo cuyas diagonales se cortan en $M$. El punto $N$ está en el interior del triángulo $AMB$ de modo tal que $\\angle AND=\\angle BNC$. Demuestre que $\\angle MNC=\\angle NDA$ y que $\\angle MND=\\angle NCB$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Let $n$ be a positive integer. We want to form pairs with the integers from $1$ to $4n$ inclusive, so that in each of them the product of the numbers is a perfect square. Each number can be in at most one pair and the two numbers of each pair must be different. Determine for each $n$ the maximum number of pairs that can be formed.",
+          "problem_orig": "Sea $n$ un entero positivo. Con los números enteros del $1$ al $4n$ inclusive se quiere formar parejas, de manera que en cada una de ellas el producto de los números sea un cuadrado perfecto. Cada número puede estar en a lo sumo una pareja y los dos números de cada pareja deben ser diferentes. Determine para cada $n$ la máxima cantidad de parejas que se pueden formar.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "Let $N(a,b)$ be the number of ways to cover a board of $a$ rows and $b$ columns with domino tiles. Let also $N^*(a,2b+1)$ be the number of ways to cover a board of $a$ rows and $2b+1$ columns with domino tiles with no vertical tiles in the central column. Prove that $$N^*(2m,2n+1)=2^m N(2m,n)N(2m,n-1).$$",
+          "problem_orig": "Sea $N(a,b)$ la cantidad de formas de cubrir un tablero de $a$ filas y $b$ columnas con fichas de dominó. Sea además $N^*(a,2b+1)$ la cantidad de formas de cubrir un tablero de $a$ filas y $2b+1$ columnas con fichas de dominó sin que haya fichas verticales en la columna central. Demuestre que $$N^*(2m,2n+1)=2^m N(2m,n)N(2m,n-1).$$",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "An integer $n\\geq 3$ is called a polygonal Pythagorean number if there exist pairwise distinct positive integers that can be placed at the vertices of a regular $n$-gon so that the sum of the squares of the numbers at any two consecutive vertices is a perfect square. For example, $3$ is a polygonal Pythagorean number because placing $44$, $117$ and $240$ at the vertices of a triangle, we observe that $$44^2+117^2=125^2,\\quad 117^2+240^2=267^2,\\quad\\text{and}\\quad 240^2+44^2=244^2.$$\nDetermine all polygonal Pythagorean integers.",
+          "problem_orig": "Un número entero $n\\geq 3$ se dice que es un número pitagórico poligonal si existen enteros positivos distintos dos a dos que pueden colocarse en los vértices de un $n$-ágono regular de manera que la suma de los cuadrados de los números de cualesquiera dos vértices consecutivos sea un cuadrado perfecto. Por ejemplo, $3$ es un pitagórico poligonal porque colocando $44$, $117$ y $240$ en los vértices de un triángulo, observamos que $$44^2+117^2=125^2,\\quad 117^2+240^2=267^2,\\quad\\text{y}\\quad 240^2+44^2=244^2.$$\nDeterminar todos los enteros pitagóricos poligonales.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Let $ABCD$ be a convex quadrilateral such that $AB=CD$, $\\angle BCD=2\\angle BAD$, $\\angle ABC=2\\angle ADC$ and $\\angle BAD\\neq\\angle ADC$. Determine the measure of the angle between the diagonals $AC$ and $BD$.",
+          "problem_orig": "Sea $ABCD$ un cuadrilátero convexo tal que $AB=CD$, $\\angle BCD=2\\angle BAD$, $\\angle ABC=2\\angle ADC$ y $\\angle BAD\\neq\\angle ADC$. Determinar la medida del ángulo entre las diagonales $AC$ y $BD$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Let $n>d>0$ be integers. Ana, Beto and Carlitos play blind man's buff on an infinite grid. Initially, Ana and Carlitos are on cells at distance $n$, and a candy is on a cell at distance $d$ from Carlitos. Carlitos is blindfolded and only sees his own cell. Ana and Beto can see everything. The following moves are performed alternately.\n1. Carlitos moves to an adjacent cell. If he finds Ana, Carlitos loses. If he finds the candy, but not Ana, Carlitos wins. If the cell was empty, Beto chooses to shout \"hot\" or \"cold\" at his discretion.\n2. Ana moves to an adjacent cell. If Carlitos or the candy is on it, Ana wins. Otherwise, the game continues.\nDetermine, for each $d$, the smallest $n$ such that Beto and Carlitos can coordinate a strategy to ensure Carlitos's victory, regardless of the initial positions of Ana, Carlitos and the candy.\nNOTE: Two cells are adjacent if they share a side. The distance between two cells $X$ and $Y$ is the smallest $p$ such that there exist cells $X=X_0,X_1,\\ldots,X_p=Y$ with $X_i$ adjacent to $X_{i-1}$ for $i=1,\\ldots,p$.",
+          "problem_orig": "Sean $n>d>0$ enteros. Ana, Beto y Carlitos juegan al gallo ciego en una cuadrícula infinita. Inicialmente, Ana y Carlitos están en casillas a distancia $n$, y un dulce está en una casilla a distancia $d$ de Carlitos. Carlitos tiene los ojos vendados y sólo ve su casilla. Ana y Beto pueden ver todo. Se realizan alternadamente los siguientes movimientos.\n1. Carlitos se mueve a una casilla adyacente. Si encuentra a Ana, Carlitos pierde. Si encuentra al dulce, pero no a Ana, gana Carlitos. Si la casilla estaba vacía, Beto elige gritar \"caliente\" o \"frío\" según su criterio.\n2. Ana se mueve a una casilla adyacente. Si en ella está Carlitos o el dulce, Ana gana. Si no, el juego continúa.\nDetermine, para cada $d$, el menor $n$ tal que Beto y Carlitos pueden coordinar una estrategia para asegurarse la victoria de Carlitos, sin importar las posiciones iniciales de Ana, Carlitos y el dulce.\nACLARACIÓN: Dos casillas son adyacentes si comparten un lado en común. La distancia entre dos casillas $X$ e $Y$ es el menor $p$ tal que existen casillas $X=X_0,X_1,\\ldots,X_p=Y$ con $X_i$ adyacente a $X_{i-1}$ para $i=1,\\ldots,p$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "A set of points is anti-parallelogramic if no four of its points are the vertices of a parallelogram. Given a set of $2023$ points in the plane, no three of them collinear, prove that it contains an anti-parallelogramic set of $17$ points.",
+          "problem_orig": "Un conjunto de puntos es antiparalelográmico si cualesquiera cuatro de sus puntos no son vértices de un paralelogramo. Dado un conjunto de $2023$ puntos en el plano, sin tres de ellos colineales, demostrar que contiene un conjunto antiparalelográmico de $17$ puntos.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "We say that a positive integer $N$ is rioplatense if it satisfies the following two conditions:\n• It is possible to find $34$ consecutive integers such that their product is divisible by $N$ but none of them is divisible by $N$.\n• It is impossible to find $30$ consecutive integers such that their product is divisible by $N$ but none of them is divisible by $N$.\nDetermine all rioplatense integers.",
+          "problem_orig": "Decimos que un entero positivo $N$ es rioplatense si cumple las siguientes dos condiciones:\n• Es posible encontrar $34$ enteros consecutivos tales que su producto sea divisible por $N$ pero ninguno de ellos sea divisible por $N$.\n• Es imposible encontrar $30$ enteros consecutivos tales que su producto sea divisible por $N$ pero ninguno de ellos sea divisible por $N$.\nDeterminar todos los enteros rioplatenses.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "Let $\\mathbb{Z}$ be the set of integers. Determine all functions $f:\\mathbb{Z}\\to\\mathbb{Z}$ such that $$f(x+f(y+1))+f(xy)=f(x+1)(f(y)+1)$$ for any integers $x,y$.",
+          "problem_orig": "Sea $\\mathbb{Z}$ el conjunto de los enteros. Determinar todas las funciones $f:\\mathbb{Z}\\to\\mathbb{Z}$ tales que $$f(x+f(y+1))+f(xy)=f(x+1)(f(y)+1)$$ para cualesquiera $x,y$ enteros.",
+          "orig_lang": "es"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "Ana draws a grid board that has at least $20$ rows and at least $24$ columns. Then, Beto must completely cover that board, without gaps or overlaps, using only pieces of the following two types:\nEach piece must cover exactly $4$ or $3$ cells of the board, as the figure shows, without going outside the board.\nRotating the pieces is allowed and it is not necessary to use all types of piece.\nExplain why, no matter how many rows and how many columns Ana's board has, Beto will always be able to accomplish his task.\n\nhttps://raw.githubusercontent.com/Eisatopon/national-olympiads-bank/main/images/rio2_2024_d1_p1_fig.png",
+          "problem_orig": "Ana dibuja un tablero cuadriculado que tiene al menos $20$ filas y al menos $24$ columnas. Luego, Beto debe cubrir completamente ese tablero, sin huecos ni superposiciones, usando únicamente piezas de los siguientes dos tipos:\nCada pieza debe cubrir exactamente $4$ o $3$ casillas del tablero, como muestra la figura, sin salirse del tablero.\nEstá permitido girar las piezas y no hace falta usar todos los tipos de pieza.\nExplicar por qué, sin importar cuántas filas y cuántas columnas tenga el tablero de Ana, Beto siempre podrá cumplir su tarea.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Let $ABC$ be a triangle with $AB<AC$, incenter $I$ and circumcircle $\\omega$. Let $D$ be the intersection of the external bisector of angle $\\angle BAC$ with line $BC$. Let $E$ be the midpoint of the arc $BC$ of $\\omega$ not containing $A$. Let $M$ be the midpoint of $DI$ and $X$ the intersection of $EM$ with $\\omega$. Prove that $IX$ and $EM$ are perpendicular.",
+          "problem_orig": "Sea $ABC$ un triángulo con $AB<AC$ de incentro $I$ y circuncírculo $\\omega$. Sea $D$ la intersección de la bisectriz externa del ángulo $\\angle BAC$ con la recta $BC$. Sea $E$ el punto medio del arco $BC$ de $\\omega$ que no contiene a $A$. Sean $M$ el punto medio de $DI$ y $X$ la intersección de $EM$ con $\\omega$. Probar que $IX$ y $EM$ son perpendiculares.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Let $a$, $b$, $c$ be positive integers. Prove that for infinitely many odd positive integers $n$ there exists an integer $m>n$ such that $a^n+b^n+c^n$ divides $a^m+b^m+c^m$.",
+          "problem_orig": "Sean $a$, $b$, $c$ enteros positivos. Demostrar que para infinitos enteros positivos impares $n$ existe $m>n$ entero tal que $a^n+b^n+c^n$ divide a $a^m+b^m+c^m$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Let $N$ be a positive integer. A nondecreasing sequence $a_1\\leq a_2\\leq\\cdots$ of positive integers is called $N$-rioplatense if there exists an index $i$ such that $N=\\frac{i}{a_i}$.\nProve that every $2024$-rioplatense sequence is $k$-rioplatense for $k=1,2,3,\\ldots,2023$.",
+          "problem_orig": "Sea $N$ un entero positivo. Una sucesión no decreciente $a_1\\leq a_2\\leq\\cdots$ de enteros positivos se dice $N$-rioplatense si existe un índice $i$ tal que $N=\\frac{i}{a_i}$.\nProbar que toda sucesión $2024$-rioplatense es $k$-rioplatense para $k=1,2,3,\\ldots,2023$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Let $n$ be a positive integer. Ana and Beto play on a $2\\times n$ board (with $2$ rows and $n$ columns). First, Ana writes a digit from $1$ to $9$ in each cell of the board, in such a way that in each column the two digits written are different. Then Beto erases one digit from each column. Reading from left to right the digits that were left unerased, an $n$-digit number is formed. Beto wins if this number is a multiple of $n$; otherwise, Ana wins. Determine which of the two players has a winning strategy in the following cases:\n(a) $n=1001$,\n(b) $n=1003$.",
+          "problem_orig": "Sea $n$ un entero positivo. Ana y Beto juegan en un tablero de $2\\times n$ (con $2$ filas y $n$ columnas). Primero, Ana escribe un dígito del $1$ al $9$ en cada casilla del tablero, de manera tal que en cada columna los dos dígitos escritos sean distintos. Luego Beto borra un dígito de cada columna. Leyendo de izquierda a derecha los dígitos que quedaron sin borrar se forma un número de $n$ dígitos. Beto gana si este número es múltiplo de $n$; en caso contrario, gana Ana. Determinar cuál de los dos jugadores tiene una estrategia ganadora en los siguientes casos:\n(a) $n=1001$,\n(b) $n=1003$.",
+          "orig_lang": "es"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "Let $ABC$ be a triangle with $\\angle BAC=90^\\circ$ and $AB>AC$. Let $D$ be the foot of the altitude from $A$ to $BC$, $M$ the midpoint of $BC$ and $A'$ the reflection of $A$ in $D$. The perpendicular bisector of $DM$ meets lines $AB$ and $A'C$ at $P$ and $Q$, respectively. Let $K$ be the intersection of lines $A'C$ and $AB$. Prove that $PQ$ is tangent to the circumcircle of triangle $QDK$.",
+          "problem_orig": "Sea $ABC$ un triángulo con $\\angle BAC=90^\\circ$ y $AB>AC$. Sean $D$ el pie de la altura por $A$ a $BC$, $M$ el punto medio de $BC$ y $A'$ el reflejo de $A$ por $D$. La mediatriz de $DM$ corta a las rectas $AB$ y $A'C$ en $P$ y $Q$, respectivamente. Sea $K$ la intersección de las rectas $A'C$ y $AB$. Probar que $PQ$ es tangente a la circunferencia circunscrita al triángulo $QDK$.",
+          "orig_lang": "es"
+        }
+      ]
+    }
+  ]
+}
