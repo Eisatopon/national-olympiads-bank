@@ -534,6 +534,80 @@
           "problem": "(a) Let $g: \\mathbb{R} \\to (-1, 1)$ be the bijection given by $$g(x) = \\tanh(x) = \\frac{e^{2x} - 1}{e^{2x} + 1}.$$ Given $r \\in [0, 1)$, prove that there exists $\\lambda(r) \\in [0, 1)$ with the following property: for every rational function $$f(x) = \\frac{ax+b}{cx+d}$$ with $a, b, c, d$ being real numbers and $|d| > |c|$, such that $f((-1, 1)) \\subset (-r, r)$, we have $$|(g^{-1} \\circ f \\circ g)'(x)| \\le \\lambda(r), \\quad \\forall x \\in \\mathbb{R}.$$\n(b) Determine the smallest possible value $\\lambda = \\lambda(r)$ from the previous part."
         }
       ]
+    },
+    {
+      "year": 2026,
+      "problems": [
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 1,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Let $\\lambda \\in \\mathbb{R}$ with $\\lambda \\neq 0$ and $|\\lambda| \\neq 1$, and let $f : \\mathbb{R} \\to \\mathbb{R}$ be a function such that\n\n(i) $f(\\lambda x) = \\lambda f(x)$ for all $x \\in \\mathbb{R}$;\n\n(ii) the limit $\\displaystyle\\lim_{x \\to 0} \\frac{f(x)}{x}$ exists and is finite.\n\nProve that there exists $a \\in \\mathbb{R}$ such that $f(x) = ax$ for all $x \\in \\mathbb{R}$.",
+          "problem_orig": "Sejam $\\lambda \\in \\mathbb{R}$ com $\\lambda \\neq 0$ e $|\\lambda| \\neq 1$, e $f : \\mathbb{R} \\to \\mathbb{R}$ uma função tal que\n\n(i) $f(\\lambda x) = \\lambda f(x)$ para todo $x \\in \\mathbb{R}$;\n\n(ii) existe e é finito o limite $\\displaystyle\\lim_{x \\to 0} \\frac{f(x)}{x}$.\n\nProve que existe $a \\in \\mathbb{R}$ tal que $f(x) = ax$ para todo $x \\in \\mathbb{R}$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 2,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Let $k$ be a positive odd integer. Determine all Riemann-integrable functions $f : [0,1] \\to \\mathbb{R}$ such that\n\n$$\\int_0^x f(t)\\,dt = f(x)^k + f(x), \\quad \\text{for all } x \\in [0,1].$$",
+          "problem_orig": "Seja $k$ um inteiro ímpar positivo. Determine todas as funções $f : [0,1] \\to \\mathbb{R}$, integráveis (a Riemann), tais que\n\n$$\\int_0^x f(t)\\,dt = f(x)^k + f(x), \\quad \\text{para todo } x \\in [0,1].$$",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 3,
+          "topics": [
+            "Number Theory",
+            "Analysis"
+          ],
+          "problem": "Given a rational $x = \\frac{p}{q}$, with $p, q$ integers, $q > 0$ and $\\gcd(p,q) = 1$, we define $\\mathrm{den}(x) = q$.\n\nLet $k$ be a positive integer and $P(x) \\in \\mathbb{R}[x]$ a polynomial of degree $k$. Prove that there exists a constant $c > 0$ such that, for every positive integer $n$,\n\n$$\\#\\{x \\in \\mathbb{Q} : P(x) \\in \\mathbb{Q},\\ |P(x)| \\le n,\\ \\mathrm{den}(P(x)) \\le n\\} \\le c \\cdot n^{3/k}.$$",
+          "problem_orig": "Dado um racional $x = \\frac{p}{q}$, com $p, q$ inteiros, $q > 0$ e $\\mathrm{mdc}(p,q) = 1$, definimos $\\mathrm{den}(x) = q$.\n\nSejam $k$ um inteiro positivo e $P(x) \\in \\mathbb{R}[x]$ um polinômio de grau $k$. Prove que existe uma constante $c > 0$ tal que, para todo inteiro positivo $n$,\n\n$$\\#\\{x \\in \\mathbb{Q} : P(x) \\in \\mathbb{Q},\\ |P(x)| \\le n,\\ \\mathrm{den}(P(x)) \\le n\\} \\le c \\cdot n^{3/k}.$$",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 4,
+          "topics": [
+            "Combinatorics",
+            "Geometry"
+          ],
+          "problem": "Consider an equilateral triangle $ABC$. A ray of light enters the interior of the triangle through the vertex $A$ and makes $n$ elastic reflections off the sides of the triangle, until it exits through one of the vertices of the triangle.\n\n(a) Compute the number of possible paths for $n = 2026$.\n\n(b) Compute the number of possible paths for $n = 2027$.\n\nRemark. An elastic reflection is one in which the angle of incidence equals the angle of reflection. The figure below illustrates this phenomenon.\n\nhttps://raw.githubusercontent.com/Eisatopon/national-olympiads-bank/main/images/obmu_2026_p4_fig.png",
+          "problem_orig": "Considere um triângulo equilátero $ABC$. Um raio de luz entra no interior do triângulo pelo vértice $A$ e realiza $n$ reflexões elásticas nos lados do triângulo, até sair por um dos vértices do triângulo.\n\n(a) Calcule o número de trajetórias possíveis para $n = 2026$.\n\n(b) Calcule o número de trajetórias possíveis para $n = 2027$.\n\nObservação. Uma reflexão elástica é aquela em que o ângulo de incidência é igual ao ângulo de reflexão. A figura abaixo ilustra esse fenômeno.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 5,
+          "topics": [
+            "Algebra",
+            "Number Theory"
+          ],
+          "problem": "Let $p$ be a prime number and let $\\alpha, \\beta \\in \\mathbb{C}$ be two distinct roots of the equation\n\n$$1 + x + \\frac{x^2}{2!} + \\cdots + \\frac{x^p}{p!} = 0.$$\n\nProve that $\\alpha - \\beta \\notin \\mathbb{Q}$.",
+          "problem_orig": "Seja $p$ um número primo e sejam $\\alpha, \\beta \\in \\mathbb{C}$ duas raízes distintas da equação\n\n$$1 + x + \\frac{x^2}{2!} + \\cdots + \\frac{x^p}{p!} = 0.$$\n\nProve que $\\alpha - \\beta \\notin \\mathbb{Q}$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 6,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Let $k \\ge 2$ be an integer and $0 < \\lambda < 1$. We identify $\\mathbb{R}^k = \\mathbb{R} \\times \\mathbb{R}^{k-1}$ and consider on $\\mathbb{R}^k$ the Euclidean norm $|\\cdot|$. For $s > 0$, let $B[s] = \\{z \\in \\mathbb{R}^k : |z| \\le s\\}$.\n\nLet $T : \\mathbb{R}^k \\to \\mathbb{R}^k$ be a transformation of the form $T(x,y) = (\\lambda x, Uy)$, where $U : \\mathbb{R}^{k-1} \\to \\mathbb{R}^{k-1}$ is a linear map such that\n\n$$0 < |Uv| < \\lambda |v|, \\quad \\text{for all } v \\in \\mathbb{R}^{k-1} \\setminus \\{0\\}.$$\n\nLet $X \\subset B[1]$ be a set satisfying:\n\n(i) there exists $r \\in (0,1)$ such that $T(X) \\cap B[r] = X \\cap B[r]$;\n\n(ii) for every $\\varepsilon > 0$ there exists $\\delta(\\varepsilon) > 0$ such that, for every $(x,y) \\in X$, if $|y| \\ge \\varepsilon$ then $|x| \\ge \\delta(\\varepsilon)$.\n\nProve that there exist constants $C > 0$ and $\\alpha > 1$ such that $|y| \\le C |x|^{\\alpha}$ for all $(x,y) \\in X$.",
+          "problem_orig": "Sejam $k \\ge 2$ um inteiro e $0 < \\lambda < 1$. Identificamos $\\mathbb{R}^k = \\mathbb{R} \\times \\mathbb{R}^{k-1}$ e consideramos em $\\mathbb{R}^k$ a norma euclidiana $|\\cdot|$. Para $s > 0$, seja $B[s] = \\{z \\in \\mathbb{R}^k : |z| \\le s\\}$.\n\nSeja $T : \\mathbb{R}^k \\to \\mathbb{R}^k$ uma transformação da forma $T(x,y) = (\\lambda x, Uy)$, onde $U : \\mathbb{R}^{k-1} \\to \\mathbb{R}^{k-1}$ é uma transformação linear tal que\n\n$$0 < |Uv| < \\lambda |v|, \\quad \\text{para todo } v \\in \\mathbb{R}^{k-1} \\setminus \\{0\\}.$$\n\nSeja $X \\subset B[1]$ um conjunto satisfazendo:\n\n(i) existe $r \\in (0,1)$ tal que $T(X) \\cap B[r] = X \\cap B[r]$;\n\n(ii) para todo $\\varepsilon > 0$ existe $\\delta(\\varepsilon) > 0$ tal que, para todo $(x,y) \\in X$, se $|y| \\ge \\varepsilon$ então $|x| \\ge \\delta(\\varepsilon)$.\n\nProve que existem constantes $C > 0$ e $\\alpha > 1$ tais que $|y| \\le C |x|^{\\alpha}$ para todo $(x,y) \\in X$.",
+          "orig_lang": "pt"
+        }
+      ]
     }
   ]
 }

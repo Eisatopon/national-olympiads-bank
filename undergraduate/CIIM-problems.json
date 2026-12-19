@@ -899,6 +899,80 @@
           "problem": "Prove that there exist positive real numbers $C$ and $t$, with $t > 1$, such that if $n \\geq 2$ and $S$ is a set of $2n$ points in the plane in general position, with $n$ red points and $n$ blue points, then there are at least $Cn^t$ triangles with two red vertices and one blue vertex whose interior contains no point of $S$.\n\nNote: A set of points is said to be in general position if no three points are collinear."
         }
       ]
+    },
+    {
+      "year": 2026,
+      "problems": [
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 1,
+          "topics": [
+            "Analysis",
+            "Geometry"
+          ],
+          "problem": "In the plane, consider the circle $\\Gamma$ with center $O = (0,0)$ and radius 1. Let $\\ell$ be the line $x = 1$ and let $\\Gamma^* = \\Gamma \\setminus \\{(1,0),(-1,0)\\}$. Define the function $F : \\Gamma^* \\to \\Gamma^*$ as follows: if $A \\in \\Gamma^*$ and $B$ is the intersection of $\\ell$ with the tangent to $\\Gamma$ at $A$, then $F(A)$ is the intersection of the line $BO$ with $\\Gamma$, such that $O$ lies between $B$ and $F(A)$. Consider $P_0 = (x,y) \\in \\Gamma^*$ with $y > 0$, and define the sequence $P_{n+1} = F(P_n)$ for $n \\ge 0$. Prove that each of the sequences $(P_0, P_2, P_4, \\ldots)$ and $(P_1, P_3, P_5, \\ldots)$ is convergent and determine their respective limits.",
+          "problem_orig": "No plano, considere a circunferência $\\Gamma$ de centro $O = (0,0)$ e raio 1. Seja $\\ell$ a reta $x = 1$ e seja $\\Gamma^* = \\Gamma \\setminus \\{(1,0),(-1,0)\\}$. Defina a função $F : \\Gamma^* \\to \\Gamma^*$ da seguinte forma: se $A \\in \\Gamma^*$ e $B$ é a interseção de $\\ell$ com a tangente a $\\Gamma$ por $A$, então $F(A)$ é a interseção da reta $BO$ com $\\Gamma$, de forma que $O$ esteja entre $B$ e $F(A)$. Considere $P_0 = (x,y) \\in \\Gamma^*$ com $y > 0$, e defina a sequência $P_{n+1} = F(P_n)$ para $n \\ge 0$. Demonstre que cada uma das sequências $(P_0, P_2, P_4, \\ldots)$ e $(P_1, P_3, P_5, \\ldots)$ é convergente e determine seus respectivos limites.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 2,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "A polynomial $P(x)$ with real coefficients is called partner if $P(0) = 1$ and there exist reals $a_1, a_2, \\ldots, a_{2026}$ such that\n\n$$P(P(x)) = a_1 P(x) + a_2 P(x^2) + a_3 P(x^3) + \\ldots + a_{2026} P(x^{2026})$$\n\nfor all real $x$. Determine how many partner polynomials exist.",
+          "problem_orig": "Um polinômio $P(x)$ com coeficientes reais é chamado parceiro se é tal que $P(0) = 1$ e existem reais $a_1, a_2, \\ldots, a_{2026}$ tais que\n\n$$P(P(x)) = a_1 P(x) + a_2 P(x^2) + a_3 P(x^3) + \\ldots + a_{2026} P(x^{2026})$$\n\npara todo $x$ real. Determine quantos polinômios parceiros existem.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 3,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "For $a \\in \\mathbb{R}$, determine all continuous functions $f : [0,1] \\to \\mathbb{R}$ such that $f\\left(\\left\\{x + e^{f(x)}\\right\\}\\right) - f(x) = a$ for all $x \\in [0,1]$.\n\nNote: The fractional part $\\{y\\}$ equals $y - \\lfloor y \\rfloor$, where the floor $\\lfloor y \\rfloor$ is the greatest integer less than or equal to $y$.",
+          "problem_orig": "Para $a \\in \\mathbb{R}$, determine todas as funções contínuas $f : [0,1] \\to \\mathbb{R}$ tais que $f\\left(\\left\\{x + e^{f(x)}\\right\\}\\right) - f(x) = a$ para todo $x \\in [0,1]$.\n\nNota: A parte fracionária $\\{y\\}$ é igual a $y - \\lfloor y \\rfloor$, onde o piso $\\lfloor y \\rfloor$ é o maior inteiro menor ou igual a $y$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 4,
+          "topics": [
+            "Algebra",
+            "Analysis"
+          ],
+          "problem": "Let $a$ and $b$ be distinct real numbers. Given reals $c, d$ and a polynomial $p(x)$ with real coefficients and degree at most 3, consider the quadruple $S_p(c,d) = (p(a), p(b), p'(c), p'(d))$. Determine all possible real values of $c$, in terms of $a$ and $b$, such that for every $d \\neq c$, any polynomial $p(x)$ of degree at most 3 can be uniquely determined from the value of $d$ and the quadruple $S_p(c,d)$.\n\nNote: $p'(x)$ denotes the derivative of $p(x)$.",
+          "problem_orig": "Sejam $a$ e $b$ números reais distintos. Dados reais $c, d$ e um polinômio $p(x)$ de coeficientes reais e de grau no máximo 3, considere a quádrupla $S_p(c,d) = (p(a), p(b), p'(c), p'(d))$. Determine todos os possíveis valores reais de $c$, em função de $a$ e $b$, tais que para todo $d \\neq c$, é possível determinar de forma única qualquer polinômio $p(x)$ de grau no máximo 3, a partir do valor de $d$ e da quádrupla $S_p(c,d)$.\n\nNota: $p'(x)$ denota a derivada de $p(x)$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 5,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Let $x_1$ be a non-negative real number. The sequence $(x_1, x_2, x_3, \\ldots)$ is defined by\n\n$$x_{n+1} = \\frac{1}{2} x_n^2 + \\frac{x_1 x_2 \\cdots x_n}{1 + x_n},$$\n\nfor $n \\ge 1$. Determine the possible values of $x_1$ for which the sequence $\\{x_n\\}$ converges, and in those cases determine its limit in terms of $x_1$.\n\nNote: For example, $x_2 = \\frac{1}{2} x_1^2 + \\frac{x_1}{1+x_1}$, $x_3 = \\frac{1}{2} x_2^2 + \\frac{x_1 x_2}{1+x_2}$.",
+          "problem_orig": "Seja $x_1$ um real não-negativo. A sequência $(x_1, x_2, x_3, \\ldots)$ se define por\n\n$$x_{n+1} = \\frac{1}{2} x_n^2 + \\frac{x_1 x_2 \\cdots x_n}{1 + x_n},$$\n\npara $n \\ge 1$. Determine os possíveis valores de $x_1$ para os quais a sequência $\\{x_n\\}$ converge, e em tais casos determine seu limite em função de $x_1$.\n\nNota: Por exemplo, $x_2 = \\frac{1}{2} x_1^2 + \\frac{x_1}{1+x_1}$, $x_3 = \\frac{1}{2} x_2^2 + \\frac{x_1 x_2}{1+x_2}$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 6,
+          "topics": [
+            "Number Theory",
+            "Algebra"
+          ],
+          "problem": "Let $k > 1$ be an integer and consider the sequence defined by $a_1 = 1$, $a_2 = k$ and $a_{n+2} = k a_{n+1} - a_n$ for $n \\ge 1$. For $n \\ge 2$, define $p_n, q_n$ as the coprime positive integers such that\n\n$$\\frac{a_1}{a_2} = \\frac{p_2}{q_2} \\quad \\text{and} \\quad \\frac{a_1 + \\cdots + a_{n-1}}{a_n} = \\frac{p_n}{q_n}.$$\n\nProve that $p_{n+1} q_n - p_n q_{n+1} = 1$ for all $n \\ge 2$.",
+          "problem_orig": "Seja $k > 1$ um inteiro e considere a sequência definida por $a_1 = 1$, $a_2 = k$ e $a_{n+2} = k a_{n+1} - a_n$ para $n \\ge 1$. Para $n \\ge 2$, defina $p_n, q_n$ como os inteiros positivos coprimos tais que\n\n$$\\frac{a_1}{a_2} = \\frac{p_2}{q_2} \\quad \\text{e} \\quad \\frac{a_1 + \\cdots + a_{n-1}}{a_n} = \\frac{p_n}{q_n}.$$\n\nDemonstre que $p_{n+1} q_n - p_n q_{n+1} = 1$ para todo $n \\ge 2$.",
+          "orig_lang": "pt"
+        }
+      ]
     }
   ]
 }
