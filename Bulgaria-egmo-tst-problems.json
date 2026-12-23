@@ -1,0 +1,708 @@
+{
+  "competition": "Bulgarian EGMO Team Selection Tests (Контролно за EGMO)",
+  "years": [
+    {
+      "year": 2015,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "An infinite increasing sequence of positive integers is given:\n$$a_1<a_2<\\cdots<a_n<\\cdots.$$\nIt is known that there exists a positive integer $k$ such that for every $n>k$ the number $a_n$ can be represented as a sum of two terms of the given sequence. Prove that the sequence contains infinitely many composite numbers.",
+          "paper_label": "First test (27 January 2015)",
+          "problem_orig": "Дадена е безкрайна растяща редица от естествени числа\n$$a_1<a_2<\\cdots<a_n<\\cdots.$$\nИзвестно е, че съществува такова естествено число $k$, че за всяко $n>k$ числото $a_n$ се представя като сбор на два члена на дадената редица. Да се докаже, че в редицата се срещат безбройно много съставни числа.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "In an acute triangle $\\triangle ABC$ with $AC>BC$, the points $D$ and $M$ on the side $AB$ are such that $CD\\perp AB$ and $AM=BM$. If $E$ is the foot of the perpendicular from $A$ to $CM$, and $F$ is the midpoint of $CD$, prove that $FM$ is tangent to the circumcircle of $\\triangle EMB$.",
+          "paper_label": "First test (27 January 2015)",
+          "problem_orig": "В остроъгълен $\\triangle ABC$, $AC>BC$ точките $D$ и $M$ от страната $AB$ са такива, че $CD\\perp AB$ и $AM=BM$. Ако $E$ е петата на перпендикуляра от $A$ към $CM$, а $F$ е средата на $CD$, да се докаже, че $FM$ е допирателната към описаната около $\\triangle EMB$ окръжност.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Let $f:\\mathbb{R}\\to\\mathbb{R}$ be a function such that\n$$f(x+y)\\ge f(x)+yf(f(x))\\quad\\text{for all } x,y\\in\\mathbb{R}.$$\nProve that:\n\na) $f(f(x))\\le 0$ for every $x\\in\\mathbb{R}$.\n\nb) If $f(0)\\ge 0$, then $f(x)=0$ for every $x$.",
+          "paper_label": "First test (27 January 2015)",
+          "problem_orig": "Нека $f:\\mathbb{R}\\to\\mathbb{R}$ е такава функция, че\n$$f(x+y)\\ge f(x)+yf(f(x))\\quad\\text{за всеки } x,y\\in\\mathbb{R}.$$\nДа се докаже, че:\n\nа) $f(f(x))\\le 0$ за всяко $x\\in\\mathbb{R}$.\n\nб) Ако $f(0)\\ge 0$, то $f(x)=0$ за всяко $x$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Prove that for every positive integer $m$ there exist infinitely many pairs of integers $(x,y)$ with the following properties:\n\na) $x$ and $y$ are coprime.\n\nb) $y$ divides $x^2+m$.\n\nc) $x$ divides $y^2+m$.",
+          "paper_label": "Second test (28 January 2015)",
+          "problem_orig": "Да се докаже, че за всяко естествено число $m$ съществуват безбройно много двойки от цели числа $(x,y)$, за които са изпълнени следните свойства:\n\nа) $x$ и $y$ са взаимнопрости.\n\nб) $y$ дели $x^2+m$.\n\nв) $x$ дели $y^2+m$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "A quadrilateral $ABCD$ is inscribed in a circle. The lines $AD$ and $BC$ meet at a point $P$, and the lines $AB$ and $CD$ meet at a point $Q$. If $\\angle APQ=90^\\circ$, prove that the perpendicular from $P$ to $AB$ bisects the segment $BD$.",
+          "paper_label": "Second test (28 January 2015)",
+          "problem_orig": "Четириъгълник $ABCD$ е вписан в окръжност. Правите $AD$ и $BC$ се пресичат в точка $P$, а правите $AB$ и $CD$ се пресичат в точка $Q$. Ако $\\angle APQ=90^\\circ$, да се докаже, че перпендикуляра от $P$ към $AB$ разполовява отсечката $BD$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "Prove that for every positive integer $n\\ge 3$ there exist $n+1$ distinct positive integers $x_1,x_2,\\cdots,x_n,x_{n+1}$ for which\n$$x_1^3+x_2^3+\\cdots+x_n^3=x_{n+1}^3.$$",
+          "paper_label": "Second test (28 January 2015)",
+          "problem_orig": "Да се докаже, че за всяко естествено число $n\\ge 3$ съществуват $n+1$ различни естествени числа $x_1,x_2,\\cdots,x_n,x_{n+1}$, за които\n$$x_1^3+x_2^3+\\cdots+x_n^3=x_{n+1}^3.$$",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 7,
+          "problem": "A country has 15 cities, some of which are connected by two-way air routes of three airlines. It is known that if any one airline cancels all of its flights, then it is still possible to get from every city to every other city using the routes of the other two airlines. What is the smallest possible number of air routes in this country?",
+          "paper_label": "Second test (28 January 2015)",
+          "problem_orig": "В една страна има 15 града, някои от които са свързани с двупосочни авиолинии на три авиокомпании. Известно е, че ако една авиокомпания прекрати всичките си полети, то от всеки град може да се стигне до всеки друг, използвайки авиолиниите на другите две авиокомпании. Колко най-малко могат да бъдат авиолиниите в тази страна?",
+          "orig_lang": "bg"
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "Solve in positive integers the equation\n$$3^x+x^2+135=y^2.$$",
+          "paper_label": "Day 1 (26 January 2016)",
+          "problem_orig": "Да се реши в естествени числа уравнението\n$$3^x+x^2+135=y^2.$$",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "A right triangle $ABC$ with hypotenuse $AB$ and centroid $M$ is given. The circumcircle $k_1$ of triangle $AMC$ meets the segment $AB$ at a point $P$, and the circumcircle $k_2$ of triangle $BMC$ meets the segment $AB$ at a point $Q$. The perpendiculars from $P$ and $Q$ to $AC$ and $BC$ respectively meet $k_1$ and $k_2$ at the points $X$ and $Y$ respectively. Find the ratio $\\dfrac{CX\\cdot CY}{AB^2}$.",
+          "paper_label": "Day 1 (26 January 2016)",
+          "problem_orig": "Даден е правоъгълен триъгълник $ABC$ с хипотенуза $AB$ и медицентър $M$. Описаната окръжност $k_1$ около триъгълник $AMC$ пресича отсечката $AB$ в точка $P$, а описаната окръжност $k_2$ около триъгълник $BMC$ пресича отсечката $AB$ в точка $Q$. Перпендикулярите от $P$ и $Q$ съоветно към $AC$ и $BC$ пресичат $k_1$ и $k_2$ съответно в точките $X$ и $Y$. Да се намери отношението $\\dfrac{CX.CY}{AB^2}$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "A magician is blindfolded while one of the spectators arranges $n$ identical coins in a row, some heads up and the rest tails up. The magician's assistant asks a spectator to write a positive integer from $1$ to $n$ on a sheet of paper and show it to the audience. Having seen the number, the assistant chooses one coin of the row and turns it over. Then the magician's blindfold is removed, he looks at the row and tells the number chosen by the spectator.\n\na) Prove that if the magician and his assistant have a method of telling the chosen number for some $n$, then they have such a method for $2n$ as well.\n\nb) Prove that such a method exists only for $n=2^k$ for some positive integer $k$.",
+          "paper_label": "Day 1 (26 January 2016)",
+          "problem_orig": "Очите на фокусник са завързани, докато един от зрителите подрежда $n$ еднакви монети в редица. Някои в положение ези, останалите в тура. Помощникът на фокусника моли зрителя да запише естествено число от $1$ до $n$ на лист и да го покаже на публиката. Виждайки числото, помощникът избира една монета от редицата и я преобръща. Тогава развързват очите на фокусника, той поглежда редицата и познава избраното от зрителя число.\n\nа) Да се докаже, че ако фокусникът и неговият помощник имат метод за познаване на избраното число за някое $n$, те имат такъв метод и за $2n$.\n\nб) Да се докаже, че такъв метод съществува само за $n=2^k$ за някое естествено число $k$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Is it possible to partition the set of integers into three subsets so that for every integer $n$ the numbers $n$, $n-50$ and $n+1987$ belong to different subsets?",
+          "paper_label": "Day 2 (27 January 2016)",
+          "problem_orig": "Възможно ли е множеството на целите числа да се раздели на три подмножества така, че за всяко цяло число $n$ числата $n$, $n-50$ и $n+1987$ да са от различни множества?",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Circles $k_1$ and $k_2$ with centres $O_1$ and $O_2$ respectively are given. Each of three intersecting lines cuts off equal chords from the two circles.\n\na) Prove that the feet of the perpendiculars from the midpoint $X$ of the segment $O_1O_2$ to the three lines lie on one line.\n\nb) Prove that the point $X$ lies on the circumcircle of the triangle formed by the intersection points of the three lines.",
+          "paper_label": "Day 2 (27 January 2016)",
+          "problem_orig": "Дадени са окръжности $k_1$ и $k_2$ с центрове съответно $O_1$ и $O_2$. Всяка от три пресичащи се прави отсича равни хорди от двете окръжности.\n\nа) Да се докаже, че петите на перпендикулярите от средата $X$ на отсечката $O_1O_2$ към трите прави лежат на една права.\n\nб) Да се докаже, че точката $X$ лежи на описаната окръжност около триъгълника, образуван от пресечните точки на трите прави.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "Prove that there is no function $f:\\mathbb{R}^+\\to\\mathbb{R}^+$ such that\n$$f^2(x)\\ge f(x+y)(f(x)+y)\\quad\\forall x,y\\in\\mathbb{R}^+.$$",
+          "paper_label": "Day 2 (27 January 2016)",
+          "problem_orig": "Да се докаже, че не съществува функция $f:\\mathbb{R}^+\\to\\mathbb{R}^+$ такава, че\n$$f^2(x)\\ge f(x+y)(f(x)+y)\\quad\\forall x,y\\in\\mathbb{R}^+.$$",
+          "orig_lang": "bg"
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "A convex polygon is given. Prove that there exists at most one triangulation consisting only of acute triangles.\n\nBy a triangulation of a convex polygon we mean any division of the polygon into triangles by non-intersecting diagonals.",
+          "paper_label": "Day 1 (13 February 2017)",
+          "problem_orig": "Даден е изпъкнал многоъгълник. Да се докаже, че съществува не повече от една триангулация, съставена само от остроъгълни триъгълници.\n\nТриангулация на изпъкнал многоъгълник наричаме всяко разделяне на многоъгълника на триъгълници чрез непресичащи се диагонали.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "A triangle $\\triangle ABC$ with incentre $I$ is given. The line $AI$ meets $BC$ and the circumcircle at the points $T$ and $S$ respectively. The points $K$ and $L$ are the centres of the incircles of $SBT$ and $STC$, and the point $P$ is the reflection of $I$ in $KL$.\n\na) If $M$ is the midpoint of $BC$, prove that the points $M$, $T$, $K$ and $L$ lie on one circle.\n\nb) Find the angle $BPC$.",
+          "paper_label": "Day 1 (13 February 2017)",
+          "problem_orig": "Даден е $\\triangle ABC$ с център на вписаната окръжност точка $I$. Правата $AI$ пресича $BC$ и описаната окръжност съответно в точките $T$ и $S$. Точките $K$ и $L$ са центровете на вписаните окръжности в $SBT$ и $STC$, а точка $P$ е симетрична на $I$ относно $KL$.\n\nа) Ако $M$ е средата на $BC$, да се докаже, че точките $M$, $T$, $K$ и $L$ лежат на една окръжност.\n\nб) Да се намери ъгъл $BPC$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "a) Prove that for every positive number $x$ the following inequality holds:\n$$\\frac{1}{x^2+1}+\\frac{x}{2}\\ge 1.$$\n\nb) Let $a$, $b$, $c$, $d$ be positive real numbers with sum $4$. Prove that\n$$\\frac{a}{b^2+1}+\\frac{b}{c^2+1}+\\frac{c}{d^2+1}+\\frac{d}{a^2+1}\\ge 2.$$",
+          "paper_label": "Day 1 (13 February 2017)",
+          "problem_orig": "а) Да се докаже, че за всяко положително число $x$ е вярно неравенството\n$$\\frac{1}{x^2+1}+\\frac{x}{2}\\ge 1.$$\n\nб) Нека $a$, $b$, $c$, $d$ са положителни реални числа със сума $4$. Да се докаже, че\n$$\\frac{a}{b^2+1}+\\frac{b}{c^2+1}+\\frac{c}{d^2+1}+\\frac{d}{a^2+1}\\ge 2.$$",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Find all functions $f:Q^+\\to Q^+$ such that\n$$f\\left(\\frac{x}{x+1}\\right)=\\frac{f(x)}{x+1}\\quad\\text{and}\\quad f\\left(\\frac{1}{x}\\right)=\\frac{f(x)}{x^3}.$$",
+          "paper_label": "Day 2 (14 February 2017)",
+          "problem_orig": "Намерете всички функции $f:Q^+\\to Q^+$, такива че:\n$$f\\left(\\frac{x}{x+1}\\right)=\\frac{f(x)}{x+1}\\quad\\text{и}\\quad f\\left(\\frac{1}{x}\\right)=\\frac{f(x)}{x^3}.$$",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Let $n$ be a positive integer. We call the number $k$ $n$-square if for every colouring of the cells of a $2n\\times k$ table with $n$ colours there are 2 rows and 2 columns that intersect in 4 cells of the same colour. Find the smallest $k$ which is $n$-square.",
+          "paper_label": "Day 2 (14 February 2017)",
+          "problem_orig": "Нека $n$ е естествено число. Числото $k$ наричаме $n$-квадратно ако за всяко оцветяване на квадратчетата на таблица $2n\\times k$ с $n$ цвята има 2 реда и 2 стълба, които се пресичат в 4 едноцветни квадратчета. Намерете най-малкото $k$, което е $n$-квадратно.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "A triangle $\\triangle ABC$ is given, and let $A_1$, $B_1$ and $C_1$ be the midpoints of the sides $BC$, $CA$ and $AB$ respectively. A point $P$ moves on the circumcircle, and let the lines $PA_1$, $PB_1$ and $PC_1$ meet the circumcircle again at the points $A'$, $B'$ and $C'$ respectively. Assuming that the points $A$, $B$, $C$, $A'$, $B'$ and $C'$ are distinct and the lines $AA'$, $BB'$ and $CC'$ form a triangle, prove that the area of this triangle does not depend on $P$.",
+          "paper_label": "Day 2 (14 February 2017)",
+          "problem_orig": "Даден е $\\triangle ABC$ и нека $A_1$, $B_1$ и $C_1$ са средите на страните $BC$, $CA$ и $AB$ съответно. Точка $P$ се движи по описаната окръжност и нека правите $PA_1$, $PB_1$ и $PC_1$ пресичат описаната окръжност за втори път съответно в точките $A'$, $B'$ и $C'$. Ако допуснем, че точките $A$, $B$, $C$, $A'$, $B'$ и $C'$ са различни и правите $AA'$, $BB'$ и $CC'$ образуват триъгълник, докажете, че лицето на този триъгълник не зависи от $P$.",
+          "orig_lang": "bg"
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "Six teams take part in a football qualifying group, and every two of them must play exactly one match against each other. The matches in the group are played one after another. At every moment the difference between the numbers of matches played by any two teams is at most 1. A win is worth 3 points, a draw 1 point and a loss 0 points. In the provisional standings after the $n$-th match all teams had different numbers of points and every team had at least 1 point. Find the smallest possible value of $n$.",
+          "paper_label": "First test (28 January 2018)",
+          "problem_orig": "В квалификационна група по футбол участват 6 отбора, като всеки два трябва да играят по един мач помежду си. Мачовете в групата се играят един след друг. Във всеки момент разликата между изиграните мачове за кои да са два отбора е не повече от 1. За победа се дават 3 точки, за равенство - 1 точка, а за загуба - 0 точки. Във временното класиране след $n-$тия мач всички отбори имали различен брой точки и всеки отбор имал поне 1 точка. Намерете най-малката възможна стойност на $n$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Let $m$ and $n$ be integers greater than $1$ for which\n$$\\gcd(m,n-1)=\\gcd(m,n)=1.$$\nProve that among the first $m-1$ terms of the sequence $n_1,n_2,\\cdots$ there is a composite number, where\n$$n_1=mn+1 \\text{ and } n_{k+1}=n\\cdot n_k+1 \\text{ for every } k\\ge 1.$$",
+          "paper_label": "First test (28 January 2018)",
+          "problem_orig": "Нека $m$ и $n$ са цели числа по-големи от $1$, за които\n$$\\text{НОД}(m,n-1)=\\text{НОД}(m,n)=1.$$\nДокажете, че измежду първите $m-1$ члена на редицата $n_1,n_2,\\cdots$ има съставно число, където:\n$$n_1=mn+1 \\text{ и } n_{k+1}=n.n_k+1 \\text{ за всяко } k\\ge 1.$$",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "A semicircle with diameter $AB$ and centre $O$ is given. A line meets the semicircle at points $C$ and $D$, and the line $AB$ at a point $M$, with $MB<MA$ and $MD<MC$. Let $K$ be the second intersection point of the circumcircles of $\\triangle AOC$ and $\\triangle DOB$. Prove that $\\angle MKO=90^\\circ$.",
+          "paper_label": "First test (28 January 2018)",
+          "problem_orig": "Дадена е полуокръжност с диаметър $AB$ и център $O$. Права пресича полуокръжността в точки $C$ и $D$, както и правата $AB$ в точка $M$, като $MB<MA$ и $MD<MC$. Нека $K$ е втората пресечна точка на окръжностите, описани около $\\triangle AOC$ и $\\triangle DOB$. Докажете, че $\\angle MKO=90^\\circ$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "The bisectors of the angles $A$ and $C$ of $\\triangle ABC$ meet its circumcircle at the points $A_0$ and $C_0$ respectively. A line through the incentre of the triangle, parallel to $AC$, meets the line $A_0C_0$ at a point $P$. Prove that the line $PB$ is tangent to the circumcircle of $\\triangle ABC$.",
+          "paper_label": "Second test (29 January 2018)",
+          "problem_orig": "Ъглополовящите на ъглите $A$ и $C$ в $\\triangle ABC$ пресичат описаната му окръжност съответно в точките $A_0$ и $C_0$. Права през центъра на вписаната в триъгълника окръжност, успоредна на $AC$ пресича правата $A_0C_0$ в точка $P$. Да се докаже, че правата $PB$ е допирателна към описаната около $\\triangle ABC$ окръжност.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "A state has 100 cities, and in it $n$ airlines operate a total of 2018 two-way flights between pairs of cities of the country. It is known that there exist at least two cities such that one cannot get from one of them to the other with only one or two flights. Find the maximum possible value of $n$ for which it is possible that for every pair of cities there is an airline with whose flights one can get from one to the other without using other airlines.",
+          "paper_label": "Second test (29 January 2018)",
+          "problem_orig": "В една държава има 100 града и в нея $n$ самолетни компании оперират общо 2018 двупосочни полета между двойки градове в страната. Известно е, че съществуват поне два града, такива че не може да се стигне от единия до другия само с един или два полета. Намерете максималната възможна стойност на $n$, за която е възможно за всяка двойка градове да се намери самолетна компания, с чиито полети може да се стигне от единия до другия без да се ползват други компании.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "Find all injective functions $f:\\mathbb{N}\\to\\mathbb{N}$ such that\n$$f(f(n))\\le\\frac{n+f(n)}{2} \\text{ for every } n\\in\\mathbb{N}.$$",
+          "paper_label": "Second test (29 January 2018)",
+          "problem_orig": "Намерете всички инективни функции $f:\\mathbb{N}\\to\\mathbb{N}$, такива че\n$$f(f(n))\\le\\frac{n+f(n)}{2} \\text{ за всяко } n\\in\\mathbb{N}.$$",
+          "orig_lang": "bg"
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "An acute triangle $\\triangle ABC$ is given such that $\\angle ABC=45^\\circ$. Let $G$ be the centroid of the triangle, and let the point $O$ be the circumcentre. Find the length of $BC$ if $OG=1$ and $OG\\parallel BC$.",
+          "paper_label": "First test (9 February 2019)",
+          "problem_orig": "Даден е остроъгълен $\\triangle ABC$, такъв че $\\angle ABC=45^\\circ$. Нека $G$ е медицентърът на триъгълника, а точката $O$ е центърът на описаната окръжност. Намерете дължината на $BC$, ако $OG=1$ и $OG\\parallel BC$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "For a given real number $a>2$ define the sequence $\\{a_n\\}_{n\\ge 0}$ by\n$$a_0=1,\\ a_1=a \\text{ and } a_{n+1}=\\left(\\frac{a_n^2}{a_{n-1}^2}-2\\right)a_n.$$\nProve that for every positive integer $k\\ge 1$ the following holds:\n$$\\frac{1}{a_0}+\\frac{1}{a_1}+\\cdots+\\frac{1}{a_k}<\\frac12\\Big(2+a-\\sqrt{a^2-4}\\Big).$$",
+          "paper_label": "First test (9 February 2019)",
+          "problem_orig": "За дадено реално число $a>2$ дефинираме редицата $\\{a_n\\}_{n\\ge 0}$ като\n$$a_0=1,\\ a_1=a \\text{ и } a_{n+1}=\\left(\\frac{a_n^2}{a_{n-1}^2}-2\\right)a_n.$$\nДа се докаже, че за всяко естествено $k\\ge 1$ е в сила\n$$\\frac{1}{a_0}+\\frac{1}{a_1}+\\cdots+\\frac{1}{a_k}<\\frac12\\Big(2+a-\\sqrt{a^2-4}\\Big).$$",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Let $N>1$ be a positive integer. Ani and Boris take turns writing numbers from $\\{1,2,\\cdots,N\\}$ on the blackboard, Ani starting with the number $1$. On each move, if the previously written number was $n$, the player may write $n+1$ or $2n$ (if this number does not exceed $N$). The player who first writes $N$ wins. We say that the number $N$ is of type $\\mathbf{A}$ if Ani has a winning strategy. Otherwise $N$ is of type $\\mathbf{B}$.\n\na) Of which type is the number $2019$?\n\nb) Find the smallest positive integer $N>2019$ whose type is different from the type of $2019$.",
+          "paper_label": "First test (9 February 2019)",
+          "problem_orig": "Нека $N>1$ е естествено число. Ани и Борис се редуват да записват числа измежду $\\{1,2,\\cdots,N\\}$ на черната дъска, като Ани започва с числото $1$. На всеки ход, ако предното записано число е било $n$, играчът има правото да запише $n+1$ или $2n$ (ако това число не надвишава $N$). Печели играчът, който първи запише $N$. Ще казваме, че числото $N$ има тип $\\mathbf{A}$, ако Ани има печеливша стратегия. В противен случай $N$ има тип $\\mathbf{B}$.\n\nа) От кой тип е числото $2019$?\n\nб) Да се намери минималното естествено число $N>2019$, чийто тип е различен от типа на $2019$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "A computer generates a triangular code of size $n\\ge 1$ by writing a random sequence of bits $x_1,x_2,\\cdots,x_n$, with $x_i\\in\\{0,1\\}$, in the top row of a triangular template. For each row the computer prints the next one by the following rule. If a row contained the bits $a_1,a_2,\\cdots,a_m$, then the new row contains the remainders modulo $2$ of the numbers $a_1+a_2,a_2+a_3,\\cdots,a_{m-1}+a_m$ respectively. This process continues until a row with a single number is obtained.\n\nA triangular code is called good if the sequence of bits in the first row is the same as the sequence of bits on the rightmost edge of the triangle, read from bottom to top (i.e. we take the last bit of every row, and the sequence goes from the last row to the first).\n\nHow many different sequences can appear on the left edge of the triangle (we take the first bit of every row) among all triangular codes of size $n$?",
+          "paper_label": "Second test (10 February 2019)",
+          "problem_orig": "Компютър генерира триъгълен код с размер $n\\ge 1$ като записва случайна поредица от битове $x_1,x_2,\\cdots,x_n$ за $x_i\\in\\{0,1\\}$ в най-горния ред на триъгълния шаблон. За всеки ред компютърът отпечатва следващия по следното правило. Ако даден ред е съдържал битовете $a_1,a_2,\\cdots,a_m$, то новият ред съдържа съответно остатъците на числата $a_1+a_2,a_2+a_3,\\cdots,a_{m-1}+a_m$ по модул $2$. Този процес продължава докато се получи ред с едно число.\n\nЕдин триъгълен код се нарича добър, ако поредицата от битове по първия ред е същата като поредицата от битове по най-десния ръб на триъгълника, четена отдолу нагоре (т.е. взимаме песледният бит на всеки ред и последователността е от последния към първия).\n\nКолко различни поредици могат да се появят по левия ръб на триъгълника (от всеки ред взимаме първите битове) измежду всички триъгълни кодове от размер $n$?",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "The quadrilateral $ABCD$ is inscribed in a circle $\\omega$ with centre $O$. Let its diagonals meet at the point $H$, and let the circumcentres of $\\triangle AHD$ and $\\triangle BHC$ be $O_1$ and $O_2$ respectively. A line through $H$ meets $\\omega$ at the points $M_1$ and $M_2$. This line meets the circumcircles of $\\triangle O_1HO$ and $\\triangle O_2HO$ again at the points $N_1$ and $N_2$ respectively. If it is known that $N_1$ and $N_2$ lie inside $\\omega$, prove that $M_1N_1=M_2N_2$.",
+          "paper_label": "Second test (10 February 2019)",
+          "problem_orig": "Четириъгълникът $ABCD$ е вписан в окръжност $\\omega$ с център $O$. Нека диагоналите му се пресичат в точката $H$ и нека центровете на описаните окръжности около $\\triangle AHD$ и $\\triangle BHC$ са съответно $O_1$ и $O_2$. Права през $H$ пресича $\\omega$ в точките $M_1$ и $M_2$. Тази права пресича описаните окръжности около $\\triangle O_1HO$ и $\\triangle O_2HO$ за втори път съответно в точките $N_1$ и $N_2$. Ако е известно, че $N_1$ и $N_2$ са вътрешни за $\\omega$, то докажете че $M_1N_1=M_2N_2$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "Let $S(n)$ denote the sum of the digits of the positive integer $n$. Consider the sequence\n$$a_n=\\frac{S(n)}{S(kn)},$$\nwhere $n\\in\\mathbb{N}$ and $k$ is a positive integer of the form $k=2^\\alpha 5^\\beta$ with $\\alpha\\ge 0$ and $\\beta\\ge 0$.\n\nProve that the sequence $\\{a_n\\}_{n=1}^\\infty$ is bounded and find its exact upper bound in terms of the values of $\\alpha$ and $\\beta$.",
+          "paper_label": "Second test (10 February 2019)",
+          "problem_orig": "Нека с $S(n)$ означаваме сборът от цифрите на естественото число $n$. Разглеждаме редицата\n$$a_n=\\frac{S(n)}{S(kn)},$$\nкъдето $n\\in\\mathbb{N}$ и $k$ е естествено от вида $k=2^\\alpha 5^\\beta$ за $\\alpha\\ge 0$ и $\\beta\\ge 0$.\n\nДа се докаже, че редицата $\\{a_n\\}_{n=1}^\\infty$ е ограничена и да се намери точната й горна граница в зависимост от стойностите на $\\alpha$ и $\\beta$.",
+          "orig_lang": "bg"
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "A point $P$ is chosen on the side $AB$ of an acute triangle $ABC$. The point $Q$ is the midpoint of the side $BC$, and the segments $CP$ and $AQ$ meet at a point $R$. Prove that if $AB+AP=CP$, then $CR=AB$.",
+          "paper_label": "Test (27 February 2021)",
+          "problem_orig": "Върху страната $AB$ на остроъгълен триъгълник $ABC$ е избрана точка $P$. Точка $Q$ е средата на страната $BC$ и отсечките $CP$ и $AQ$ се пресичат в точка $R$. Докажете че, ако $AB+AP=CP$, то $CR=AB$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Prove that:\n\na) For every even positive integer $n$ there exist positive integers $a$ and $b$ for which the number $\\dfrac{a^2+n^2}{b^2-n^2}$ is a positive integer;\n\nb) For every odd positive integer $n$ there do not exist positive integers $a$ and $b$ for which the number $\\dfrac{a^2+n^2}{b^2-n^2}$ is a positive integer;",
+          "paper_label": "Test (27 February 2021)",
+          "problem_orig": "Докажете, че:\n\nа) За всяко четно естествено число $n$ съществуват естествени числа $a$ и $b$, за които числото $\\dfrac{a^2+n^2}{b^2-n^2}$ е естествено;\n\nб) За всяко нечетно естествено число $n$ не съществуват естествени числа $a$ и $b$, за които числото $\\dfrac{a^2+n^2}{b^2-n^2}$ е естествено;",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Positive real numbers $a$, $b$, $c$ and $d$ are given for which $(a+c)(b+d)=ac+bd$. Find the smallest value of the expression\n$$S=\\frac{a}{b}+\\frac{b}{c}+\\frac{c}{d}+\\frac{d}{a}.$$",
+          "paper_label": "Test (27 February 2021)",
+          "problem_orig": "Дадени са положителни реални числа $a$, $b$, $c$ и $d$, за които $(a+c)(b+d)=ac+bd$. Намерете най-малката стойност на израза:\n$$S=\\frac{a}{b}+\\frac{b}{c}+\\frac{c}{d}+\\frac{d}{a}.$$",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 4,
+          "problem": "Several diagonals are drawn in a convex $n$-gon. A drawn diagonal is called good if it intersects (at an interior point) exactly one of the drawn diagonals. Find the maximum possible number of good diagonals.",
+          "paper_label": "Test (27 February 2021)",
+          "problem_orig": "В изпъкнал $n$-ъгълник са построени няколко диагонала. Един построен диагонал се нарича добър, ако пресича (във вътрешна точка) точно един от построените диагонали. Намерете максималният възможен брой добри диагонали.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "In how many different ways can the number $\\dfrac{3}{2014}$ be represented in the form\n$$\\frac1p+\\frac1q$$\nwhere $p$ and $q$ are positive integers?",
+          "paper_label": "Playoff (28 February 2021)",
+          "problem_orig": "По колко различни начина числото $\\dfrac{3}{2014}$ може да се представи във вида\n$$\\frac1p+\\frac1q$$\nкъдето $p$ и $q$ са естествени числа?",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "A graph $G$ with 2014 vertices contains no triangle. If the set of degrees of the vertices of $G$ is $\\{1,2,\\dots,k\\}$, find the largest value of $k$.",
+          "paper_label": "Playoff (28 February 2021)",
+          "problem_orig": "Граф $G$ с $2014$ върха не съдържа триъгълник. Ако множеството от степените на върховете на $G$ е $\\{1,2,\\dots,k\\}$ да се намери най-голямата стойност на $k$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 7,
+          "problem": "Find the number of positive integers $n$ for which there exists a prime $p$ such that:\n$$n^3=p^2-p-1.$$",
+          "paper_label": "Playoff (28 February 2021)",
+          "problem_orig": "Да се намери броят на естествените числа $n$, за които съществува просто $p$ такова, че:\n$$n^3=p^2-p-1.$$",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 8,
+          "problem": "A finite set of distinct positive integers is written on the board. In one move one may add to the numbers (if it is not already there) the least common multiple of any two of them. The set is called closed if no more moves are possible. Find the largest possible number of elements of a closed set if the initial set has 10 numbers.",
+          "paper_label": "Playoff (28 February 2021)",
+          "problem_orig": "На дъската е записано крайно множество от различни естествени числа. За един ход към числата може да се добави (ако не е вече там) най-малкото общо кратно на произволни две от числата. Множеството се нарича затворено, ако не са възможни повече ходове. Да се намери възможно най-големия брой елементи в затворено множество, ако в първоначалното множество има $10$ числа.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 9,
+          "problem": "A set $M$ of positive integers is called special if:\n\n1. for all $x,y\\in M$, $x\\ne y$, the numbers $x+y$ and $xy$ are different from zero and exactly one of them is rational;\n\n2. for every $x\\in M$ the number $x^2$ is irrational.\n\nFind the largest number of elements a special set can contain.",
+          "paper_label": "Playoff (28 February 2021)",
+          "problem_orig": "Множество $M$ от естествени числа се нарича специално, ако:\n\n1. за всеки $x,y\\in M$, $x\\ne y$ числата $x+y$ и $xy$ са различни от нула и точно едно от тях е рационално;\n\n2. за всяко $x\\in M$ числото $x^2$ е ирационално.\n\nДа се намери колко най-много елемента може да съдържа специално множество.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 10,
+          "problem": "Find the largest positive integer $r$ for which: among any five 500-element subsets of $\\{1,2,\\dots,1000\\}$ there are two which have at least $r$ common elements.",
+          "paper_label": "Playoff (28 February 2021)",
+          "problem_orig": "Да се намери най-голямото естествено число $r$ за което: Измежду всеки пет $500$-елементни подмножества на $\\{1,2,\\dots,1000\\}$ има две, които имат поне $r$ общи елемента.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 11,
+          "problem": "A trapezoid $ABCD$ with bases $AB=4$ and $CD=1$ is given. The trapezoid is divided into $t$ trapezoids of equal area by lines parallel to the bases. If it is known that one of the bases of these trapezoids has length $3$, what is the smallest possible $t$?",
+          "paper_label": "Playoff (28 February 2021)",
+          "problem_orig": "Даден е трапец $ABCD$ с основи $AB=4$ и $CD=1$. С прави успоредни на основите трапецът е разделен на $t$ трапци с равни лица. Ако е известно, че една от основите на тези трапци е с дължина $3$, колко най-малко е $t$?",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 12,
+          "problem": "Let $a_1,a_2,\\dots,a_{20}$ be positive numbers such that $a_1\\le a_2$, $a_1+a_2\\le a_3$, $a_1+a_2+a_3\\le a_4$, and so on, $a_1+a_2+\\cdots+a_{19}\\le a_{20}$. Find the largest value of the expression\n$$\\frac{a_1}{a_2}+\\frac{a_2}{a_3}+\\cdots+\\frac{a_{19}}{a_{20}}.$$",
+          "paper_label": "Playoff (28 February 2021)",
+          "problem_orig": "Нека $a_1,a_2,\\dots,a_{20}$ са положителни числа, такива че $a_1\\le a_2$, $a_1+a_2\\le a_3$, $a_1+a_2+a_3\\le a_4$ и т.н. $a_1+a_2+\\cdots+a_{19}\\le a_{20}$. Намерете най-голямата стойност на израза:\n$$\\frac{a_1}{a_2}+\\frac{a_2}{a_3}+\\cdots+\\frac{a_{19}}{a_{20}}.$$",
+          "orig_lang": "bg"
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "Let $M$ be a finite set of real numbers satisfying the following condition: whichever three of its elements we choose, the sum of two of them also belongs to $M$. What is the largest number of elements $M$ can have?",
+          "paper_label": "Day 1 (22 February 2022)",
+          "problem_orig": "Нека $M$ е крайно множество от реални числа, които изпълняват следното условие: които и три негови елемента да изберем, сборът на два от тях също принадлежи на $M$. Колко най-много елемента може да има $M$?",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Find all functions $f:\\mathbb{N}\\to\\mathbb{N}$ such that for all numbers $x,y$:\n$$2yf(f(x^2)+x)=f(x+1)f(2xy)$$",
+          "paper_label": "Day 1 (22 February 2022)",
+          "problem_orig": "Намерете всички функции $f:\\mathbb{N}\\to\\mathbb{N}$, такива че за всички числа $x,y$ е изпълнено, че:\n$$2yf(f(x^2)+x)=f(x+1)f(2xy)$$",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "Let $ABC$ be an acute triangle and $\\omega$ its circumcircle. Let $l_B$ and $l_C$ be the lines perpendicular to $BC$ passing through $B$ and $C$ respectively. A point $T$ lies on the minor arc $BC$. The tangent to $\\omega$ at $T$ meets $l_B$ and $l_C$ at the points $P_B$ and $P_C$ respectively. The line through $P_B$ perpendicular to $AC$ and the line through $P_C$ perpendicular to $AB$ meet at a point $Q$. Given that $Q$ lies on $BC$, prove that $AT$ passes through $Q$.",
+          "paper_label": "Day 1 (22 February 2022)",
+          "problem_orig": "Нека $ABC$ е остроъгълен триъгълник и $\\omega$ е описаната около него окръжност. Нека $l_B$ и $l_C$ са правите, перпендикулярни на $BC$, които минават съответно през $B$ и $C$. Точка $T$ лежи на по-малката дъга $BC$. Допирателната към $\\omega$ в точка $T$ пресича $l_B$ и $l_C$ в точки $P_B$ и $P_C$ съответно. Правата през $P_B$, перпендикулярна на $AC$, и правата през $P_C$, перпендикулярна на $AB$, се пресичат в точка $Q$. Ако е дадено, че точка $Q$ лежи на $BC$, докажете, че $AT$ минава през $Q$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Let $l(n)$ denote the largest prime divisor of $n$. Define the sequence $a_n$ recursively as follows: $a_{n+1}=a_n+l(a_n)$ and $a_1=2$. Find all positive integers $m$ for which there exists $i\\in\\mathbb{N}$ such that $a_i=m^2$.",
+          "paper_label": "Day 2 (23 February 2022)",
+          "problem_orig": "Нека с $l(n)$ означим най-големия прост делител на $n$. Дефинираме редицата $a_n$ рекурсивно по следния начин: $a_{n+1}=a_n+l(a_n)$ и $a_1=2$. Намерете всички естествени числа $m$, за които съществува $i\\in\\mathbb{N}$, такова че $a_i=m^2$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Let $n\\in\\mathbb{N}$, and let $A$ be an arbitrary subset of $\\{0,1,2,3,...,5^n\\}$ containing exactly $4n+2$ numbers. Prove that there exist three elements $a,b,c\\in A$ such that $a<b<c$ and $c+2a>3b$.",
+          "paper_label": "Day 2 (23 February 2022)",
+          "problem_orig": "Нека $n\\in\\mathbb{N}$, а $A$ е произволно подмножество на $\\{0,1,2,3,...,5^n\\}$, съдържащо точно $4n+2$ числа. Докажете, че съществуват три елемента $a,b,c\\in A$, такива че $a<b<c$ и $c+2a>3b$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "Let $M$ be a set with 2022 elements, and $N$ a positive integer for which $0\\le N\\le 2^{2022}$. Prove that it is possible to colour each of the subsets of $M$ blue or red so that the following conditions are satisfied:\n\n• The union of any two blue sets is a blue set;\n\n• The union of any two red sets is a red set;\n\n• Among the coloured sets there are exactly $N$ red ones.",
+          "paper_label": "Day 2 (23 February 2022)",
+          "problem_orig": "Нека $M$ е множество с $2022$ елемента, а $N$ е естествено число, за което $0\\le N\\le 2^{2022}$. Докажете, че е възможно да оцветите всяко едно от подмножествата на $M$ синьо или червено, така че следните условия да са изпълнени:\n\n• Обединението на всеки две сини множества да е синьо множество;\n\n• Обединението на всеки две червени множества да е червено множество;\n\n• Сред оцветените множества да има точно $N$ червени.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 3,
+          "number": 7,
+          "problem": "Some of the cells of a $5\\times 5$ board are coloured. It is known that between any two coloured cells there is a path passing only through coloured cells (one can move from one cell to another if the two cells have a common side). Find the largest value of the perimeter of the figure formed by the coloured cells.",
+          "paper_label": "Playoff (28 February 2022)",
+          "problem_orig": "Някои от клетките на дъска $5\\times 5$ са оцветени. Известно е, че между всеки две оцветени клетки има път, минаващ само по оцветени клетки (от една клетка може да се преминава в друга ако двете клетки имат обща страна). Намерете най-голямата стойност на периметъра на фигурата образувана от оцветените клетки.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 3,
+          "number": 8,
+          "problem": "How many non-empty subsets of the set $\\{1,2,3,4,5,6,7,8,9,10\\}$ have a sum of elements divisible by $11$?",
+          "paper_label": "Playoff (28 February 2022)",
+          "problem_orig": "Колко на брой непразни подмножества на множеството $\\{1,2,3,4,5,6,7,8,9,10\\}$ имат сума на елементите, кратна на $11$?",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 3,
+          "number": 9,
+          "problem": "Find the largest positive integer $n$ for which there exists a convex $n$-gon whose angles in degrees are consecutive positive integers.",
+          "paper_label": "Playoff (28 February 2022)",
+          "problem_orig": "Намерете най-голямото естествено число $n$, за което съществува изпъкнал $n$-ъгълник с ъгли в градуси – последователни естествени числа.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 3,
+          "number": 10,
+          "problem": "The equation $f(x)=x^2+bx+1=0$ has two distinct real roots $x_1$ and $x_2$. The numbers $x_1+\\dfrac{1}{x_2}$ and $x_2+\\dfrac{1}{x_1}$ are roots of the equation $g(x)=0$, where $g(x)$ is a quadratic trinomial with leading coefficient $1$. Find $g(1)$ if $g(1)=f(1)$.",
+          "paper_label": "Playoff (28 February 2022)",
+          "problem_orig": "Уравнението $f(x)=x^2+bx+1=0$ има два различни реални корена $x_1$ и $x_2$. Числата $x_1+\\dfrac{1}{x_2}$ и $x_2+\\dfrac{1}{x_1}$ са корени на уравнението $g(x)=0$, където $g(x)$ е квадратен тричлен със старши коефициент $1$. Намерете $g(1)$, ако $g(1)=f(1)$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 3,
+          "number": 11,
+          "problem": "Find the smallest positive integer $n$ for which the following property holds:\n\nFor arbitrary positive integers $x$, $y$ and $z$ for which $x$ divides $y^3$; $y$ divides $z^3$ and $z$ divides $x^3$, it is always true that $xyz$ divides $(x+y+z)^n$.",
+          "paper_label": "Playoff (28 February 2022)",
+          "problem_orig": "Да се намери най-малкото естествено число $n$, за което е изпълнено следното свойство:\n\nЗа произволни естествени числа $x$, $y$ и $z$, за които $x$ дели $y^3$; $y$ дели $z^3$ и $z$ дели $x^3$ е винаги вярно, че $xyz$ дели $(x+y+z)^n$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 3,
+          "number": 12,
+          "problem": "A positive integer will be called good if each of its digits is a prime number. Find the largest good 3-digit number whose square is a good 5-digit number.",
+          "paper_label": "Playoff (28 February 2022)",
+          "problem_orig": "Естествено число ще наричаме добро, ако всяка негова цифра е просто число. Намерете най-голямото добро 3-цифрено число, чийто квадрат е добро 5-цифрено число.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 3,
+          "number": 13,
+          "problem": "A regular pentagon $ABCDE$ is given. A line through $F=BE\\cap AC$ meets the sides $AB$ and $CD$ at points $G$ and $H$ respectively. If $BG=4$ and $CH=5$, find the length of $AG$.",
+          "paper_label": "Playoff (28 February 2022)",
+          "problem_orig": "Даден е правилен петоъгълник $ABCDE$. Права през $F=BE\\cap AC$ пресича страните $AB$ и $CD$ съответно в точки $G$ и $H$. Ако $BG=4$ и $CH=5$ намерете дължината на $AG$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 3,
+          "number": 14,
+          "problem": "In a square $ABCD$ the points $M\\in AB$ and $N\\in BC$ are such that $BM=BN$. If $BP\\perp CM$, $P\\in CM$, find the measure of $\\sphericalangle DPN$.",
+          "paper_label": "Playoff (28 February 2022)",
+          "problem_orig": "В квадрат $ABCD$ точките $M\\in AB$ и $N\\in BC$ са такива, че $BM=BN$. Ако $BP\\perp CM$, $P\\in CM$ да се намери големината на $\\sphericalangle DPN$.",
+          "orig_lang": "bg"
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "A triangle $ABC$ with circumcircle $k$ is given. The tangents at $A$ and $C$ meet at a point $T$. The circumcircle of $\\triangle ABT$ meets the line $TC$ at a point $X$, and the point $Y$ is the midpoint of $CX$. Prove that the line $AX$ meets the line $BY$ on $k$.",
+          "paper_label": "Day 1",
+          "problem_orig": "Даден е триъгълник $ABC$ с описана окръжност $k$. Допирателните в т. $A$ и $C$ се пресичат в т. $T$. Описаната окръжност около $\\triangle ABT$ пресича правата $TC$ в точка $X$, а точка $Y$ е средата на $CX$. Докажете, че правата $AX$ пресича правата $BY$ върху $k$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "Determine all integers $k$ for which there exists a function $f:\\mathbb{N}\\longrightarrow\\mathbb{Z}$ such that:\n\n(a) $f(2023)=2024$\n\n(b) for all $a,b\\in\\mathbb{N}$, $f(ab)=f(a)+f(b)+kf(\\gcd(a,b))$.",
+          "paper_label": "Day 1",
+          "problem_orig": "Определете всички цели числа $k$, за които съществува функция $f:\\mathbb{N}\\longrightarrow\\mathbb{Z}$, такава че:\n\n(a) $f(2023)=2024$\n\n(b) за всички $a,b\\in\\mathbb{N}$, $f(ab)=f(a)+f(b)+kf(\\gcd(a,b))$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "The set of nice pairs of words over the alphabet $\\{a,b\\}$ is defined as follows:\n\n• $(a,b)$ is a nice pair of words;\n\n• $(\\alpha,\\beta)\\ne(a,b)$ is a nice pair of words if and only if there exists a nice pair of words $(u,v)$ such that\n$$(\\alpha,\\beta)=(uv,v) \\text{ or } (\\alpha,\\beta)=(u,uv)$$\n\nProve that if $(\\alpha,\\beta)$ is a nice pair of words, then there exists a palindrome $\\gamma$ (possibly empty) such that $\\alpha\\beta=a\\gamma b$.",
+          "paper_label": "Day 1",
+          "problem_orig": "Множеството от хубави двойки думи над азбуката $\\{a,b\\}$ се дефинира по следния начин:\n\n• $(a,b)$ е хубава двойка думи;\n\n• $(\\alpha,\\beta)\\ne(a,b)$ е хубава двойка думи тогава и само тогава, когато съществува такава хубава двойка думи $(u,v)$, че\n$$(\\alpha,\\beta)=(uv,v) \\text{ или } (\\alpha,\\beta)=(u,uv)$$\n\nДокажете, че ако $(\\alpha,\\beta)$ е хубава двойка думи, тогава съществува палиндром $\\gamma$ (възможно празен), такъв че $\\alpha\\beta=a\\gamma b$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "Find the smallest possible number of colours such that, however the two-digit numbers are coloured in them, there always exist three numbers $a,b,c$ of different colours for which $a$ and $b$ have the same units digit, and $b$ and $c$ have the same tens digit.",
+          "paper_label": "Day 2",
+          "problem_orig": "Да се намери най-малкият възможен брой цветове, в които както и да оцветим двуцифрените числа, винаги да съществуват три разноцветни числа $a,b,c$, за които $a$ и $b$ да имат една и съща цифра на единиците, а $b$ и $c$ - една и съща цифра на десетиците.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "The positive integers $x_1,...,x_7$ satisfy the conditions:\n$$x_6=144,\\qquad x_{n+3}=x_{n+2}(x_{n+1}+x_n)\\qquad n=1,2,3,4.$$\nFind the value of $x_7$.",
+          "paper_label": "Day 2",
+          "problem_orig": "Естествените числа $x_1,...,x_7$ отговарят на условията:\n$$x_6=144,\\qquad x_{n+3}=x_{n+2}(x_{n+1}+x_n)\\qquad n=1,2,3,4.$$\nНамерете стойността на $x_7$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "A triangle $A_0A_1A_2$ with incircle $\\gamma$ is given. (From here on, the indices are reduced modulo 3.) For every $i\\in\\{1,2,3\\}$ let $\\gamma_i$ be the circle which passes through $A_{i+1}$ and $A_{i+2}$ and is tangent to $\\gamma$; let $T_i$ be the point of tangency of $\\gamma$ and $\\gamma_i$; let $P_i$ be the intersection point of the common tangent of the two circles at $T_i$ and the line $A_{i+1}A_{i+2}$. Prove that:\n\na) the points $P_0,P_1,P_2$ lie on one line;\n\nb) the lines $A_0T_0,A_1T_1$ and $A_2T_2$ pass through one point.",
+          "paper_label": "Day 2",
+          "problem_orig": "Даден е триъгълник $A_0A_1A_2$ с вписана окръжност $\\gamma$. (Оттук нататък, индексите са редуцирани по модул 3). За всяко $i\\in\\{1,2,3\\}$ нека $\\gamma_i$ е окръжността, която минава през $A_{i+1}$ и $A_{i+2}$ и се допира до $\\gamma$; нека $T_i$ е допирната точка на $\\gamma$ и $\\gamma_i$; нека $P_i$ е пресечната точка на общата допирателна на двете окръжности в $T_i$ и правата $A_{i+1}A_{i+2}$. Докажете, че:\n\nа) точките $P_0,P_1,P_2$ лежат на една права;\n\nб) правите $A_0T_0,A_1T_1$ и $A_2T_2$ се пресичат в една точка.",
+          "orig_lang": "bg"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "A positive integer $n\\ge 2$ is given. The polynomial $p(x)=x^n+a_{n-1}x^{n-1}+\\cdots+a_0$ is such that\n$$p(1)=2,p(2)=3,\\ldots,p(n-1)=n,p(n)=1$$\nCompute the value of $a_0$.",
+          "paper_label": "First test (6 February 2024)",
+          "problem_orig": "Дадено е естествено число $n\\ge 2$. Полиномът $p(x)=x^n+a_{n-1}x^{n-1}+\\cdots+a_0$ такъв, че\n$$p(1)=2,p(2)=3,\\ldots,p(n-1)=n,p(n)=1$$\nДа се пресметне на колко е равно $a_0$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "A triangle $ABC$ is given. Let the incircle of $ABC$ touch the sides $BC$, $CA$, $AB$ at $'$, $B'$, $C'$ respectively. Also let the excircles opposite the vertices $B$ and $C$ touch the line $BC$ at $P$ and $Q$ respectively, and let the excircle opposite the vertex $A$ touch the lines $AB$ and $AC$ at the points $R$ and $S$ respectively. If $AP\\cap BS=U$ and $AQ\\cap CR=V$, prove that $B'C'$ is parallel to $UV$.",
+          "paper_label": "First test (6 February 2024)",
+          "problem_orig": "Даден е триъгълник $ABC$. Нека вписаната окръжност в $ABC$ допира страните $BC$, $CA$, $AB$ в съответно $'$, $B'$, $C'$. Също така нека външновписаните срещу върховете $B$ и $C$ допират правата $BC$ в съответно $P$ и $Q$ и нека външновписаната окръжност срещу връх $A$ допира правите $AB$ и $AC$ в точките $R$ и $S$ съответно. Ако $AP\\cap BS=U$ и $AQ\\cap CR=V$, да се докаже, че $B'C'$ е успоредно на $UV$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "We say that a set of lines in the plane is in general position if no two of these lines are parallel and no three pass through one point. Do there exist 2024 lines in the plane which are in general position and such that each of the finite regions which they bound has integer area?",
+          "paper_label": "First test (6 February 2024)",
+          "problem_orig": "Казваме, че множество от прави в равнината е в общо положение, ако никои две от тези прави не са успоредни, и никои три не се пресичат в една точка. Съществуват ли 2024 прави в равнината, които са в общо положение и всеки един от крайните региони, които те ограничават, да има целочислено лице?",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "A positive integer $k$ is given. Find all $k$-tuples $(n_1,\\ldots,n_k)$ of positive integers such that the number\n$$(n_1!-1)(n_2!-1)\\cdots(n_k!-1)-16$$\nis a perfect square of a positive integer.",
+          "paper_label": "Second test (7 February 2024)",
+          "problem_orig": "Дадено е естествено число $k$. Да се намерят всички $k$-орки $(n_1,\\ldots,n_k)$ от естествени числа, такива че числото\n$$(n_1!-1)(n_2!-1)\\cdots(n_k!-1)-16$$\nе точен квадрат на естествено число.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "At a summer camp each of $n$ children knows one and the same nonzero number of the others (acquaintance is mutual). Find the largest positive integer $k$ for which, no matter what the acquaintances are, there exist $2k$ children who can be split into pairs so that in every pair the children know each other.",
+          "paper_label": "Second test (7 February 2024)",
+          "problem_orig": "На летен лагер всяко от $n$ деца познава един и същи ненулев брой от останалите (познанствата са взаимни). Да се намери най-голямото естествено число $k$, за което независимо от познанствата съществуват $2k$ деца, които могат да бъдат разделени по двойки така, че във всяка двойка децата се познават.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "For every real number $X$ we denote by $\\{x\\}$ the fractional part of $x$, i.e. the difference between $x$ and the largest integer not exceeding $x$. Let $a$ be an irrational number.\n\na) Prove that for every number $y\\in[0,1]$ and every $\\varepsilon>0$ there exist infinitely many positive integers $n$ for which $\\{na\\}\\in[y-\\varepsilon,y+\\varepsilon]$.\n\nb) Prove that there exist a number $b\\in[0,1]$ and infinitely many positive integers $n$ for which $\\{na\\}\\in[b-9^{-n},b+9^{-n}]$.",
+          "paper_label": "Second test (7 February 2024)",
+          "problem_orig": "За всяко реално число $X$ означаваме с $\\{x\\}$ дробната част на $x$ т.е. разликатамежду $x$ и най-голямото цяло число, което не надвишава $x$. Нека $a$ е ирационално число.\n\nа) Да се докаже, че за всяко число $y\\in[0,1]$ и всяко $\\varepsilon>0$ съществуват безброй много естествени числа $n$, за които $\\{na\\}\\in[y-\\varepsilon,y+\\varepsilon]$.\n\nб) Да се докаже, че съществуват число $b\\in[0,1]$ и безброй много естествени числа $n$, за които $\\{na\\}\\in[b-9^{-n},b+9^{-n}]$.",
+          "orig_lang": "bg"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "For two positive integers $a$ and $b$, we denote by $\\overline{ab}$ the number obtained by writing $a$ followed by $b$. For example, if $a=20$ and $b=25$, then $\\overline{ab}=2025$. Prove that the equation $(a+b)^2=\\overline{ab}$ has infinitely many solutions in positive integers.",
+          "paper_label": "Day 1 (30 January 2025)",
+          "problem_orig": "За две естествени числа $a$ и $b$, с $\\overline{ab}$ бележим числото, получено чрез записване на $a$, последвано от $b$. Например, ако $a=20$ и $b=25$, то $\\overline{ab}=2025$. Да се докаже, че уравнението $(a+b)^2=\\overline{ab}$ има безброй много решения в естествени числа.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "An acute triangle $ABC$ with circumcircle $k$ and circumcentre $O$ is given. Let $D$ and $E$ be the midpoints of the arcs $AB$ and $AC$ not containing $C$ and $D$ respectively. The point $X$ is the intersection point of the circumcircles of $\\triangle OCB$ and $\\triangle DEO$. If $Y$ is the reflection of $X$ in $DE$, prove that $AY$ bisects the angle $EYD$.",
+          "paper_label": "Day 1 (30 January 2025)",
+          "problem_orig": "Даден е остроъгълен триъгълник $ABC$ с описана окръжност $k$ и нейн център $O$. Нека $D$ и $E$ са среди на дъгите $AB$ и $AC$, несъдържащи съответно $C$ и $D$. Точка $X$ е пресечната точка на описаните около $\\triangle OCB$ и $\\triangle DEO$ окръжности. Ако $Y$ е симетричната точка на $X$ спрямо $DE$, то докажете, че $AY$ разполовява ъгъл $EYD$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "On the board are written $n$ distinct positive integers greater than $1$, with least common multiple $K$ and greatest common divisor $1$. It is known that $K$ is not a perfect square and does not occur among the initial numbers. Angel and Boris play a game, Angel moving first and the two alternating. On each move the player whose turn it is must write a new number, not written so far. For this purpose the players may take two different numbers $a$ and $b$ from the board and write $\\operatorname{lcm}(a,b)$ or $\\frac{\\operatorname{lcm}(a,b)}{a}$. The one who writes $1$ or $K$ loses. Who has a winning strategy?",
+          "paper_label": "Day 1 (30 January 2025)",
+          "problem_orig": "На дъската са написани $n$ различни естествени числа, по-големи от $1$, с най-малко общо кратно $K$ и най-голям общ делител $1$. Известно е, че $K$ не е точен квадрат и не се среща сред началните числа. Ангел и Борис играят игра, като Ангел играе пръв и двамата се редуват. На всеки ход играчът, който е наред, трябва да напише ново, ненаписано до този момент число. За целта играчите имат право да вземат две различни числа $a$ и $b$ от дъската и да запишат $\\text{НОК}(a,b)$ или $\\frac{\\text{НОК}(a,b)}{a}$. Губи този, който запише $1$ или $K$. Кой има печеливша стратегия?",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "A triangle $ABC$ $(BC>AB)$ is given. A point $D$ on the side $BC$ is such that $\\angle ADB=\\angle BAC$. The bisectors of $\\angle ACB$ and of $\\angle ADB$ meet at a point $L$, and $AK$ is the bisector of $\\angle BAC$, $(K\\in BC)$. Let $S$ be the intersection point of $k(\\triangle ADK)$ and $AB$, and $T$ the intersection point of $k(\\triangle ASL)$ and $CL$. Prove that $ST$ passes through the midpoint of $AK$.",
+          "paper_label": "Day 2 (31 January 2025)",
+          "problem_orig": "Даден е триъгълник $ABC$ $(BC>AB)$. Точка $D$ е от страната $BC$, такава че $\\angle ADB=\\angle BAC$. Ъглополовящите на $\\angle ACB$ и на $\\angle ADB$ се пресичат в точка $L$, а $AK$ е ъглополовящата на $\\angle BAC$, $(K\\in BC)$. Нека $S$ е пресечната точка на $k(\\triangle ADK)$ и $AB$, а $T$-пресечната точка на $k(\\triangle ASL)$ и $CL$. Докажете, че $ST$ минава през средата на $AK$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "A $2025\\times 2025$ table is given, with a gold coin in each of its cells. At the beginning the bug Bub chooses an arbitrary cell, from which it sets off in one of the four directions. After each move it is obliged to turn left or right. What is the largest number of coins Bub can collect if it is not allowed to pass over an already visited cell of the table?",
+          "paper_label": "Day 2 (31 January 2025)",
+          "problem_orig": "Дадена е таблица $2025\\times 2025$, във всяко квадратче на която има златна монета. В началото буболечката Буб избира произволно квадратче, от което тръгва в една от четирите посоки. След всеки ход тя е длъжна да завие наляво или надясно. Колко най-много монетки може да събере Буб, ако няма право да минава върху вече посетена клетка на таблицата?",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "Find all polynomials $P(x)$ of odd degree with real coefficients such that $P(x^2+2025)=P(x)^2+2025$.",
+          "paper_label": "Day 2 (31 January 2025)",
+          "problem_orig": "Да се намерят всички полиноми $P(x)$ от нечетна степен с реални коефициенти, такива, че $P(x^2+2025)=P(x)^2+2025$.",
+          "orig_lang": "bg"
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "problems": [
+        {
+          "day": 1,
+          "number": 1,
+          "problem": "A positive integer $n$ is given, $n\\notin\\{1,2026\\}$. Two sequences of numbers are given:\n$$a_i=i+\\frac{ni}{2026},\\ i=1,2,\\ldots,2025$$\nand\n$$b_j=j+\\frac{2026j}{n},\\ j=1,2,\\ldots,n-1.$$\nThe terms of these sequences are written in increasing order. As a result the sequence $c_1\\le c_2\\le\\ldots\\le c_{2024+n}$ is obtained. Prove that for every $k=1,2,\\ldots,2023+n$ we have $c_{k+1}-c_k<2$.",
+          "paper_label": "Day 1 (10 February 2026)",
+          "problem_orig": "Дадено е естествено число $n$, $n\\notin\\{1,2026\\}$. Дадени са две редици от числа:\n$$a_i=i+\\frac{ni}{2026},\\ i=1,2,\\ldots,2025$$\nи\n$$b_j=j+\\frac{2026j}{n},\\ j=1,2,\\ldots,n-1.$$\nЧленовете на тези редици са записани в нарастващ ред. В резултат е получена редицата $c_1\\le c_2\\le\\ldots\\le c_{2024+n}$. Да се докаже, че за всяко $k=1,2,\\ldots,2023+n$ е изпълнено, че $c_{k+1}-c_k<2$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 2,
+          "problem": "A triangle $\\triangle ABC$ with orthocentre $H$ is given. The line $l$ passes through $H$ and is parallel to $BC$. Let $X$ be an arbitrary point on $l$, and $Y$ a point on $BH$ such that $YC\\perp AX$. Prove that as $X$ varies on $l$, the perpendicular from $Y$ to $XC$ passes through a fixed point.",
+          "paper_label": "Day 1 (10 February 2026)",
+          "problem_orig": "Даден е $\\triangle ABC$ с ортоцентър $H$. Правата $l$ минава през $H$ и е успоредна на $BC$. Нека $X$ е произволна точка върху $l$, а $Y$ е точка върху $BH$, такава че $YC\\perp AX$. Докажете, че когато $X$ се мени по $l$, перпендикулярът от $Y$ към $XC$ минава през фиксирана точка.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 1,
+          "number": 3,
+          "problem": "A square table $n\\times n$ is given. Two players take turns filling its cells. The first one to complete any $2$ by $2$ square loses the game. Determine who has a winning strategy if:\n\na) $n=2025$;\n\nb) $n=4$.",
+          "paper_label": "Day 1 (10 February 2026)",
+          "problem_orig": "Дадена е квадратна таблица $n\\times n$. Двама играчи се редуват да запълват квадратчета ѝ. Първият, който запълни произволен квадрат $2$ на $2$, губи играта. Определете кой има печеливша стратегия, ако:\n\nа) $n=2025$;\n\nб) $n=4$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 4,
+          "problem": "We will call a set of segments $k$-regular if every segment intersects exactly $k$ others. Let $f$ be a function such that for every $k$ we define $f(k)$ to be the smallest positive integer $d$ for which there exists a positive integer $N$ such that for every $N'\\ge N$ it holds that if there is a $k$-regular set with $N'$ segments, then there is also one with $N'+d$ segments. Determine the values of $f$ in terms of $k$.",
+          "paper_label": "Day 2 (11 February 2026)",
+          "problem_orig": "Ще наричаме едно множество от отсечки $k$-регулярно, ако всяка отсечка пресича точно $k$ други. Нека $f$ е такава функция, че за всяко $k$ дефинираме $f(k)$ да бъде най-малкото естествено число $d$, за което съществува естествено число $N$, такова че за всяко $N'\\ge N$ важи, че ако има $k$-регулярно множество с $N'$ отсечки, то има такова и с $N'+d$ отсечки. Да се определят стойностите на $f$ в зависимост от $k$.",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 5,
+          "problem": "Let $(a_n)_{n\\ge 1}$ be a sequence of numbers such that $a_1=3$ and\n$$a_{n+1}=a_n^2-2a_n+2$$\nfor every positive integer $n$. Prove that for every positive integer $n$ we have\n$$1-\\frac{1}{2^{2^n-n}-1}<\\frac{1}{a_1}+\\frac{2}{a_2}+\\cdots+\\frac{2^{n-1}}{a_n}<1-\\frac{1}{2^{2^n-n}}.$$",
+          "paper_label": "Day 2 (11 February 2026)",
+          "problem_orig": "Нека $(a_n)_{n\\ge 1}$ е редица от числа, такава че $a_1=3$ и\n$$a_{n+1}=a_n^2-2a_n+2$$\nза всяко естествено $n$. Докажете, че за всяко естествено число $n$ е изпълнено, че\n$$1-\\frac{1}{2^{2^n-n}-1}<\\frac{1}{a_1}+\\frac{2}{a_2}+\\cdots+\\frac{2^{n-1}}{a_n}<1-\\frac{1}{2^{2^n-n}}.$$",
+          "orig_lang": "bg"
+        },
+        {
+          "day": 2,
+          "number": 6,
+          "problem": "Find all positive integers $n$ for which the equation $26^n+1=x^2+y^2$ has a solution in integers.",
+          "paper_label": "Day 2 (11 February 2026)",
+          "problem_orig": "Да се намерят всички естествени числа $n$, за които уравнението $26^n+1=x^2+y^2$ има решение в цели числа.",
+          "orig_lang": "bg"
+        }
+      ]
+    }
+  ]
+}
