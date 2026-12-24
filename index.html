@@ -957,10 +957,10 @@ svg.i { width: 1em; height: 1em; flex: none; stroke: currentColor; fill: none; s
 .wn-date { display: inline-block; min-width: 92px; color: var(--muted); font-size: .8rem; }
 .lang-sw { display: inline-flex; gap: 4px; margin: 0 0 8px; }
 .lang-sw .btn { min-width: 40px; }
-body:not(.lang-el) .lang-sw [data-lang="en"], body.lang-el .lang-sw [data-lang="el"] { background: var(--accent); color: #fff; border-color: var(--accent); }
+.lang-box:not(.lang-o) [data-lang="en"], .lang-box.lang-o [data-lang="el"] { background: var(--accent); color: #fff; border-color: var(--accent); }
 .st-el { display: none; }
-body.lang-el .st-el { display: block; }
-body.lang-el .st-en { display: none; }
+.lang-box.lang-o .st-el { display: block; }
+.lang-box.lang-o .st-en { display: none; }
 .soon-mode .mx-head, .soon-mode .mx-wrap, .soon-mode #mxList, .soon-mode #main { display: none !important; }
 .mx-soon h2 { color: #fff; font: 700 1.3rem/1.3 var(--sans); margin: 0 0 8px; }
 .mx-soon p { margin: 0 auto; max-width: 560px; line-height: 1.5; }
@@ -2897,13 +2897,21 @@ function showSoon(open) {
     renderTabs();
     if (!open) $$('#mxTabs [data-tab]').forEach(b => b.setAttribute('aria-selected', String(b.dataset.tab === state.tab)));
 }
-// Bilingual records (problem_el, or problem_orig + orig_lang): EN / original-language switch, remembered per visitor ('el' = show the original).
+// Bilingual records (problem_el, or problem_orig + orig_lang): EN / original-language switch.
+// Greek originals: the choice is remembered per visitor. Every other language: only the competition where the button was pressed,
+// until another one opens, so that nobody meets a whole bank in a language they did not ask for (owner, 24 Dec 2026).
 // urlLang: a ?lang= of the opening link; it holds only while that row stays open and is never saved (owner, 16 Dec 2026).
 let urlLang = null;
-function setLang(l) {
+let greekOrig = false, origRow = null, origView = null;
+const savedGreek = () => { try { return localStorage.getItem('nob-lang') === 'el'; } catch (e) { return false; } };
+const langKey = p => p.origLang === 'el' || !p.origLang ? 'el' : ((CBY[p.country] && CBY[p.country].merge) || p.country);
+const showsOrig = key => key === 'el' ? greekOrig : origRow === key;
+const paintLang = () => $$('[data-lk]').forEach(b => b.classList.toggle('lang-o', showsOrig(b.dataset.lk)));
+function setLang(l, key) {
     urlLang = null;
-    document.body.classList.toggle('lang-el', l === 'el');
-    try { localStorage.setItem('nob-lang', l); } catch (e) {}
+    if (key === 'el') { greekOrig = l === 'el'; try { localStorage.setItem('nob-lang', l); } catch (e) {} }
+    else { origRow = l === 'el' ? key : null; origView = state.country; }
+    paintLang();
 }
 function paintTab() {
     tabRows().forEach(c => paintCountry(c.key));
@@ -3691,7 +3699,7 @@ function problemHtml(p) {
             </button>
             </div>
         </div>
-        ${p.textEl ? `<div class="lang-sw" role="group" aria-label="Language of the statement"><button type="button" class="btn btn-sm" data-lang="en">EN</button><button type="button" class="btn btn-sm" data-lang="el" title="Original language">${p.origLang === 'el' || !p.origLang ? 'ΕΛ' : esc(p.origLang.toUpperCase())}</button></div><div class="statement st-en">${bodyHtml(p.text, p)}</div><div class="statement st-el" lang="${esc(p.origLang || 'el')}">${bodyHtml(p.textEl, p)}</div>` : `<div class="statement">${bodyHtml(p.text, p)}</div>`}
+        ${p.textEl ? `<div class="lang-box${showsOrig(langKey(p)) ? ' lang-o' : ''}" data-lk="${langKey(p)}"><div class="lang-sw" role="group" aria-label="Language of the statement"><button type="button" class="btn btn-sm" data-lang="en">EN</button><button type="button" class="btn btn-sm" data-lang="el" title="Original language">${p.origLang === 'el' || !p.origLang ? 'ΕΛ' : esc(p.origLang.toUpperCase())}</button></div><div class="statement st-en">${bodyHtml(p.text, p)}</div><div class="statement st-el" lang="${esc(p.origLang || 'el')}">${bodyHtml(p.textEl, p)}</div></div>` : `<div class="statement">${bodyHtml(p.text, p)}</div>`}
         ${reuseHtml(p)}
         ${provenanceHtml(p)}
         ${dnaHtml(p)}
@@ -4355,9 +4363,10 @@ function syncUrl() {
     if (!urlReady) return;
     if (urlLang && (!urlLang.c || state.country !== urlLang.c)) {  // another row: back to the visitor's own choice
         urlLang = null;
-        let saved = null; try { saved = localStorage.getItem('nob-lang'); } catch (e) {}
-        document.body.classList.toggle('lang-el', saved === 'el');
+        greekOrig = savedGreek();
+        paintLang();
     }
+    if (origRow && state.country !== origView) { origRow = null; paintLang(); }
     const qs = viewQuery();
     const url = location.pathname + (qs ? '?' + qs : '') + location.hash;
     if (url !== location.pathname + location.search + location.hash) history.replaceState(null, '', url);
@@ -4674,7 +4683,7 @@ document.addEventListener('click', e => {
     const t = e.target.closest('button');
     if (!t) return;
 
-    if (t.dataset.lang) { setLang(t.dataset.lang); return; }
+    if (t.dataset.lang) { setLang(t.dataset.lang, t.closest('[data-lk]').dataset.lk); return; }
     if (t.dataset.soon) { showSoon(true); return; }
     if (t.dataset.tab) { if (soonOpen) showSoon(false); setTab(t.dataset.tab); return; }
     if (t.hasAttribute('data-early')) { setEarly(!earlyYears); return; }
@@ -4828,8 +4837,8 @@ function centerPick() {
 }
 
 async function init() {
-    try { if (localStorage.getItem('nob-lang') === 'el') document.body.classList.add('lang-el'); } catch (e) {}
-    { const q = new URLSearchParams(location.search), l = q.get('lang'); if (l === 'el' || l === 'en') { urlLang = { lang: l, c: q.get('c') }; document.body.classList.toggle('lang-el', l === 'el'); } }  // ?c=grpan&lang=el (eisatopon.gr): this visit and row only, not saved
+    greekOrig = savedGreek();
+    { const q = new URLSearchParams(location.search), l = q.get('lang'); if (l === 'el' || l === 'en') { urlLang = { lang: l, c: q.get('c') }; greekOrig = l === 'el'; if (l === 'el' && urlLang.c) { origView = urlLang.c; origRow = (CBY[urlLang.c] && CBY[urlLang.c].merge) || urlLang.c; } } }  // ?c=grpan&lang=el (eisatopon.gr): this visit and row only, not saved
     { const y = $('#yr'); if (y) y.textContent = new Date().getFullYear(); }
 
     // Start every metadata request at once and draw the grid without waiting for them.
