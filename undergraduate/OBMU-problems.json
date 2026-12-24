@@ -2,8 +2,280 @@
   "competition": "Brazilian Undergraduate Mathematical Olympiad (OBMU)",
   "source_archive": "https://www.obm.org.br/como-se-preparar/provas-e-gabaritos/",
   "publication_basis": "AoPS community collections (via the AI-MO/aops copy), secondary; order and wording checked against the official OBM papers where noted. No original-source badges.",
-  "coverage_note": "Final papers (Segunda Fase 2005-2017, single phase from 2020): 2005, 2016, 2017, 2020-2025, each 6 problems, AoPS copy checked against the official obm.org.br papers for order and wording (corrections noted). 2018 (no final in copy), 2019 (P2 missing) and other years not imported.",
+  "coverage_note": "Final papers (Second Phase 2001-2019, single phase from 2020), every year 2001-2026, 6 problems each. 2001-2004, 2006-2015, 2018, 2019 added 24 Dec 2026 from the official obm.org.br papers, translated from Portuguese with the original stored; 2005, 2016, 2017, 2020-2025 from the AoPS copy, checked against the official papers for order and wording; 2026 from the official paper.",
   "years": [
+    {
+      "year": 2001,
+      "problems": [
+        {
+          "number": 1,
+          "topics": [
+            "Geometry"
+          ],
+          "problem": "A point $O$ and a line $r$ are given in the plane. For each point $P$ of $r$, let $r_p$ be the line perpendicular to $OP$ passing through $P$. Prove that the set $\\{r_p \\mid P\\in r\\}$ is the set of all lines tangent to a parabola.",
+          "problem_orig": "São dados um ponto $O$ e uma reta $r$ no plano. Para cada ponto $P$ de $r$, seja $r_p$ a reta perpendicular a $OP$ passando por $P$. Prove que o conjunto $\\{r_p \\mid P\\in r\\}$ é o conjunto de todas as retas tangentes a uma parábola.",
+          "orig_lang": "pt"
+        },
+        {
+          "number": 2,
+          "topics": [
+            "Number Theory",
+            "Geometry"
+          ],
+          "problem": "Let $\\varepsilon$ be an arbitrary positive real number. A circle of radius $\\varepsilon$ is drawn centred at every point of the plane with integer coordinates. Prove that every line passing through the origin intersects infinitely many of these circles.",
+          "problem_orig": "Seja $\\varepsilon$ um número real positivo arbitrário. Com centro em todos os pontos do plano com coordenadas inteiras, traça-se um círculo de raio $\\varepsilon$. Prove que toda reta passando pela origem intercepta uma infinidade desses círculos.",
+          "orig_lang": "pt"
+        },
+        {
+          "number": 3,
+          "topics": [
+            "Algebra",
+            "Number Theory"
+          ],
+          "problem": "We define $SL(2,\\mathbb{Z})$ as the set of $2\\times 2$ matrices with integer entries and determinant $1$. Let $A\\in SL(2,\\mathbb{Z})$ be a matrix such that there exists an integer $n>0$ with $A^n=I$.\n\nProve that there exists $X\\in SL(2,\\mathbb{Z})$ such that $X^{-1}AX$ is equal to one of the matrices:\n\n$$\\pm\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix};\\ \\pm\\begin{pmatrix}0&-1\\\\1&1\\end{pmatrix};\\ \\pm\\begin{pmatrix}0&-1\\\\1&0\\end{pmatrix};\\ \\pm\\begin{pmatrix}0&-1\\\\1&-1\\end{pmatrix}.$$",
+          "problem_orig": "Definimos $SL(2,\\mathbb{Z})$ como o conjunto das matrizes $2\\times 2$ com coeficientes inteiros e determinante $1$. Seja $A\\in SL(2,\\mathbb{Z})$ uma matriz tal que existe $n>0$ inteiro com $A^n=I$.\n\nProve que existe $X\\in SL(2,\\mathbb{Z})$ tal que $X^{-1}AX$ é igual a uma das matrizes:\n\n$$\\pm\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix};\\ \\pm\\begin{pmatrix}0&-1\\\\1&1\\end{pmatrix};\\ \\pm\\begin{pmatrix}0&-1\\\\1&0\\end{pmatrix};\\ \\pm\\begin{pmatrix}0&-1\\\\1&-1\\end{pmatrix}.$$",
+          "orig_lang": "pt"
+        },
+        {
+          "number": 4,
+          "topics": [
+            "Combinatorics"
+          ],
+          "problem": "Walking along the unit segments of the figure below, determine how many distinct paths there are from $A$ to $B$ that do not pass through the same point twice.\n\nhttps://raw.githubusercontent.com/Eisatopon/national-olympiads-bank/main/images/obmu_2001_p4_fig.png",
+          "problem_orig": "Caminhando sobre os segmentos unitários da figura abaixo, determine quantos percursos distintos existem de $A$ até $B$ sem passar duas vezes por um mesmo ponto.",
+          "orig_lang": "pt"
+        },
+        {
+          "number": 5,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "For every real $u$, let $I(u)=\\int_0^{\\pi}\\ln(1-2u\\cos x+u^2)\\,dx$.\n\na) Prove that $I(u)=I(-u)=\\frac{1}{2}I(u^2)$.\n\nb) Compute $I(u)$ for all $u\\in\\mathbb{R}$.",
+          "problem_orig": "Para todo real $u$, seja $I(u)=\\int_0^{\\pi}\\ln(1-2u\\cos x+u^2)\\,dx$.\n\na) Prove que $I(u)=I(-u)=\\frac{1}{2}I(u^2)$.\n\nb) Calcule $I(u)$ para todo $u\\in\\mathbb{R}$.",
+          "orig_lang": "pt"
+        },
+        {
+          "number": 6,
+          "topics": [
+            "Analysis",
+            "Geometry"
+          ],
+          "problem": "Let $D$ be the set of points $p$ in $\\mathbb{R}^2$ with $|p|\\le 1$. Let $f:D\\to D$ be a surjective function satisfying $|f(p)-f(q)|\\le|p-q|$ for all $p,q\\in D$. Prove that $f$ is an isometry, that is, that $|f(p)-f(q)|=|p-q|$ for all $p,q\\in D$.\n\n(Remark: $|(x,y)|$ denotes $\\sqrt{x^2+y^2}$.)",
+          "problem_orig": "Seja $D$ o conjunto dos pontos $p$ em $\\mathbb{R}^2$ com $|p|\\le 1$. Seja $f:D\\to D$ uma função sobrejetora satisfazendo $|f(p)-f(q)|\\le|p-q|$ para quaisquer $p,q\\in D$. Prove que $f$ é uma isometria, isto é, que $|f(p)-f(q)|=|p-q|$ para quaisquer $p,q\\in D$.\n\n(Observação: $|(x,y)|$ denota $\\sqrt{x^2+y^2}$.)",
+          "orig_lang": "pt"
+        }
+      ]
+    },
+    {
+      "year": 2002,
+      "problems": [
+        {
+          "number": 1,
+          "topics": [
+            "Algebra",
+            "Analysis"
+          ],
+          "problem": "Let $y=P(x)$ be a polynomial of degree $4$. Show that if there is a line (in $\\mathbb{R}^2$) that cuts the graph of $P$ in $4$ points, then there is a line that cuts the graph in $4$ equally spaced points.",
+          "problem_orig": "Seja $y=P(x)$ um polinômio de grau $4$. Mostre que se existe uma reta (em $\\mathbb{R}^2$) que corta o gráfico de $P$ em $4$ pontos então existe uma reta que corta o gráfico em $4$ pontos igualmente espaçados.",
+          "orig_lang": "pt"
+        },
+        {
+          "number": 2,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Let $A=(a_{ij})$ be a real symmetric $n\\times n$ matrix such that $a_{ii}=1$ and $\\sum_{j=1}^{n}|a_{ij}|<2$, for every $i\\in\\{1,2,\\ldots,n\\}$.\n\nProve that $0<\\det A\\le 1$.",
+          "problem_orig": "$A=(a_{ij})$ uma matriz real simétrica $n\\times n$ tal que $a_{ii}=1$ e $\\sum_{j=1}^{n}|a_{ij}|<2$, para todo $i\\in\\{1,2,\\ldots,n\\}$.\n\nProve que $0<\\det A\\le 1$.",
+          "orig_lang": "pt"
+        },
+        {
+          "number": 3,
+          "topics": [
+            "Combinatorics"
+          ],
+          "problem": "Let $A_1,A_2,\\ldots,A_k\\subset\\{1,2,\\ldots,n\\}$ be sets with $|A_i|\\ge\\frac{n}{2}$ and $|A_i\\cap A_j|\\le\\frac{n}{4}$ for all $i,j$ with $i\\ne j$. Prove that $\\left|\\bigcup_{i=1}^{k}A_i\\right|\\ge\\frac{k}{k+1}\\cdot n$.",
+          "problem_orig": "Sejam $A_1,A_2,\\ldots,A_k\\subset\\{1,2,\\ldots,n\\}$ conjuntos com $|A_i|\\ge\\frac{n}{2}$ e $|A_i\\cap A_j|\\le\\frac{n}{4}$ para todo $i,j$ com $i\\ne j$. Prove que $\\left|\\bigcup_{i=1}^{k}A_i\\right|\\ge\\frac{k}{k+1}\\cdot n$.",
+          "orig_lang": "pt"
+        },
+        {
+          "number": 4,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Determine all real solutions of the equation\n$$x=\\sqrt{2+\\sqrt{2-\\sqrt{2+x}}}.$$",
+          "problem_orig": "Determine todas as soluções reais da equação\n$$x=\\sqrt{2+\\sqrt{2-\\sqrt{2+x}}}.$$",
+          "orig_lang": "pt"
+        },
+        {
+          "number": 5,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Given $x\\in\\mathbb{R}$, we define $\\ln_0(x)=x$ and, for each $k\\in\\mathbb{N}$, if $\\ln_k(x)>0$, we define $\\ln_{k+1}(x)=\\ln(\\ln_k(x))$, where $\\ln$ is the natural logarithm.\n\nGiven a positive integer $n$, we define $k(n)$ as the largest $k$ such that $\\ln_k(n)\\ge 1$, and $a_n$ as\n$$\\prod_{j=0}^{k(n)}\\ln_j(n)=n\\cdot\\ln(n)\\cdot\\ln\\ln(n)\\cdot\\ldots\\cdot\\ln_{k(n)}(n).$$\n\nSay whether the series $\\sum_{n=1}^{\\infty}\\frac{1}{a_n}$ converges or diverges.",
+          "problem_orig": "Dado $x\\in\\mathbb{R}$, definimos $\\ln_0(x)=x$ e, para cada $k\\in\\mathbb{N}$, se $\\ln_k(x)>0$, definimos $\\ln_{k+1}(x)=\\ln(\\ln_k(x))$, onde $\\ln$ é o logaritmo natural.\n\nDado $n$ inteiro positivo, definimos $k(n)$ como o maior $k$ tal que $\\ln_k(n)\\ge 1$, e $a_n$ como\n$$\\prod_{j=0}^{k(n)}\\ln_j(n)=n\\cdot\\ln(n)\\cdot\\ln\\ln(n)\\cdot\\ldots\\cdot\\ln_{k(n)}(n).$$\n\nDiga se a série $\\sum_{n=1}^{\\infty}\\frac{1}{a_n}$ converge ou diverge.",
+          "orig_lang": "pt"
+        },
+        {
+          "number": 6,
+          "topics": [
+            "Geometry"
+          ],
+          "problem": "Consider two ellipses in the plane $\\mathbb{R}^2$ that intersect in $4$ points. At these $4$ points draw the tangent lines to the two ellipses, thus obtaining $8$ lines.\n\nProve that there exists an ellipse (or a circle) tangent to these $8$ lines.",
+          "problem_orig": "Considere duas elipses no plano $\\mathbb{R}^2$ que se intersectam em $4$ pontos. Nestes $4$ pontos trace as retas tangentes às duas elipses, obtendo assim $8$ retas.\n\nProve que existe uma elipse (ou circunferência) tangente a estas $8$ retas.",
+          "orig_lang": "pt"
+        }
+      ]
+    },
+    {
+      "year": 2003,
+      "problems": [
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 1,
+          "topics": [
+            "Geometry"
+          ],
+          "problem": "A parabola and a point $A$ outside it are given. For each point $P$ of the parabola, let $t$ be the tangent to the parabola at $P$ and $r$ the line through $P$ parallel to the axis of the parabola. The line through $A$ perpendicular to $t$ meets $r$ at $Q$. Prove that, as $P$ varies, the point $Q$ traces a rectangular (equilateral) hyperbola.",
+          "problem_orig": "São dados uma parábola e um ponto $A$ fora dela. Para cada ponto $P$ da parábola, seja $t$ a tangente à parábola por $P$ e $r$ a reta paralela ao eixo da parábola por $P$. A reta perpendicular a $t$ por $A$ corta $r$ em $Q$. Prove que, ao variar $P$, o ponto $Q$ percorre uma hipérbole equilátera.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 2,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "a) Let $p$ and $q\\in\\mathbb{C}[x]$ be relatively prime polynomials with complex coefficients. Suppose that there exist $4$ vectors $(a,b)\\in\\mathbb{C}^2$, pairwise linearly independent (over $\\mathbb{C}$), such that $ap+bq$ is the square of a polynomial in $\\mathbb{C}[x]$. Prove that $p$ and $q$ are constants.\n\nb) Prove that there are no non-constant polynomials $r,s,t,u\\in\\mathbb{C}[x]$ such that $f=\\frac{r}{s}$, $g=\\frac{t}{u}$ and $f^2=g(g-1)(g-a)$, where $a\\in\\mathbb{C}$, $a\\ne 0$, $a\\ne 1$.",
+          "problem_orig": "a) Sejam $p$ e $q\\in\\mathbb{C}[x]$ polinômios primos entre si com coeficientes complexos. Suponha que existam $4$ vetores $(a,b)\\in\\mathbb{C}^2$, dois a dois linearmente independentes (sobre $\\mathbb{C}$), tais que $ap+bq$ é o quadrado de um polinômio em $\\mathbb{C}[x]$. Prove que $p$ e $q$ são constantes.\n\nb) Prove que não existem polinômios não constantes $r,s,t,u\\in\\mathbb{C}[x]$ tais que $f=\\frac{r}{s}$, $g=\\frac{t}{u}$ e $f^2=g(g-1)(g-a)$, onde $a\\in\\mathbb{C}$, $a\\ne 0$, $a\\ne 1$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 3,
+          "topics": [
+            "Algebra",
+            "Combinatorics"
+          ],
+          "problem": "Let $p>2$ be a prime number.\n\nLet $X_p$ be the set of all square matrices $A$ of order $4$ with entries in $\\mathbb{Z}/(p)$ for which $A^2=I$:\n$$X_p=\\left\\{A\\in\\left(\\mathbb{Z}/(p)\\right)^{4\\times 4}\\ \\middle|\\ A^2=I\\right\\}$$\nCompute the number of elements of $X_p$.\n\nRemark: $\\mathbb{Z}/(p)=\\{0,1,2,\\ldots,p-1\\}$ is the finite field with $p$ elements. Sum and product are defined modulo $p$; thus, for example, in $\\mathbb{Z}/(7)$, $4+5=2$ and $4\\cdot 5=6$.",
+          "problem_orig": "Seja $p>2$ um número primo.\n\nSeja $X_p$ o conjunto de todas as matrizes quadradas $A$ com coeficientes em $\\mathbb{Z}/(p)$ e de ordem $4$ para as quais $A^2=I$:\n$$X_p=\\left\\{A\\in\\left(\\mathbb{Z}/(p)\\right)^{4\\times 4}\\ \\middle|\\ A^2=I\\right\\}$$\nCalcule o número de elementos de $X_p$.\n\nObservação: $\\mathbb{Z}/(p)=\\{0,1,2,\\ldots,p-1\\}$ é o corpo finito com $p$ elementos. A soma e o produto são definidos módulo $p$; assim, por exemplo, em $\\mathbb{Z}/(7)$, $4+5=2$ e $4\\cdot 5=6$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 4,
+          "topics": [
+            "Probability",
+            "Algebra"
+          ],
+          "problem": "We have a die with $6$ faces, not necessarily fair. We roll the die three times and obtain results $a$, $b$ and $c$. Prove that $P(a=c\\mid a=b)\\ge P(a=c\\mid a\\ne b)$ and that equality holds if and only if the die is fair.\n\nRemark: $P(a=c\\mid a=b)$ is the conditional probability\n$$P(a=c\\mid a=b)=\\frac{P(a=b=c)}{P(a=b)}.$$\nA die is fair if the probability of each face is $\\frac{1}{6}$.",
+          "problem_orig": "Temos um dado de $6$ faces, não necessariamente honesto. Jogamos o dado três vezes e obtemos resultados $a$, $b$ e $c$. Prove que $P(a=c\\mid a=b)\\ge P(a=c\\mid a\\ne b)$ e que vale a igualdade se e somente se o dado é honesto.\n\nObservação: $P(a=c\\mid a=b)$ é a probabilidade condicional\n$$P(a=c\\mid a=b)=\\frac{P(a=b=c)}{P(a=b)}.$$\nUm dado é honesto se a probabilidade de cada face é $\\frac{1}{6}$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 5,
+          "topics": [
+            "Analysis",
+            "Algebra"
+          ],
+          "problem": "A function $f:(-1,1)\\to\\mathbb{R}$ of class $C^{\\infty}$ is called nice if there exist a positive integer $n$ and polynomials $P_j\\in\\mathbb{R}[t]$, $0\\le j\\le n$, with $P_n$ not identically zero, such that $\\sum_{j=0}^{n}P_j(t)f^{(j)}(t)=0$ for all $t\\in(-1,1)$. Prove that if $f$ and $g$ are nice, then $f+g$ and $f\\cdot g$ are also nice.\n\nRemark: We define $f^{(0)}=f$ and, for each integer $m\\ge 0$, $f^{(m+1)}=(f^{(m)})'$.",
+          "problem_orig": "Uma função $f:(-1,1)\\to\\mathbb{R}$ de classe $C^{\\infty}$ é bacana se existem um inteiro positivo $n$ e polinômios $P_j\\in\\mathbb{R}[t]$, $0\\le j\\le n$, com $P_n$ não identicamente nulo tais que $\\sum_{j=0}^{n}P_j(t)f^{(j)}(t)=0$, para todo $t\\in(-1,1)$. Prove que se $f$ e $g$ são bacanas então $f+g$ e $f\\cdot g$ também são bacanas.\n\nObservação: Definimos $f^{(0)}=f$ e, para cada inteiro $m\\ge 0$, $f^{(m+1)}=(f^{(m)})'$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 6,
+          "topics": [
+            "Algebra",
+            "Combinatorics"
+          ],
+          "problem": "Let $A=(a_{ij})_{1\\le i,j\\le n}$ be a matrix such that $a_{ij}\\in\\{0,1\\}$ for all $i,j$ and $|\\{(i,j)\\mid a_{ij}=1\\}|\\ge\\frac{99}{100}\\cdot n^2$. Prove that $\\operatorname{tr}(A^k)\\ge\\left(\\frac{n}{2}\\right)^k$ for all $k\\ge 2$.\n\nRemark: If $B=(b_{ij})_{1\\le i,j\\le n}$ is a square matrix, then $\\operatorname{tr}(B)=\\sum_{i=1}^{n}b_{ii}$ denotes the trace of $B$.",
+          "problem_orig": "Seja $A=(a_{ij})_{1\\le i,j\\le n}$ uma matriz tal que $a_{ij}\\in\\{0,1\\}$, para quaisquer $i,j$ e $|\\{(i,j)\\mid a_{ij}=1\\}|\\ge\\frac{99}{100}\\cdot n^2$. Prove que $\\operatorname{tr}(A^k)\\ge\\left(\\frac{n}{2}\\right)^k$, para todo $k\\ge 2$.\n\nObservação: Se $B=(b_{ij})_{1\\le i,j\\le n}$ é uma matriz quadrada então $\\operatorname{tr}(B)=\\sum_{i=1}^{n}b_{ii}$ denota o traço de $B$.",
+          "orig_lang": "pt"
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "problems": [
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 1,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "The differentiable function $f:\\mathbb{R}\\to\\mathbb{R}$ has the following properties:\n\na) $f(0)=0$ and $f(2)=2$.\n\nb) For every $a\\in\\mathbb{R}\\setminus\\{0\\}$, the tangent line to the graph of $f$ at the point $P=(a,f(a))$ cuts the $x$-axis at a point $A$ and the $y$-axis at a point $B$ such that $A$ is the midpoint of the segment $BP$.\n\nCompute $f(3)$.",
+          "problem_orig": "A função derivável $f:\\mathbb{R}\\to\\mathbb{R}$ tem as seguintes propriedades:\n\na) $f(0)=0$ e $f(2)=2$.\n\nb) Para todo $a\\in\\mathbb{R}\\setminus\\{0\\}$, a reta tangente ao gráfico de $f$ no ponto $P=(a,f(a))$ corta o eixo $x$ em um ponto $A$ e o eixo $y$ em um ponto $B$ de tal forma que $A$ é o ponto médio do segmento $BP$.\n\nCalcule $f(3)$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 2,
+          "topics": [
+            "Analysis",
+            "Combinatorics"
+          ],
+          "problem": "Prove that there is no set $A\\subseteq\\mathbb{R}^2$ such that:\n\n• For every $x\\in\\mathbb{R}$, $\\{y\\in\\mathbb{R}\\mid(x,y)\\in A\\}$ is finite.\n\n• For every $y\\in\\mathbb{R}$, $\\{x\\in\\mathbb{R}\\mid(x,y)\\notin A\\}$ is countable.\n\nNote: A set $A$ is said to be countable if $A=\\varnothing$ or there exists a surjective function $f:\\mathbb{N}\\to A$.",
+          "problem_orig": "Prove que não existe um conjunto $A\\subseteq\\mathbb{R}^2$ tal que:\n\n• Para todo $x\\in\\mathbb{R}$, $\\{y\\in\\mathbb{R}\\mid(x,y)\\in A\\}$ é finito.\n\n• Para todo $y\\in\\mathbb{R}$, $\\{x\\in\\mathbb{R}\\mid(x,y)\\notin A\\}$ é enumerável.\n\nObs: Um conjunto $A$ é dito enumerável se $A=\\varnothing$ ou existe uma função sobrejetiva $f:\\mathbb{N}\\to A$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 3,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Let $A$ be a real invertible matrix of order $n$ and $A^t$ its transpose. Let $\\lambda_1\\ge\\lambda_2\\ge\\ldots\\ge\\lambda_n>0$ be the eigenvalues of $A^tA$. We define the norm of $A$ by $\\|A\\|=\\sqrt{\\lambda_1}$ and the dilation factor of $A$ by $d(A)=\\sqrt{\\lambda_1/\\lambda_2}$. Prove that, for any real invertible matrices $A$ and $B$,\n$$d(AB)\\ge\\frac{\\|AB\\|}{\\|A\\|\\cdot\\|B\\|}\\cdot d(B).$$",
+          "problem_orig": "Seja $A$ uma matriz real inversível de ordem $n$ e $A^t$ a sua transposta. Sejam $\\lambda_1\\ge\\lambda_2\\ge\\ldots\\ge\\lambda_n>0$ os autovalores de $A^tA$. Definimos a norma de $A$ por $\\|A\\|=\\sqrt{\\lambda_1}$ e o fator de dilatação de $A$ por $d(A)=\\sqrt{\\lambda_1/\\lambda_2}$. Prove que, para quaisquer matrizes reais inversíveis $A$ e $B$,\n$$d(AB)\\ge\\frac{\\|AB\\|}{\\|A\\|\\cdot\\|B\\|}\\cdot d(B).$$",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 4,
+          "topics": [
+            "Number Theory",
+            "Algebra"
+          ],
+          "problem": "Let $\\mathbb{Z}^n=\\{(x_1,x_2,\\ldots,x_n);\\,x_1,x_2,\\ldots,x_n\\in\\mathbb{Z}\\}$.\n\nLet $p$ be a prime, $k$ a positive integer and $P_1,P_2,\\ldots,P_k$, $Q\\in\\mathbb{Z}^n$ such that for every $j$, $1\\le j\\le k$, $\\frac{P_j-Q}{p}\\notin\\mathbb{Z}^n$.\n\nProve that there exists a polynomial $f(x_1,\\ldots,x_n)$ with integer coefficients with $f(P_j)=0$ for every $j$, $1\\le j\\le k$, and $\\frac{f(Q)}{p}\\notin\\mathbb{Z}$.",
+          "problem_orig": "Seja $\\mathbb{Z}^n=\\{(x_1,x_2,\\ldots,x_n);\\,x_1,x_2,\\ldots,x_n\\in\\mathbb{Z}\\}$.\n\nSeja $p$ um primo, $k$ um inteiro positivo e $P_1,P_2,\\ldots,P_k$, $Q\\in\\mathbb{Z}^n$ tais que para todo $j$, $1\\le j\\le k$, $\\frac{P_j-Q}{p}\\notin\\mathbb{Z}^n$.\n\nProve que existe um polinômio $f(x_1,\\ldots,x_n)$ com coeficientes inteiros com $f(P_j)=0$ para todo $j$, $1\\le j\\le k$, e $\\frac{f(Q)}{p}\\notin\\mathbb{Z}$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 5,
+          "topics": [
+            "Combinatorics",
+            "Number Theory"
+          ],
+          "problem": "Let $m\\ge 2$ be an integer.\n\nArnaldo and Bernaldo play the following game: each player in turn receives a number $N_k$ and returns to the other player either $N_{k+1}=N_k-1$ or $N_{k+1}=\\left\\lfloor N_k/m\\right\\rfloor$.\n\nArnaldo starts by receiving a positive integer $N_0$. Whoever returns zero wins the game.\n\nLet $A_n$ (resp. $B_n$) be the set of values of $N_0$, $N_0<n$, such that Arnaldo (resp. Bernaldo) has a winning strategy.\n\nCompute $\\lim_{n\\to\\infty}\\frac{|A_n|}{|B_n|}$ in terms of $m$.",
+          "problem_orig": "Seja $m\\ge 2$ um inteiro.\n\nArnaldo e Bernaldo disputam o seguinte jogo: cada jogador recebe, alternadamente, um número $N_k$ e devolve para o outro jogador ou $N_{k+1}=N_k-1$ ou $N_{k+1}=\\left\\lfloor N_k/m\\right\\rfloor$.\n\nArnaldo começa recebendo um número inteiro positivo $N_0$. Quem devolver zero vence o jogo.\n\nSeja $A_n$ (resp. $B_n$) o conjunto dos valores de $N_0$, $N_0<n$, tais que Arnaldo (resp. Bernaldo) tem estratégia vencedora.\n\nCalcule $\\lim_{n\\to\\infty}\\frac{|A_n|}{|B_n|}$ em função de $m$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 6,
+          "topics": [
+            "Analysis",
+            "Geometry"
+          ],
+          "problem": "Let $\\gamma:[0,2\\pi]\\to\\mathbb{R}^2$ be a differentiable function, with continuous derivative, with $|\\gamma'(t)|=1$ for all $t$ and whose image is a simple closed curve, that is,\n$$\\gamma(t_0)=\\gamma(t_1),\\,t_0<t_1\\Leftrightarrow t_0=0,\\ t_1=2\\pi.$$\n\nProve that there exist $0\\le t_0<t_1<2\\pi$ such that\n$$|\\gamma(t_0)-\\gamma(t_1)|\\le\\frac{2}{\\pi}\\min\\{t_1-t_0,\\,2\\pi+t_0-t_1\\}.$$",
+          "problem_orig": "Seja $\\gamma:[0,2\\pi]\\to\\mathbb{R}^2$ uma função derivável, com derivada contínua, com $|\\gamma'(t)|=1$ para todo $t$ e cuja imagem é uma curva simples fechada, isto é,\n$$\\gamma(t_0)=\\gamma(t_1),\\,t_0<t_1\\Leftrightarrow t_0=0,\\ t_1=2\\pi.$$\n\nProve que existem $0\\le t_0<t_1<2\\pi$ tais que\n$$|\\gamma(t_0)-\\gamma(t_1)|\\le\\frac{2}{\\pi}\\min\\{t_1-t_0,\\,2\\pi+t_0-t_1\\}.$$",
+          "orig_lang": "pt"
+        }
+      ]
+    },
     {
       "year": 2005,
       "problems": [
@@ -60,6 +332,744 @@
             "Algebra"
           ],
           "problem": "Prove that for any natural numbers $0 \\leq i_1 < i_2 < \\cdots < i_k$ and $0 \\leq j_1 < j_2 < \\cdots < j_k$, the matrix $A = (a_{rs})_{1\\leq r,s\\leq k}$, $a_{rs} = {i_r + j_s\\choose i_r} = {(i_r + j_s)!\\over i_r!\\, j_s!}$ ($1\\leq r,s\\leq k$) is nonsingular."
+        }
+      ]
+    },
+    {
+      "year": 2006,
+      "problems": [
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 1,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Let $f:\\mathbb{R}\\to\\mathbb{R}$ be an integrable and increasing function. Prove that\n$$\\int_0^1 xf(x)\\,dx\\ge\\frac{1}{2}\\int_0^1 f(x)\\,dx$$",
+          "problem_orig": "Seja $f:\\mathbb{R}\\to\\mathbb{R}$ uma função integrável e crescente. Prove que\n$$\\int_0^1 xf(x)\\,dx\\ge\\frac{1}{2}\\int_0^1 f(x)\\,dx$$",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 2,
+          "topics": [
+            "Number Theory",
+            "Algebra"
+          ],
+          "problem": "Prove that, for every integer $n\\ge 2$, the number of $2\\times 2$ square matrices with integer entries belonging to the set $\\{0,1,2,\\ldots,n-1\\}$ whose determinant is of the form $kn+1$ for some integer $k$ is given by $n^3\\cdot\\prod_{\\substack{p\\text{ prime}\\\\ p\\mid n}}\\left(1-\\frac{1}{p^2}\\right)$.",
+          "problem_orig": "Prove que, para todo inteiro $n\\ge 2$, o número de matrizes quadradas $2\\times 2$ com entradas inteiras e pertencentes ao conjunto $\\{0,1,2,\\ldots,n-1\\}$ que têm determinante da forma $kn+1$ para algum $k$ inteiro é dado por $n^3\\cdot\\prod_{\\substack{p\\text{ primo}\\\\ p\\mid n}}\\left(1-\\frac{1}{p^2}\\right)$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 3,
+          "topics": [
+            "Geometry"
+          ],
+          "problem": "A billiard table has the shape of an ellipse and has no pockets. When a ball hits a point $P$ on the edge of the table, it continues in the direction symmetric with respect to the normal line to the ellipse at $P$. Prove that if a ball leaves from a point $A$ of the ellipse and, after hitting the table at the points $B$ and $C$, returns to $A$, then it will hit $B$ again.",
+          "problem_orig": "Uma mesa de bilhar tem o formato de elipse e não tem caçapas. Quando uma bola bate em um ponto $P$ na borda da mesa, ela segue uma direção simétrica em relação à reta normal à elipse em $P$. Prove que se uma bola parte de um ponto $A$ da elipse e, após bater na mesa nos pontos $B$ e $C$, retorna a $A$, então ela baterá novamente em $B$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 4,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Let $p$ be an irreducible polynomial in $\\mathbb{Q}[x]$ with rational coefficients and degree greater than $1$. Prove that if $p$ has two roots $r$ and $s$ whose product is $1$, then the degree of $p$ is even.",
+          "problem_orig": "Seja $p$ um polinômio irredutível em $\\mathbb{Q}[x]$ de coeficientes racionais e grau maior do que $1$. Prove que se $p$ admite duas raízes $r$ e $s$ cujo produto é $1$ então o grau de $p$ é par.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 5,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Let $f:[0,+\\infty)\\to[0,+\\infty)$ be an increasing bijective function. Prove that the series $\\sum_{n=1}^{\\infty}\\frac{1}{f(n)}$ converges if and only if the series $\\sum_{n=1}^{\\infty}\\frac{f^{-1}(n)}{n^2}$ converges, where $f^{-1}$ is the inverse function of $f$.",
+          "problem_orig": "Seja $f:[0,+\\infty)\\to[0,+\\infty)$ uma função crescente e bijetora. Prove que a série $\\sum_{n=1}^{\\infty}\\frac{1}{f(n)}$ converge se, e somente se, a série $\\sum_{n=1}^{\\infty}\\frac{f^{-1}(n)}{n^2}$ converge, sendo $f^{-1}$ a função inversa de $f$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 6,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Consider the matrices\n$$A=\\begin{bmatrix}1&2\\\\0&1\\end{bmatrix}\\ \\text{and}\\ B=\\begin{bmatrix}1&0\\\\2&1\\end{bmatrix}$$\nProve that, for $n>1$, there are no integers $a_1,a_2,a_3,\\ldots,a_n$ and $b_1,b_2,\\ldots,b_{n-1},b_n$ with $a_2,a_3,\\ldots,a_n$ and $b_1,b_2,\\ldots,b_{n-1}$ nonzero such that\n$$A^{a_1}\\cdot B^{b_1}\\cdot A^{a_2}\\cdot B^{b_2}\\cdot\\ldots\\cdot A^{a_n}\\cdot B^{b_n}=I,$$\nwhere $I$ is the identity matrix of order $2$.",
+          "problem_orig": "Considere as matrizes\n$$A=\\begin{bmatrix}1&2\\\\0&1\\end{bmatrix}\\ \\text{e}\\ B=\\begin{bmatrix}1&0\\\\2&1\\end{bmatrix}$$\nProve que, para $n>1$, não existem inteiros $a_1,a_2,a_3,\\ldots,a_n$ e $b_1,b_2,\\ldots,b_{n-1},b_n$ com $a_2,a_3,\\ldots,a_n$ e $b_1,b_2,\\ldots,b_{n-1}$ não nulos tais que\n$$A^{a_1}\\cdot B^{b_1}\\cdot A^{a_2}\\cdot B^{b_2}\\cdot\\ldots\\cdot A^{a_n}\\cdot B^{b_n}=I,$$\nonde $I$ é a matriz identidade de ordem $2$.",
+          "orig_lang": "pt"
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "problems": [
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 1,
+          "topics": [
+            "Algebra",
+            "Analysis"
+          ],
+          "problem": "Consider the function from $\\mathbb{R}$ to $\\mathbb{R}$ given by $f(x)=ax^2+bx+c$, with $a,b,c\\in\\mathbb{R}$ and $ac<0$. Prove that, for every positive integer $n$, the equation $\\underbrace{f(f(\\ldots(f}_{n\\text{ times}}(x))\\ldots))=0$ has at least one real solution.",
+          "problem_orig": "Considere a função de $\\mathbb{R}$ em $\\mathbb{R}$ dada por $f(x)=ax^2+bx+c$, com $a,b,c\\in\\mathbb{R}$ e $ac<0$. Prove que, para todo $n$ inteiro positivo, a equação $\\underbrace{f(f(\\ldots(f}_{n\\text{ vezes}}(x))\\ldots))=0$ tem pelo menos uma solução real.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 2,
+          "topics": [
+            "Combinatorics"
+          ],
+          "problem": "Given a positive integer $n$, show that there exists a positive integer $N$ with the following property: if $A$ is a subset of $\\{1,2,\\ldots,N\\}$ with at least $N/2$ elements, then there exists a positive integer $m\\le N-n$ such that\n$$|A\\cap\\{m+1,m+2,\\ldots,m+k\\}|\\ge\\frac{k}{2}$$\nfor all $k=1,2,\\ldots,n$.",
+          "problem_orig": "Dado um inteiro positivo $n$, mostre que existe um inteiro positivo $N$ com a seguinte propriedade: se $A$ é um subconjunto de $\\{1,2,\\ldots,N\\}$ com pelo menos $N/2$ elementos, então existe um inteiro positivo $m\\le N-n$ tal que\n$$|A\\cap\\{m+1,m+2,\\ldots,m+k\\}|\\ge\\frac{k}{2}$$\npara todo $k=1,2,\\ldots,n$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 3,
+          "topics": [
+            "Algebra",
+            "Analysis"
+          ],
+          "problem": "Consider the set $P_n$ of monic polynomials of degree $n>0$ with complex coefficients $p(x)=x^n+a_{n-1}x^{n-1}+\\cdots+a_0$ satisfying $|a_0|^2+|a_1|^2+\\cdots+|a_{n-1}|^2=1$.\n\nFor $p(x)\\in P_n$, let $r(p(x))$ be the maximum of the moduli of the roots of $p(x)$ and $s(n)=\\sup_{p(x)\\in P_n}r(p(x))$.\n\nDetermine $\\lim_{n\\to\\infty}s(n)$.",
+          "problem_orig": "Considere o conjunto $P_n$ dos polinômios mônicos de grau $n>0$ e coeficientes complexos $p(x)=x^n+a_{n-1}x^{n-1}+\\cdots+a_0$ satisfazendo $|a_0|^2+|a_1|^2+\\cdots+|a_{n-1}|^2=1$.\n\nPara $p(x)\\in P_n$, seja $r(p(x))$ o máximo entre os módulos das raízes de $p(x)$ e $s(n)=\\sup_{p(x)\\in P_n}r(p(x))$.\n\nDetermine $\\lim_{n\\to\\infty}s(n)$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 4,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Let $f:\\mathbb{R}\\to\\mathbb{R}$ be a continuous function such that $f(f(x))=e^x$ for all $x\\in\\mathbb{R}$. Prove that, for every positive integer $n$,\n$$\\lim_{x\\to+\\infty}\\frac{f(x)}{x^n}=+\\infty.$$",
+          "problem_orig": "Seja $f:\\mathbb{R}\\to\\mathbb{R}$ um função contínua tal que $f(f(x))=e^x$ para todo $x\\in\\mathbb{R}$. Prove que, para todo $n$ inteiro positivo,\n$$\\lim_{x\\to+\\infty}\\frac{f(x)}{x^n}=+\\infty.$$",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 5,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Let $A$ be a real symmetric square matrix of order $n$, and $\\lambda_1\\le\\lambda_2\\le\\cdots\\le\\lambda_n$ its eigenvalues (counted with multiplicity). Determine, in terms of $\\lambda_1,\\lambda_2,\\cdots,\\lambda_n$:\n\na) The number of real symmetric matrices $B$ of order $n$ such that $B^2=A$.\n\nb) The number of real matrices $B$ of order $n$ such that $B^2=A$.",
+          "problem_orig": "Seja $A$ uma matriz real quadrada simétrica de ordem $n$, e $\\lambda_1\\le\\lambda_2\\le\\cdots\\le\\lambda_n$ seus autovalores (contados com multiplicidade). Determine, em função de $\\lambda_1,\\lambda_2,\\cdots,\\lambda_n$:\n\na) O número de matrizes reais $B$ simétricas de ordem $n$ tais que $B^2=A$.\n\nb) O número de matrizes reais $B$ de ordem $n$ tais que $B^2=A$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 6,
+          "topics": [
+            "Number Theory",
+            "Algebra"
+          ],
+          "problem": "For $a,b\\in\\mathbb{Q}$, we define the set\n$$S(a,b)=\\{ax^2+by^2\\mid x,y\\in\\mathbb{Q}\\}$$\nof the rational numbers that can be written in the form $ax^2+by^2$ with $x,y\\in\\mathbb{Q}$. Given nonzero rationals $a$, $b$, $c$, $d$, show that $S(a,b)=S(c,d)$ if and only if $\\frac{ab}{cd}$ is the square of a rational and there exists a nonzero rational $q\\in S(a,b)\\cap S(c,d)$.",
+          "problem_orig": "Para $a,b\\in\\mathbb{Q}$, definimos o conjunto\n$$S(a,b)=\\{ax^2+by^2\\mid x,y\\in\\mathbb{Q}\\}$$\ndos números racionais que podem ser escritos na forma $ax^2+by^2$ com $x,y\\in\\mathbb{Q}$. Dados $a$, $b$, $c$, $d$ racionais não nulos, mostre que $S(a,b)=S(c,d)$ se, e somente se, $\\frac{ab}{cd}$ é o quadrado de um racional e existe um racional não nulo $q\\in S(a,b)\\cap S(c,d)$.",
+          "orig_lang": "pt"
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "problems": [
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 1,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Let $f_n:\\mathbb{R}\\to\\mathbb{R}$ be given by $f(x)=\\frac{x^{2008}}{2008}+x^2-nx$, for each $n\\in\\mathbb{N}$, and let $m_n$ be the minimum value attained by $f_n$. Determine $\\alpha\\in\\mathbb{R}$ such that the limit $\\lim_{n\\to\\infty}\\frac{m_n}{n^{\\alpha}}$ exists and is nonzero, and compute this limit (for that value of $\\alpha$).",
+          "problem_orig": "Seja $f_n:\\mathbb{R}\\to\\mathbb{R}$ dada por $f(x)=\\frac{x^{2008}}{2008}+x^2-nx$, para cada $n\\in\\mathbb{N}$, e seja $m_n$ o valor mínimo assumido por $f_n$. Determine $\\alpha\\in\\mathbb{R}$ tal que o limite $\\lim_{n\\to\\infty}\\frac{m_n}{n^{\\alpha}}$ existe e é não-nulo, e calcule esse limite (para esse valor de $\\alpha$).",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 2,
+          "topics": [
+            "Geometry"
+          ],
+          "problem": "In $\\mathbb{R}^3$, consider the ellipse $\\mathcal{E}_1$ defined by the equations $x=0$ and $41y^2+41z^2-80yz+36y+36z-81=0$, and the ellipse $\\mathcal{E}_2$ defined by the equations $y=0$ and $71x^2+41z^2-40xz+18x+36z-81=0$. Prove that there exists a unique conical surface of revolution in $\\mathbb{R}^3$ that intersects the plane $x=0$ in $\\mathcal{E}_1$ and the plane $y=0$ in $\\mathcal{E}_2$, and determine the intersection of this surface with the plane $z=0$.",
+          "problem_orig": "No $\\mathbb{R}^3$, considere a elipse $\\mathcal{E}_1$ definida pelas equações $x=0$ e $41y^2+41z^2-80yz+36y+36z-81=0$, e a elipse $\\mathcal{E}_2$ definida pelas equações $y=0$ e $71x^2+41z^2-40xz+18x+36z-81=0$. Prove que existe uma única superfície cônica de revolução no $\\mathbb{R}^3$ que intersecta o plano $x=0$ em $\\mathcal{E}_1$ e o plano $y=0$ em $\\mathcal{E}_2$, e determine a interseção dessa superfície com o plano $z=0$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 3,
+          "topics": [
+            "Analysis",
+            "Algebra"
+          ],
+          "problem": "Show that there exist $a_1,a_2,\\ldots\\in\\mathbb{R}$ such that the series $\\sum_{n=1}^{\\infty}a_nx^n$ converges for all $x\\in\\mathbb{R}$ and, defining $f(x)=\\sum_{n=1}^{\\infty}a_nx^n$, we have:\n\ni) $f$ is a bijection from $\\mathbb{R}$ to $\\mathbb{R}$ satisfying $f'(x)>0$, $\\forall x\\in\\mathbb{R}$.\n\nii) $f(\\mathbb{Q})=\\mathbb{A}$, where $\\mathbb{A}=\\{x\\in\\mathbb{R}\\mid\\exists p(x)\\text{ a polynomial with integer coefficients such that }p(\\alpha)=0\\}$ is the set of real algebraic numbers.",
+          "problem_orig": "Mostre que existem $a_1,a_2,\\ldots\\in\\mathbb{R}$ tais que a série $\\sum_{n=1}^{\\infty}a_nx^n$ converge para todo $x\\in\\mathbb{R}$ e, definindo $f(x)=\\sum_{n=1}^{\\infty}a_nx^n$, temos:\n\ni) $f$ é uma bijeção de $\\mathbb{R}$ em $\\mathbb{R}$ que satisfaz $f'(x)>0$, $\\forall x\\in\\mathbb{R}$.\n\nii) $f(\\mathbb{Q})=\\mathbb{A}$, onde $\\mathbb{A}=\\{x\\in\\mathbb{R}\\mid\\exists p(x)\\text{ polinômio com coeficientes inteiros tal que }p(\\alpha)=0\\}$ é o conjunto dos algébricos reais.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 4,
+          "topics": [
+            "Analysis",
+            "Geometry"
+          ],
+          "problem": "Let $Q=[0,1]\\times[0,1]\\subset\\mathbb{R}^2$ be a square of side $1$ and $f:Q\\to\\mathbb{R}$ a continuous positive function. Prove that it is possible to divide $Q$ into two regions $R_1$ and $R_2$ of equal area, separated by a line segment, such that $\\int_{R_1}f(x,y)\\,dxdy=\\int_{R_2}f(x,y)\\,dxdy$.",
+          "problem_orig": "Seja $Q=[0,1]\\times[0,1]\\subset\\mathbb{R}^2$ um quadrado de lado $1$ e $f:Q\\to\\mathbb{R}$ uma função contínua e positiva. Prove que é possível dividir $Q$ em duas regiões $R_1$ e $R_2$ de mesma área, separadas por um segmento de reta, tais que $\\int_{R_1}f(x,y)\\,dxdy=\\int_{R_2}f(x,y)\\,dxdy$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 5,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Prove that there is no $7\\times 7$ matrix $A=(a_{ij})_{1\\le i,j\\le 7}$, with $a_{ij}\\ge 0$, $1\\le i,j\\le 7$, whose eigenvalues (counted with multiplicity) are: $6,-5,-5,1,1,1,1$.",
+          "problem_orig": "Prove que não existe uma matriz $7\\times 7$, $A=(a_{ij})_{1\\le i,j\\le 7}$, com $a_{ij}\\ge 0$, $1\\le i,j\\le 7$ cujos autovalores (contados com multiplicidade) são: $6,-5,-5,1,1,1,1$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 6,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Prove that $\\sum_{n=1}^{\\infty}\\frac{\\lambda}{(\\lambda+n^2)^2}<\\frac{1}{2}\\sum_{n=1}^{\\infty}\\frac{1}{\\lambda+n^2}$, $\\forall\\lambda\\ge 0$.",
+          "problem_orig": "Prove que $\\sum_{n=1}^{\\infty}\\frac{\\lambda}{(\\lambda+n^2)^2}<\\frac{1}{2}\\sum_{n=1}^{\\infty}\\frac{1}{\\lambda+n^2}$, $\\forall\\lambda\\ge 0$.",
+          "orig_lang": "pt"
+        }
+      ]
+    },
+    {
+      "year": 2009,
+      "problems": [
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 1,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Let $f:[0,1]\\to[0,1]$ be increasing, differentiable and invertible.\n\nIf $\\int_0^1 f(x)\\,dx=\\int_0^1 f^{-1}(x)\\,dx$, prove that there exist two distinct reals $a$ and $b$, $0\\le a<b\\le 1$, such that $f'(a)=f'(b)=1$.\n\nNote: $f^{-1}$ denotes the inverse of the function $f$.",
+          "problem_orig": "Seja $f:[0,1]\\to[0,1]$ crescente, derivável e inversível.\n\nSe $\\int_0^1 f(x)\\,dx=\\int_0^1 f^{-1}(x)\\,dx$, prove que existem dois reais diferentes $a$ e $b$, $0\\le a<b\\le 1$, tais que $f'(a)=f'(b)=1$.\n\nObs.: $f^{-1}$ denota a inversa da função $f$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 2,
+          "topics": [
+            "Combinatorics",
+            "Number Theory"
+          ],
+          "problem": "Let $\\mathbb{N}=\\{0,1,2,3,\\ldots\\}$. Given sets $A,B\\subset\\mathbb{N}$, for each positive integer $n$ denote by $r(A,B,n)$ the number of solutions of the equation $a+b=n$, $a\\in A$, $b\\in B$.\n\nProve that there exists $n_0\\in\\mathbb{N}$ such that $r(A,B,n+1)>r(A,B,n)$ for all $n>n_0$ if and only if $\\mathbb{N}\\setminus A$ and $\\mathbb{N}\\setminus B$ are finite.",
+          "problem_orig": "Seja $\\mathbb{N}=\\{0,1,2,3,\\ldots\\}$. Dados conjuntos $A,B\\subset\\mathbb{N}$, para cada inteiro positivo $n$ denote por $r(A,B,n)$ o número de soluções da equação $a+b=n$, $a\\in A$, $b\\in B$.\n\nProve que existe $n_0\\in\\mathbb{N}$ tal que $r(A,B,n+1)>r(A,B,n)$ para todo $n>n_0$ se e somente se $\\mathbb{N}\\setminus A$ e $\\mathbb{N}\\setminus B$ são finitos.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 3,
+          "topics": [
+            "Number Theory"
+          ],
+          "problem": "Given positive integers $n,a_1,a_2,\\ldots,a_n$, we define $q_0=1$, $q_1=a_1$ and $q_{k+1}=a_{k+1}q_k+q_{k-1}$, for $1\\le k\\le n-1$.\n\nProve that, given $c>1$, there exists $K>0$ such that, for every $M>K$, there exist a positive integer $n$ and $a_1,a_2,\\ldots,a_n$ belonging to $\\{1,2\\}$ such that $M\\le q_n<c\\cdot M$.",
+          "problem_orig": "Dados $n,a_1,a_2,\\ldots,a_n$ inteiros positivos, definimos $q_0=1$, $q_1=a_1$ e $q_{k+1}=a_{k+1}q_k+q_{k-1}$, para $1\\le k\\le n-1$.\n\nProve que, dado $c>1$, existe $K>0$ tal que, para todo $M>K$, existem $n$ inteiro positivo e $a_1,a_2,\\ldots,a_n$ pertencentes a $\\{1,2\\}$ tais que $M\\le q_n<c\\cdot M$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 4,
+          "topics": [
+            "Geometry"
+          ],
+          "problem": "Let $H$ be the hyperboloid with equation $3x^2+3y^2-z^2-1=0$.\n\ni) Prove that every point $(x,y,z)\\in H$ belongs to exactly two lines contained in $H$.\n\nii) Prove that all the lines contained in $H$ form the same angle with the plane of equation $z=0$, and determine this angle.",
+          "problem_orig": "Seja $H$ o hiperboloide de equação $3x^2+3y^2-z^2-1=0$.\n\ni) Prove que todo ponto $(x,y,z)\\in H$ pertence a exatamente duas retas contidas em $H$.\n\nii) Prove que todas as retas contidas em $H$ formam o mesmo ângulo com o plano de equação $z=0$, e determine esse ângulo.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 5,
+          "topics": [
+            "Algebra",
+            "Number Theory"
+          ],
+          "problem": "Find all functions $f:\\mathbb{Z}\\to\\mathbb{Z}$ that satisfy:\n\ni) $f(f(n))=f(n+1)$, for all $n\\in\\mathbb{Z}$.\n\nii) $f(2009n+2008)=2009\\cdot f(n)$ for all $n\\in\\mathbb{Z}$.",
+          "problem_orig": "Ache todas as funções $f:\\mathbb{Z}\\to\\mathbb{Z}$ que satisfazem:\n\ni) $f(f(n))=f(n+1)$, para todo $n\\in\\mathbb{Z}$.\n\nii) $f(2009n+2008)=2009\\cdot f(n)$ para todo $n\\in\\mathbb{Z}$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 6,
+          "topics": [
+            "Number Theory",
+            "Analysis"
+          ],
+          "problem": "For a positive integer $n$, let $f(n)$ be the number of products of integers greater than $1$ whose result is at most $n$, that is, $f(n)$ is the number of $k$-tuples $(a_1,a_2,\\ldots,a_k)$, where $k$ is some natural number, $a_i\\ge 2$ is an integer for all $i$ and $a_1\\cdot a_2\\cdot\\ldots\\cdot a_k\\le n$ (counting the empty $0$-tuple $(\\,)$, whose product of terms is $1$).\n\nThus, for example, $f(1)=1$, because of the $0$-tuple $(\\,)$, and $f(6)=9$, because of the $0$-tuple $(\\,)$, the $1$-tuples $(2)$, $(3)$, $(4)$, $(5)$ and $(6)$, and the $2$-tuples $(2,2)$, $(2,3)$ and $(3,2)$.\n\nLet $\\alpha>1$ be such that $\\sum_{m=1}^{\\infty}\\frac{1}{m^{\\alpha}}=2$.\n\na) Prove that there exists a constant $K>0$ such that $f(n)\\le K\\cdot n^{\\alpha}$ for every positive integer $n$.\n\nb) Prove that there exists a constant $c>0$ such that $f(n)\\ge c\\cdot n^{\\alpha}$ for every positive integer $n$.",
+          "problem_orig": "Para $n$ inteiro positivo seja $f(n)$ o número de produtos de inteiros maiores que $1$ cujo resultado é no máximo $n$, isto é, $f(n)$ é o número de $k$-uplas $(a_1,a_2,\\ldots,a_k)$ onde $k$ é algum natural, $a_i\\ge 2$ é inteiro para todo $i$ e $a_1\\cdot a_2\\cdot\\ldots\\cdot a_k\\le n$ (contando a $0$-upla vazia $(\\,)$, cujo produto dos termos é $1$).\n\nAssim, por exemplo, $f(1)=1$, por causa da $0$-upla $(\\,)$ e $f(6)=9$, por causa da $0$-upla $(\\,)$, das $1$-uplas $(2)$, $(3)$, $(4)$, $(5)$ e $(6)$ e das $2$-uplas $(2,2)$, $(2,3)$ e $(3,2)$.\n\nSeja $\\alpha>1$ tal que $\\sum_{m=1}^{\\infty}\\frac{1}{m^{\\alpha}}=2$.\n\na) Prove que existe uma constante $K>0$ tal que $f(n)\\le K\\cdot n^{\\alpha}$ para todo inteiro positivo $n$.\n\nb) Prove que existe uma constante $c>0$ tal que $f(n)\\ge c\\cdot n^{\\alpha}$ para todo inteiro positivo $n$.",
+          "orig_lang": "pt"
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "problems": [
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 1,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Compute $\\int_0^{\\pi/4}\\frac{x}{(\\sin x+\\cos x)\\cos x}\\,dx$.",
+          "problem_orig": "Calcule $\\int_0^{\\pi/4}\\frac{x}{(\\operatorname{sen}x+\\cos x)\\cos x}\\,dx$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 2,
+          "topics": [
+            "Geometry"
+          ],
+          "problem": "What is the largest possible area of the shadow of a cube of edge $1$?\n\n(Note: we assume that the sun is directly overhead, that is, the shadow is an orthogonal projection; the cube may be in any position.)",
+          "problem_orig": "Qual a maior área possível para a sombra de um cubo de aresta $1$?\n\n(Obs.: supomos que o sol está a pino, isto é, a sombra é uma projeção ortogonal; o cubo pode estar em qualquer posição).",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 3,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Let $n_1$ and $n_2$ be positive integers and $n=n_1n_2$.\n\nConsider the real symmetric $n\\times n$ matrix $A=\\left(a_{i,j}\\right)_{1\\le i,j\\le n}$ such that for all $i$,\n\n$$a_{i,i}=4,$$\n$$a_{i,i+1}=a_{i+1,i}=-1\\quad\\text{for}\\ 1\\le i\\le n-1\\ \\text{such that}\\ (i+1)\\ \\text{is not a multiple of}\\ n_1,$$\n$$a_{i,i+n_1}=a_{i+n_1,i}=-1,$$\n\nand all the other entries $a_{i,j}$ are equal to $0$.\n\nProve that $A$ is invertible and all the entries of $A^{-1}$ are positive.",
+          "problem_orig": "Sejam $n_1$ e $n_2$ inteiros positivos e $n=n_1n_2$.\n\nConsidere a matriz real simétrica $n\\times n$, $A=\\left(a_{i,j}\\right)_{1\\le i,j\\le n}$, tal que para todo $i$,\n\n$$a_{i,i}=4,$$\n$$a_{i,i+1}=a_{i+1,i}=-1\\quad\\text{para}\\ 1\\le i\\le n-1\\ \\text{tal que}\\ (i+1)\\ \\text{não é múltiplo de}\\ n_1,$$\n$$a_{i,i+n_1}=a_{i+n_1,i}=-1,$$\n\ne as demais entradas $a_{i,j}$ são iguais a $0$.\n\nProve que $A$ é invertível e todas as entradas de $A^{-1}$ são positivas.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 4,
+          "topics": [
+            "Algebra",
+            "Combinatorics"
+          ],
+          "problem": "We define the polynomials $\\binom{x}{j}=\\frac{x(x-1)(x-2)\\ldots(x-j+1)}{j!}$ for every natural number $j$, with $\\binom{x}{0}=1$.\n\na) Prove that every polynomial that is not identically zero can be written uniquely as a linear combination of these $\\binom{x}{j}$;\n\nb) Let $\\left\\langle\\begin{matrix}n\\\\k\\end{matrix}\\right\\rangle$ be the coefficient of $\\binom{x}{k}$ in the expansion of $x^n$ (as in item $a$)). Compute\n\n$$\\frac{\\left\\langle\\begin{matrix}n\\\\k\\end{matrix}\\right\\rangle+\\left\\langle\\begin{matrix}n\\\\k+1\\end{matrix}\\right\\rangle}{\\left\\langle\\begin{matrix}n+1\\\\k+1\\end{matrix}\\right\\rangle}.$$",
+          "problem_orig": "Definimos os polinômios $\\binom{x}{j}=\\frac{x(x-1)(x-2)\\ldots(x-j+1)}{j!}$ para todo $j$ natural, com $\\binom{x}{0}=1$.\n\na) Prove que todo polinômio não identicamente nulo pode ser escrito como uma combinação linear desses $\\binom{x}{j}$ de forma única;\n\nb) Seja $\\left\\langle\\begin{matrix}n\\\\k\\end{matrix}\\right\\rangle$ o coeficiente de $\\binom{x}{k}$ no desenvolvimento de $x^n$ (como no item $a$)). Calcule\n\n$$\\frac{\\left\\langle\\begin{matrix}n\\\\k\\end{matrix}\\right\\rangle+\\left\\langle\\begin{matrix}n\\\\k+1\\end{matrix}\\right\\rangle}{\\left\\langle\\begin{matrix}n+1\\\\k+1\\end{matrix}\\right\\rangle}.$$",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 5,
+          "topics": [
+            "Geometry",
+            "Analysis"
+          ],
+          "problem": "If $F$ is a finite subset of $\\mathbb{R}^3$, we denote by $V_r(F)$ the neighbourhood of radius $r$ of $F$ (i.e., the union of the open balls of radius $r$ with centres belonging to $F$).\n\nProve that, if $0<r<R$, $\\operatorname{vol}\\left(V_R(F)\\right)\\le(R/r)^3\\cdot\\operatorname{vol}\\left(V_r(F)\\right)$.",
+          "problem_orig": "Se $F$ é um subconjunto finito de $\\mathbb{R}^3$, denotamos por $V_r(F)$ a vizinhança de raio $r$ de $F$ (i.e., a união das bolas abertas de raio $r$ com centros pertencentes a $F$).\n\nProve que, se $0<r<R$, $\\operatorname{vol}\\left(V_R(F)\\right)\\le(R/r)^3\\cdot\\operatorname{vol}\\left(V_r(F)\\right)$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 6,
+          "topics": [
+            "Number Theory"
+          ],
+          "problem": "Prove that if $10^{2n}+8\\cdot 10^n+1$ has a prime factor of the form $60k+7$, then $n$ and $k$ are even.",
+          "problem_orig": "Prove que se $10^{2n}+8\\cdot 10^n+1$ tem um fator primo da forma $60k+7$ então $n$ e $k$ são pares.",
+          "orig_lang": "pt"
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "problems": [
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 1,
+          "topics": [
+            "Algebra",
+            "Analysis"
+          ],
+          "problem": "For each real $t$, let $P_t(x)=x^3-12x+t$, and let\n$$\\Delta(t)=\\max\\{c\\in\\mathbb{R}\\mid P_t(c)=0\\}-\\min\\{c\\in\\mathbb{R}\\mid P_t(c)=0\\}$$\nbe the difference between the largest real root and the smallest real root of $P_t(x)$. Determine the set of values that $\\Delta(t)$ can take as $t$ varies.",
+          "problem_orig": "Para cada $t$ real, seja $P_t(x)=x^3-12x+t$, e seja\n$$\\Delta(t)=\\max\\{c\\in\\mathbb{R}\\mid P_t(c)=0\\}-\\min\\{c\\in\\mathbb{R}\\mid P_t(c)=0\\}$$\na diferença entre a maior raiz real e a menor raiz real de $P_t(x)$. Determine o conjunto de valores que $\\Delta(t)$ pode assumir quando $t$ varia.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 2,
+          "topics": [
+            "Geometry",
+            "Combinatorics"
+          ],
+          "problem": "Consider a regular polygon with $n$ sides inscribed in a unit circle. Determine the sum of the areas of all the triangles whose vertices are vertices of the polygon.",
+          "problem_orig": "Considere um polígono regular de $n$ lados inscrito em um círculo unitário. Determine a soma das áreas de todos os triângulos cujos vértices são vértices do polígono.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 3,
+          "topics": [
+            "Combinatorics",
+            "Number Theory"
+          ],
+          "problem": "For a positive integer $n$ and a subset $A$ of the set $\\mathbb{Z}/(n)$ of integers modulo $n$, we define $f(A)=\\min_{t\\in\\mathbb{Z}/(n)}|A\\cap(A+t)|$, where $A+t=\\{x+t,x\\in A\\}\\subset\\mathbb{Z}/(n)$. We define $g(n)=\\max\\{f(A);A\\subset\\mathbb{Z}/(n),|A|=\\lfloor n/2\\rfloor\\}$.\n\n(a) Prove that $g(n)\\le\\lceil n/4\\rceil-1$, $\\forall n\\ge 1$.\n\n(b) Prove that $g(n)=\\lceil n/4\\rceil-1$ for infinitely many values of $n\\ge 1$.",
+          "problem_orig": "Para $n$ inteiro positivo e $A$ um subconjunto do conjunto $\\mathbb{Z}/(n)$ dos inteiros módulo $n$, definimos $f(A)=\\min_{t\\in\\mathbb{Z}/(n)}|A\\cap(A+t)|$, onde $A+t=\\{x+t,x\\in A\\}\\subset\\mathbb{Z}/(n)$. Definimos $g(n)=\\max\\{f(A);A\\subset\\mathbb{Z}/(n),|A|=\\lfloor n/2\\rfloor\\}$.\n\n(a) Prove que $g(n)\\le\\lceil n/4\\rceil-1$, $\\forall n\\ge 1$.\n\n(b) Prove que $g(n)=\\lceil n/4\\rceil-1$ para infinitos valores de $n\\ge 1$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 4,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Consider the polynomial\n$$f(x)=x^3+x^2-4x+1.$$\n\n(a) Show that if $r$ is a root of $f(x)$, then $r^2+r-3$ is also a root of $f(x)$.\n\n(b) Let $\\alpha$, $\\beta$ and $\\gamma$ be the three roots of $f(x)$, in some order. Determine all possible values of\n$$\\frac{\\alpha}{\\beta}+\\frac{\\beta}{\\gamma}+\\frac{\\gamma}{\\alpha}.$$",
+          "problem_orig": "Considere o polinômio\n$$f(x)=x^3+x^2-4x+1.$$\n\n(a) Mostre que se $r$ é raiz de $f(x)$, então $r^2+r-3$ também é uma raiz de $f(x)$.\n\n(b) Sejam $\\alpha$, $\\beta$ e $\\gamma$ as três raízes de $f(x)$, em alguma ordem. Determine todos os possíveis valores de\n$$\\frac{\\alpha}{\\beta}+\\frac{\\beta}{\\gamma}+\\frac{\\gamma}{\\alpha}.$$",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 5,
+          "topics": [
+            "Probability",
+            "Geometry"
+          ],
+          "problem": "If $u_1,\\ldots,u_k\\in\\mathbb{R}^3$, denote by $C(u_1,\\ldots,u_k)$ the cone generated by $u_1,\\ldots,u_k$:\n$$C(u_1,\\ldots,u_k)=\\{a_1u_1+\\cdots+a_ku_k;a_1,\\ldots,a_k\\in[0,+\\infty)\\}.$$\nLet $v_1,v_2,v_3,v_4$ be points chosen independently and uniformly on the unit sphere $x^2+y^2+z^2=1$.\n\n(a) What is the probability that $C(v_1,v_2,v_3,v_4)=\\mathbb{R}^3$?\n\n(b) What is the probability that each of the four vectors is necessary to generate $C(v_1,v_2,v_3,v_4)$, that is, that $C(v_1,v_2,v_3)\\ne C(v_1,v_2,v_3,v_4)$, $C(v_1,v_2,v_4)\\ne C(v_1,v_2,v_3,v_4)$, $C(v_1,v_3,v_4)\\ne C(v_1,v_2,v_3,v_4)$ and $C(v_2,v_3,v_4)\\ne C(v_1,v_2,v_3,v_4)$?",
+          "problem_orig": "Se $u_1,\\ldots,u_k\\in\\mathbb{R}^3$, denote por $C(u_1,\\ldots,u_k)$ o cone gerado por $u_1,\\ldots,u_k$:\n$$C(u_1,\\ldots,u_k)=\\{a_1u_1+\\cdots+a_ku_k;a_1,\\ldots,a_k\\in[0,+\\infty)\\}.$$\nSejam $v_1,v_2,v_3,v_4$ pontos sorteados independente e uniformemente na esfera unitária $x^2+y^2+z^2=1$.\n\n(a) Qual é a probabilidade de que $C(v_1,v_2,v_3,v_4)=\\mathbb{R}^3$?\n\n(b) Qual é a probabilidade de que cada um dos quatro vetores seja necessário para gerar $C(v_1,v_2,v_3,v_4)$, isto é, que $C(v_1,v_2,v_3)\\ne C(v_1,v_2,v_3,v_4)$, $C(v_1,v_2,v_4)\\ne C(v_1,v_2,v_3,v_4)$, $C(v_1,v_3,v_4)\\ne C(v_1,v_2,v_3,v_4)$ e $C(v_2,v_3,v_4)\\ne C(v_1,v_2,v_3,v_4)$?",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 6,
+          "topics": [
+            "Algebra",
+            "Number Theory"
+          ],
+          "problem": "Let $(x_n)_{n\\ge 0}$ be a sequence of integers satisfying a linear recurrence of order $k$ for a certain fixed positive integer $k$, i.e., there exist real constants $c_1,c_2,\\ldots,c_k$ such that $x_{n+k}=\\sum_{r=1}^{k}c_rx_{n+k-r}$, $\\forall n\\ge 0$. Suppose that $k$ is the smallest positive integer with this property. Prove that $c_j\\in\\mathbb{Z}$, for every $j$ with $1\\le j\\le k$.",
+          "problem_orig": "Seja $(x_n)_{n\\ge 0}$ um sequência de números inteiros que satisfaz uma recorrência linear de ordem $k$ para um certo inteiro positivo $k$ fixado, i.e., existem constantes reais $c_1,c_2,\\ldots,c_k$ tais que $x_{n+k}=\\sum_{r=1}^{k}c_rx_{n+k-r}$, $\\forall n\\ge 0$. Suponha que $k$ é o menor inteiro positivo com essa propriedade. Prove que $c_j\\in\\mathbb{Z}$, para todo $j$ com $1\\le j\\le k$.",
+          "orig_lang": "pt"
+        }
+      ]
+    },
+    {
+      "year": 2012,
+      "problems": [
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 1,
+          "topics": [
+            "Analysis",
+            "Algebra"
+          ],
+          "problem": "Let $N=2012$. Determine all $(N^2)$-tuples of real numbers $(a_{i,j})$, $1\\le i,j\\le N$, that make the following limit convergent:\n$$\\lim_{x\\to+\\infty}\\sum_{1\\le i,j\\le N}\\left(a_{i,j}\\sqrt[j]{x+i}\\right)$$",
+          "problem_orig": "Seja $N=2012$. Determine todas as $(N^2)$-uplas de números reais $(a_{i,j})$, $1\\le i,j\\le N$, que tornam o seguinte limite convergente:\n$$\\lim_{x\\to+\\infty}\\sum_{1\\le i,j\\le N}\\left(a_{i,j}\\sqrt[j]{x+i}\\right)$$",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 2,
+          "topics": [
+            "Algebra",
+            "Combinatorics"
+          ],
+          "problem": "Consider all square matrices of order $4n$ that have $4n$ entries equal to $1$, $4n$ entries equal to $-1$ and all the other entries equal to $0$.\n\nWhat is the largest possible value of their determinant (in terms of $n$)?",
+          "problem_orig": "Considere todas as matrizes quadradas de ordem $4n$ que têm $4n$ entradas iguais a $1$ e $4n$ entradas iguais a $-1$ e as demais entradas iguais a $0$.\n\nQual é o maior valor possível de seu determinante (em função de $n$)?",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 3,
+          "topics": [
+            "Geometry"
+          ],
+          "problem": "In this problem, a box is a rectangular parallelepiped $P\\subset\\mathbb{R}^3$. We define the size of the box $P$ as $a^s+b^s+c^s$, where $a,b,c$ are the lengths of the edges of $P$ in the three directions and $s$ is a fixed integer.\n\nDetermine for which values of $s$ the following statement holds: if a box $P_1$ is contained in a box $P_0$, then the size of $P_1$ is less than or equal to the size of $P_0$.\n\nNote: The parallelepipeds in question may be in any position (in particular, they need not have sides parallel to the coordinate axes).",
+          "problem_orig": "Neste problema, uma caixa é um paralelepípedo retângulo $P\\subset\\mathbb{R}^3$. Definimos o tamanho da caixa $P$ como sendo $a^s+b^s+c^s$ onde $a,b,c$ são os comprimentos das arestas de $P$ nas três direções e $s$ é um inteiro fixo.\n\nDetermine para quais valores de $s$ vale a seguinte afirmação: se uma caixa $P_1$ está contida em uma caixa $P_0$ então o tamanho de $P_1$ é menor ou igual ao tamanho de $P_0$.\n\nObs.: Os paralelepípedos em questão podem estar em qualquer posição (em particular não precisam ter lados paralelos aos eixos coordenados).",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 4,
+          "topics": [
+            "Probability",
+            "Algebra"
+          ],
+          "problem": "Each individual of a population has two genes (possibly repeated) among the genes $G_1,G_2,\\ldots,G_n$. Suppose that, in generation $0$ of this population, $p_{ij}(0)$ (where $1\\le i\\le j\\le n$) is the proportion of individuals that have the genotype $G_iG_j$ (or $G_jG_i$, which is biologically identical to $G_iG_j$).\n\nTo produce each individual of generation $k+1$, two individuals of generation $k$ are chosen independently and at random, and one gene of each is chosen independently and at random: these two genes will be the genotype of the child. Let $p_{ij}(k)$ be the probability that an individual of generation $k$ has the genotype $G_iG_j$ (or $G_jG_i$). Suppose that the population is so large that in each generation at least two individuals are produced by this process.\n\nShow that $p_{ij}(2012)=p_{ij}(2013)$ for all $i,j$ $(1\\le i\\le j\\le n)$.",
+          "problem_orig": "Cada indivíduo de uma população tem dois genes (possivelmente repetidos) dentre os genes $G_1,G_2,\\ldots,G_n$. Suponha que, na geração $0$ desta população, $p_{ij}(0)$ (onde $1\\le i\\le j\\le n$) é a proporção de indivíduos que têm o genótipo $G_iG_j$ (ou $G_jG_i$, que é biologicamente idêntico a $G_iG_j$).\n\nPara gerar cada indivíduo da geração $k+1$, escolhem-se dois indivíduos da geração $k$ independentemente e ao acaso, e escolhe-se um gene de cada um independentemente e ao acaso: estes dois genes serão o genótipo do filho. Seja $p_{ij}(k)$ a probabilidade de um indivíduo da geração $k$ ter o genótipo $G_iG_j$ (ou $G_jG_i$). Suponha que a população é grande de tal forma que a cada geração pelo menos dois indivíduos são gerados por este processo.\n\nMostre que $p_{ij}(2012)=p_{ij}(2013)$ para todo $i,j$ $(1\\le i\\le j\\le n)$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 5,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Let $f:(0,+\\infty)\\to(0,+\\infty)$ be a twice differentiable function satisfying $f'(x)<0$ for all $x>0$. For each $x>0$ consider the triangle whose sides are the tangent line to the graph of $f$ at the point $(x,f(x))$ and the two coordinate axes. We know that the area of this triangle is equal to $C$ (constant and independent of $x$).\n\nDetermine the possible values of $f(1)$ (in terms of $C$).",
+          "problem_orig": "Seja $f:(0,+\\infty)\\to(0,+\\infty)$ uma função duas vezes derivável satisfazendo $f'(x)<0$ para todo $x>0$. Para cada $x>0$ considere o triângulo cujos lados são a reta tangente ao gráfico de $f$ no ponto $(x,f(x))$ e os dois eixos coordenados. Sabemos que a área deste triângulo é igual a $C$ (constante e independente de $x$).\n\nDetermine os possíveis valores de $f(1)$ (em função de $C$).",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 6,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Say whether each of the statements below is true or false; justify.\n\n(a) If $(a_n)_{n\\ge 1}$ is a decreasing sequence of positive terms such that $\\sum a_n=+\\infty$, then there exists a decreasing sequence of positive terms $(b_n)_{n\\ge 1}$ with $b_n\\le a_n$ for all $n$, $\\sum b_n=+\\infty$ and $\\lim(n\\,b_n)=0$.\n\n(b) If $(a_n)_{n\\ge 1}$ is a decreasing sequence of positive terms such that $\\sum a_n=+\\infty$, then there exists a decreasing sequence of positive terms $(b_n)_{n\\ge 1}$ with $b_n\\le a_n$ for all $n$, $\\sum b_n=+\\infty$ and $(n\\,b_n)_{n\\ge 1}$ decreasing.",
+          "problem_orig": "Diga se cada uma das afirmações abaixo é verdadeira ou falsa; justifique.\n\n(a) Se $(a_n)_{n\\ge 1}$ é uma sequência decrescente de termos positivos tal que $\\sum a_n=+\\infty$, então existe uma sequência decrescente de termos positivos $(b_n)_{n\\ge 1}$ com $b_n\\le a_n$ para todo $n$, $\\sum b_n=+\\infty$ e $\\lim(n\\,b_n)=0$.\n\n(b) Se $(a_n)_{n\\ge 1}$ é uma sequência decrescente de termos positivos tal que $\\sum a_n=+\\infty$, então existe uma sequência decrescente de termos positivos $(b_n)_{n\\ge 1}$ com $b_n\\le a_n$ para todo $n$, $\\sum b_n=+\\infty$ e $(n\\,b_n)_{n\\ge 1}$ decrescente.",
+          "orig_lang": "pt"
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "problems": [
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 1,
+          "topics": [
+            "Geometry"
+          ],
+          "problem": "The tangent line at the point $A$ of a hyperbola cuts its asymptotes at $B$ and $C$. The other tangent to the hyperbola drawn through the midpoint $M$ of the segment $AC$ cuts the asymptote through $B$ at the point $D$. If $O$ is the centre of the hyperbola, prove that $OM$ is parallel to $AD$.",
+          "problem_orig": "A reta tangente no ponto $A$ de uma hipérbole corta suas assíntotas em $B$ e $C$. A outra tangente à hipérbole traçada pelo ponto médio $M$ do segmento $AC$ corta a assíntota que passa por $B$ no ponto $D$. Se $O$ é o centro da hipérbole, prove que $OM$ é paralela a $AD$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 2,
+          "topics": [
+            "Analysis",
+            "Algebra"
+          ],
+          "problem": "Let $f:\\mathbb{Z}\\to\\mathbb{Z}$ be a strictly increasing function. Prove that\n$$\\sum_{n=-\\infty}^{\\infty}\\left(\\frac{1}{2|f(n)|+1}-\\frac{1}{2(|f(n)|+f(n)-f(n-1))+1}\\right)\\le\\frac{4}{3}$$\nand find all functions $f$ for which equality holds.",
+          "problem_orig": "Seja $f:\\mathbb{Z}\\to\\mathbb{Z}$ uma função estritamente crescente. Prove que\n$$\\sum_{n=-\\infty}^{\\infty}\\left(\\frac{1}{2|f(n)|+1}-\\frac{1}{2(|f(n)|+f(n)-f(n-1))+1}\\right)\\le\\frac{4}{3}$$\ne encontre todas as funções $f$ para as quais vale a igualdade.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 3,
+          "topics": [
+            "Combinatorics"
+          ],
+          "problem": "At each point $P$ of the lattice $\\mathbb{Z}^2$ we have a unit vector $v_P$ pointing either up, or down, or left, or right. An ant walks from one lattice point to another, walking one unit in the direction of the vector $v_P$ associated with the starting point $P$; right after the ant leaves $P$, the vector $v_P$ is replaced by its rotation through $90^{\\circ}$ counterclockwise (but the other vectors $v_Q$, for $Q\\ne P$, do not change at that moment). The ant starts from an initial point $P_0$. Let $P_n$ be its position after $n$ moves.\n\na) Prove that it is not possible for the ant to stay restricted to a bounded region, that is, given any $R>0$ there exists $n$ such that the distance from the origin of $|P_n-P_0|$ is greater than $R$.\n\nb) Is it possible for the ant to pass through the origin infinitely many times? In other words, is there some initial configuration for which, for every $N$, there exists $n>N$ with $P_n=P_0$?",
+          "problem_orig": "Em cada ponto $P$ do reticulado $\\mathbb{Z}^2$, temos um vetor unitário $v_P$ que aponta ou para cima, ou para baixo, ou para a esquerda, ou para a direita. Uma formiga anda de um ponto do reticulado a outro, caminhando uma unidade na direção do vetor $v_P$ associado do ponto de partida $P$; logo após a formiga deixar $P$, o vetor $v_P$ é substituido por sua rotação de $90^{\\circ}$ no sentido anti-horário (mas os outros vetores $v_Q$, para $Q\\ne P$, não mudam nesse momento). A formiga parte de um ponto inicial $P_0$. Seja $P_n$ sua posição após $n$ movimentos.\n\na) Prove que não é possível que a formiga fique restrita a uma região limitada, isto é, dado qualquer $R>0$ existe $n$ tal que a distância da origem de $|P_n-P_0|$ é maior do que $R$.\n\nb) É possível que a formiga passe pela origem infinitas vezes? Em outras palavras, existe alguma configuração inicial para a qual, para todo $N$, existe $n>N$ com $P_n=P_0$?",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 4,
+          "topics": [
+            "Probability",
+            "Geometry"
+          ],
+          "problem": "A frog makes jumps in the Euclidean plane. It starts at $(0,0)$ and, for each jump, if it is initially at a position $P$, it chooses a vector of length $1$ randomly and uniformly, and jumps to the position $P+v$. After $3$ jumps, what is the probability that the frog is in the unit disc $\\{w\\in\\mathbb{R}^2\\mid|w|\\le 1\\}$?",
+          "problem_orig": "Um sapo dá saltos no plano euclidiano. Começa em $(0,0)$, e, para cada salto, se está inicialmente numa posição $P$, escolhe um vetor de comprimento $1$ aleatória e uniformemente, e salta para a posição $P+v$. Após $3$ saltos, qual é a probabilidade de que o sapo esteja no disco unitário $\\{w\\in\\mathbb{R}^2\\mid|w|\\le 1\\}$?",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 5,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Let $f_0:[0,1]\\to[0,1]$ be defined by $f_0(x)=x$.\n\nDefine functions $f_n:[0,1]\\to[0,1]$ for every natural $n$ by\n$$f_{n+1}(x)=\\begin{cases}\\frac{1}{2}f_n(4x),&0\\le x\\le\\frac{1}{4},\\\\ \\frac{1}{2},&\\frac{1}{4}\\le x\\le\\frac{3}{4},\\\\ \\frac{1}{2}+\\frac{1}{2}f_n(4x-3),&\\frac{3}{4}\\le x\\le 1.\\end{cases}$$\nThus, for example,\n$$f_1(x)=\\begin{cases}2x,&0\\le x\\le\\frac{1}{4},\\\\ \\frac{1}{2},&\\frac{1}{4}\\le x\\le\\frac{3}{4},\\\\ 2x-1,&\\frac{3}{4}\\le x\\le 1.\\end{cases}$$\na) Prove that for any $x,y\\in[0,1]$ and any $n$,\n$$|f_n(x)-f_n(y)|\\le f_n\\left(|x-y|\\right).$$\nb) Find the largest real number $\\alpha$ for which there exists $C>0$ such that, for any $x,y\\in[0,1]$ and any $n$,\n$$|f_n(x)-f_n(y)|\\le C\\cdot|x-y|^{\\alpha}.$$\n(Note that $C$ cannot depend on $n$.)",
+          "problem_orig": "Seja $f_0:[0,1]\\to[0,1]$ definida por $f_0(x)=x$.\n\nDefina funções $f_n:[0,1]\\to[0,1]$ para todo $n$ natural por\n$$f_{n+1}(x)=\\begin{cases}\\frac{1}{2}f_n(4x),&0\\le x\\le\\frac{1}{4},\\\\ \\frac{1}{2},&\\frac{1}{4}\\le x\\le\\frac{3}{4},\\\\ \\frac{1}{2}+\\frac{1}{2}f_n(4x-3),&\\frac{3}{4}\\le x\\le 1.\\end{cases}$$\nAssim, por exemplo,\n$$f_1(x)=\\begin{cases}2x,&0\\le x\\le\\frac{1}{4},\\\\ \\frac{1}{2},&\\frac{1}{4}\\le x\\le\\frac{3}{4},\\\\ 2x-1,&\\frac{3}{4}\\le x\\le 1.\\end{cases}$$\na) Prove que para quaisquer $x,y\\in[0,1]$ e para qualquer $n$, vale\n$$|f_n(x)-f_n(y)|\\le f_n\\left(|x-y|\\right).$$\nb) Encontre o maior número real $\\alpha$ para o qual existe $C>0$ tal que, para quaisquer $x,y\\in[0,1]$ e para qualquer $n$, vale\n$$|f_n(x)-f_n(y)|\\le C\\cdot|x-y|^{\\alpha}.$$\n(Observe que $C$ não pode depender de $n$.)",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 6,
+          "topics": [
+            "Number Theory",
+            "Combinatorics"
+          ],
+          "problem": "Let $\\theta_1=0$, $\\theta_2=01$ and, for $n\\ge 2$, $\\theta_{n+1}=\\theta_n\\theta_{n-1}$ (that is, $\\theta_{n+1}$ is obtained by concatenating $\\theta_n$ and $\\theta_{n-1}$; thus, for example, $\\theta_3=010$ and $\\theta_4=01001$). Consider the infinite sequence $\\theta$ that begins with $\\theta_n$ for every $n$, that is, $\\theta=0100101001001\\ldots$.\n\na) Let $\\alpha=0.0100101001001\\ldots\\in[0,1)$ be the number whose decimal representation is $0.\\theta$. Prove that $\\alpha$ is irrational.\n\nb) Prove that, for every positive integer $k$, the number of subsequences formed by $k$ consecutive digits of $\\theta$ is $k+1$.",
+          "problem_orig": "Sejam $\\theta_1=0$, $\\theta_2=01$ e, para $n\\ge 2$, $\\theta_{n+1}=\\theta_n\\theta_{n-1}$ (isto é, $\\theta_{n+1}$ é obtida pela concatenação de $\\theta_n$ e $\\theta_{n-1}$; assim, por exemplo, $\\theta_3=010$ e $\\theta_4=01001$). Considere a sequência infinita $\\theta$ que começa com $\\theta_n$ para todo $n$, ou seja, $\\theta=0100101001001\\ldots$.\n\na) Seja $\\alpha=0{,}0100101001001\\ldots\\in[0,1)$ o número cuja representação decimal é $0{,}\\theta$. Prove que $\\alpha$ é irracional.\n\nb) Prove que, para todo inteiro positivo $k$, o número de subsequências formadas por $k$ algarismos consecutivos de $\\theta$ é $k+1$.",
+          "orig_lang": "pt"
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "problems": [
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 1,
+          "topics": [
+            "Geometry",
+            "Analysis"
+          ],
+          "problem": "Consider an hourglass formed by two congruent cones. At the initial instant, the upper cone of the hourglass is full of water and the lower cone is empty. The water then starts to flow into the lower cone. What fraction of the total volume of water will have fallen when the centre of gravity of the water is at the common vertex of the two cones of the hourglass?\n\nNote: For the purpose of computing the centre of gravity you may disregard the mass of the thread of water passing through the opening of the hourglass. Consider also that the water in the upper part forms a cone and that the water in the lower part forms a truncated cone.",
+          "problem_orig": "Considere uma ampulheta formada por dois cones congruentes. No instante inicial, a ampulheta encontra-se cheia de água em seu cone superior e vazia em seu cone inferior. A água então começará a escoar para o cone inferior. Que fração do volume total de água terá caído quando o centro de gravidade da água estiver no vértice comum aos dois cones da ampulheta?\n\nNota: Para efeito do cálculo do centro de gravidade você pode desconsiderar a massa do filete de água que passa pela abertura da ampulheta. Considere também que a água na parte de cima forma um cone e que a água na parte de baixo forma um tronco de cone.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 2,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Let $f_0:\\mathbb{Z}\\to\\mathbb{R}^+$ be a function of bounded variation, i.e.\n$$V(f_0):=\\sum_{n\\in\\mathbb{Z}}|f_0(n+1)-f_0(n)|<\\infty.$$\nFor each $t\\in\\{1,2,3,\\ldots\\}$ we define the function $f_t:\\mathbb{Z}\\to\\mathbb{R}^+$ by\n$$f_t(n):=\\frac{f_{t-1}(n-1)+f_{t-1}(n+1)}{2},$$\nand we also define the maximal function $f^*:\\mathbb{Z}\\to\\mathbb{R}^+$ by\n$$f^*(n):=\\sup_{t\\ge 0}f_t(n).$$\n(a) Prove that if $n\\in\\mathbb{Z}$ is such that $f^*(n)>f_0(n)$, then:\n$$f^*(n)\\le\\frac{f^*(n-1)+f^*(n+1)}{2}.$$\n(b) Prove that:\n$$V(f^*)\\le V(f_0).$$",
+          "problem_orig": "Seja $f_0:\\mathbb{Z}\\to\\mathbb{R}^+$ uma função de variação limitada, i.e.\n$$V(f_0):=\\sum_{n\\in\\mathbb{Z}}|f_0(n+1)-f_0(n)|<\\infty.$$\nPara cada $t\\in\\{1,2,3,\\ldots\\}$ definimos a função $f_t:\\mathbb{Z}\\to\\mathbb{R}^+$ por\n$$f_t(n):=\\frac{f_{t-1}(n-1)+f_{t-1}(n+1)}{2},$$\ne definimos também a função maximal $f^*:\\mathbb{Z}\\to\\mathbb{R}^+$ por\n$$f^*(n):=\\sup_{t\\ge 0}f_t(n).$$\n(a) Prove que se $n\\in\\mathbb{Z}$ é tal que $f^*(n)>f_0(n)$, então:\n$$f^*(n)\\le\\frac{f^*(n-1)+f^*(n+1)}{2}.$$\n(b) Prove que:\n$$V(f^*)\\le V(f_0).$$",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 3,
+          "topics": [
+            "Geometry"
+          ],
+          "problem": "Let $D_1$ and $D_2$ be two disjoint closed discs in the plane. Prove that there exist points $P$ and $Q$ in the plane, not belonging to $D_1\\cup D_2$, that satisfy the following property:\n\n\"Every parabola passing through $P$ and $Q$ intersects $D_1\\cup D_2$\".",
+          "problem_orig": "Sejam $D_1$ e $D_2$ dois discos fechados e disjuntos no plano. Prove que existem pontos $P$ e $Q$ no plano, não pertencentes a $D_1\\cup D_2$, que satisfazem a seguinte propriedade:\n\n“Toda parábola que passa por $P$ e $Q$ intersecta $D_1\\cup D_2$”.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 4,
+          "topics": [
+            "Geometry"
+          ],
+          "problem": "Let $1\\le x\\le y-2\\le 7$ and let $C_1$ and $C_2$ be the circles of radius $1$ centred at $(x,0)$ and $(y,0)$, respectively.\n\n(a) What is the length of the shortest path from $(0,0)$ to $(10,0)$ that does not pass through the interiors of $C_1$ and $C_2$?\n\n(b) As $x$ and $y$ vary, what is the smallest possible answer to item (a)?",
+          "problem_orig": "Sejam $1\\le x\\le y-2\\le 7$ e sejam $C_1$ e $C_2$ os círculos de raio $1$ centrados em $(x,0)$ e $(y,0)$, respectivamente.\n\n(a) Qual é o comprimento do caminho mínimo de $(0,0)$ a $(10,0)$ que não passa pelos interiores de $C_1$ e $C_2$?\n\n(b) Quando $x$ e $y$ variam, qual é a menor resposta possível para o item (a)?",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 5,
+          "topics": [
+            "Probability",
+            "Combinatorics"
+          ],
+          "problem": "(a) Consider a random walk on the integers (that is, one starts at $0$ and, at each step, goes to the next number to the right with probability $1/2$ or to the next one to the left with probability $1/2$). Let $A$ and $B$ be positive integers. Prove that the expected number of steps to reach for the first time one of the numbers $-A$ or $B$ is $AB$.\n\n(b) Consider a random walk on a clock (that is, one starts, say, at $12$ and each second goes to the next number to the right with probability $1/2$ or to the next one to the left with probability $1/2$). What is the expected value of the minimum number of steps for the walk to visit all twelve numbers of the clock?",
+          "problem_orig": "(a) Considere um caminho aleatório nos números inteiros (ou seja, começa-se no $0$ e, a cada passo, vai-se para o próximo número à direita com probabilidade $1/2$ ou para o próximo à esquerda com probabilidade $1/2$). Sejam $A$ e $B$ inteiros positivos. Prove que o número esperado de passos para se atingir pela primeira vez um dos números $-A$ ou $B$ é $AB$.\n\n(b) Considere um caminho aleatório em um relógio (ou seja, começa-se, digamos, no $12$ e a cada segundo vai-se para o próximo número à direita com probabilidade $1/2$ ou para o próximo à esquerda com probabilidade $1/2$). Qual é o valor esperado do número mínimo de passos para que o caminho visite todos os doze números do relógio?",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 6,
+          "topics": [
+            "Number Theory",
+            "Analysis"
+          ],
+          "problem": "Consider a real number $\\alpha$ and constants $b>0$ and $\\gamma\\ge 1$ such that for any integers $p$ and $q$ with $q\\ge 1$ we have\n$$|q\\alpha-p|\\ge\\frac{b}{q^{\\gamma}}.$$\nProve that there exists a constant $C$ such that, for every integer $N\\ge 1$, the set\n$$X_N=\\{m\\alpha-\\lfloor m\\alpha\\rfloor,m\\in\\mathbb{Z},0\\le m\\le CN^{\\gamma}\\}$$\nis such that, for every $x\\in[0,1]$, there exists $y\\in X_N$ with $|x-y|<1/N$.",
+          "problem_orig": "Considere um número real $\\alpha$ e constantes $b>0$ e $\\gamma\\ge 1$ tais que para quaisquer $p$ e $q$ inteiros com $q\\ge 1$ vale\n$$|q\\alpha-p|\\ge\\frac{b}{q^{\\gamma}}.$$\nProve que existe uma constante $C$ tal que, para todo inteiro $N\\ge 1$, o conjunto\n$$X_N=\\{m\\alpha-\\lfloor m\\alpha\\rfloor,m\\in\\mathbb{Z},0\\le m\\le CN^{\\gamma}\\}$$\né tal que, para todo $x\\in[0,1]$ existe $y\\in X_N$ com $|x-y|<1/N$.",
+          "orig_lang": "pt"
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "problems": [
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 1,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Find all functions $f:\\mathbb{R}\\to\\mathbb{R}$ such that\n$$\\forall x,y\\in\\mathbb{R},\\quad f(x+y^2)=f(x)+f(y)^2.$$",
+          "problem_orig": "Encontre todas as funções $f:\\mathbb{R}\\to\\mathbb{R}$ tais que\n$$\\forall x,y\\in\\mathbb{R},\\quad f(x+y^2)=f(x)+f(y)^2.$$",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 2,
+          "topics": [
+            "Analysis",
+            "Geometry"
+          ],
+          "problem": "Given a line $r\\subset\\mathbb{R}^2$, let $\\rho_r$ be the reflection with respect to $r$ (in particular, $\\rho_r(p)=p$ if and only if $p\\in r$). We say that $r$ is an axis of symmetry of a set $X\\subset\\mathbb{R}^2$ if $\\rho_r(X)=X$.\n\nLet $f:\\mathbb{R}\\to\\mathbb{R}$ be a continuous function whose graph has two distinct axes of symmetry. Prove that the limit\n$$\\lim_{x\\to+\\infty}\\frac{f(x)}{x}$$\nexists and is finite.",
+          "problem_orig": "Dada uma reta $r\\subset\\mathbb{R}^2$, seja $\\rho_r$ a reflexão em relação a $r$ (em particular, $\\rho_r(p)=p$ se e somente se $p\\in r$). Dizemos que $r$ é eixo de simetria de um conjunto $X\\subset\\mathbb{R}^2$ se $\\rho_r(X)=X$.\n\nSeja $f:\\mathbb{R}\\to\\mathbb{R}$ uma função contínua cujo gráfico admite dois eixos de simetria distintos. Prove que o limite\n$$\\lim_{x\\to+\\infty}\\frac{f(x)}{x}$$\nexiste e é finito.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 3,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Show that, for every $b>0$, we have\n$$I(b)=\\int_1^{\\infty}\\frac{\\sqrt{u+b}}{u^2+b}\\,du>\\frac{\\pi}{2}.$$",
+          "problem_orig": "Mostre que, para todo $b>0$, temos\n$$I(b)=\\int_1^{\\infty}\\frac{\\sqrt{u+b}}{u^2+b}\\,du>\\frac{\\pi}{2}.$$",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 4,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Let $Q$ be a real orthogonal $n\\times n$ matrix (that is, we have $QQ^T=Q^TQ=I$). Let $P$ be an $n\\times n$ permutation matrix (that is, the entries of $P$ are equal to $0$ or $1$, with exactly one entry equal to $1$ per row or per column).\n\nProve that the two conditions below are equivalent:\n\n(a) There exist upper triangular matrices $U_0$ and $U_1$ with\n$$Q=U_0PU_1.$$\n\n(b) There exist lower triangular matrices $L_0$ and $L_1$ with\n$$Q=L_0PL_1.$$",
+          "problem_orig": "Seja $Q$ uma matriz real ortogonal $n\\times n$ (ou seja, temos $QQ^T=Q^TQ=I$). Seja $P$ uma matriz de permutação $n\\times n$ (ou seja, as entradas de $P$ são iguais a $0$ ou $1$, com exatamente uma entrada igual a $1$ por linha ou por coluna).\n\nProve que as duas condições abaixo são equivalentes:\n\n(a) Existem matrizes triangulares superiores $U_0$ e $U_1$ com\n$$Q=U_0PU_1.$$\n\n(b) Existem matrizes triangulares inferiores $L_0$ e $L_1$ com\n$$Q=L_0PL_1.$$",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 5,
+          "topics": [
+            "Analysis",
+            "Combinatorics"
+          ],
+          "problem": "Thor and Loki play the following game: Thor chooses an integer $n_1\\ge 1$, Loki chooses $n_2>n_1$, Thor chooses $n_3>n_2$, and so on. Let\n$$X=\\bigcup_{j\\in\\mathbb{N}^*}\\left([n_{2j-1},n_{2j})\\cap\\mathbb{Z}\\right);$$\n$$s=\\sum_{n\\in X}\\frac{1}{n^2}.$$\nThor wins if $s$ is rational and Loki wins if $s$ is irrational.\n\nDetermine who has a winning strategy.",
+          "problem_orig": "Thor e Loki jogam o seguinte jogo: Thor escolhe um inteiro $n_1\\ge 1$, Loki escolhe $n_2>n_1$, Thor escolhe $n_3>n_2$, e assim por diante. Sejam\n$$X=\\bigcup_{j\\in\\mathbb{N}^*}\\left([n_{2j-1},n_{2j})\\cap\\mathbb{Z}\\right);$$\n$$s=\\sum_{n\\in X}\\frac{1}{n^2}.$$\nThor ganha se $s$ é racional e Loki ganha se $s$ é irracional.\n\nDetermine quem tem estratégia para ganhar.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 6,
+          "topics": [
+            "Algebra",
+            "Analysis"
+          ],
+          "problem": "Let $n\\ge 1$. Let $A(z)$ and $B(z)$ be polynomials with real coefficients of degrees $n+1$ and $n$, respectively. Let $\\{a_i\\}_{i=1}^{n+1}$ and $\\{b_j\\}_{j=1}^{n}$ be the roots of $A$ and $B$, respectively. Suppose that the $a_i$'s and the $b_j$'s are all real and that\n$$a_1<b_1<a_2<b_2<\\ldots<a_n<b_n<a_{n+1}.$$\nShow that one of the functions $E(z)=A(z)-iB(z)$ or $E(z)=A(z)+iB(z)$ satisfies the inequality\n$$|E(x-iy)|<|E(x+iy)|$$\nfor all $x,y\\in\\mathbb{R}$ with $y>0$.",
+          "problem_orig": "Seja $n\\ge 1$. Sejam $A(z)$ e $B(z)$ polinômios de coeficientes reais de graus $n+1$ e $n$, respectivamente. Sejam $\\{a_i\\}_{i=1}^{n+1}$ e $\\{b_j\\}_{j=1}^{n}$ as raízes de $A$ e $B$, respectivamente. Suponha que os $a_i$’s e os $b_j$’s sejam todos reais e que valha\n$$a_1<b_1<a_2<b_2<\\ldots<a_n<b_n<a_{n+1}.$$\nMostre que uma das funções $E(z)=A(z)-iB(z)$ ou $E(z)=A(z)+iB(z)$ satisfaz a desigualdade\n$$|E(x-iy)|<|E(x+iy)|$$\npara quaisquer $x,y\\in\\mathbb{R}$ com $y>0$.",
+          "orig_lang": "pt"
         }
       ]
     },
@@ -178,6 +1188,153 @@
             "Combinatorics"
           ],
           "problem": "Let's consider words over the alphabet $\\{a,b\\}$ to be sequences of $a$ and $b$ with finite length. We say $u \\leq v$ if $u$ is a subword of $v$ if we can get $u$ by erasing some letters of $v$ (for example $aba \\leq abbab$). We say that $u$ differentiates the words $x$ and $y$ if $u \\leq x$ but $u \\not\\leq y$ or vice versa.\n\nLet $m$ and $l$ be positive integers. We say that two words are $m$-equivalent if there does not exist some $u$ with length at most $m$ that differentiates $x$ and $y$.\n\na) Show that, if $2m \\leq l$, there exists two distinct words with length $l$ that are $m$-equivalent.\nb) Show that, if $2m > l$, any two distinct words with length $l$ aren't $m$-equivalent."
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "problems": [
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 1,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Let $GL_2(\\mathbb{R})$ be the set of invertible $2\\times 2$ matrices with real entries. Determine all pairs of positive integers $(m,n)$ with the following property: if $A,B\\in GL_2(\\mathbb{R})$ are such that $A\\cdot B^m=B^m\\cdot A$ and $A\\cdot B^n=B^n\\cdot A$, then $A$ and $B$ commute, i.e., $AB=BA$.",
+          "problem_orig": "Seja $GL_2(\\mathbb{R})$ o conjunto das matrizes $2\\times 2$ inversíveis com elementos reais. Determine todos os pares de inteiros positivos $(m,n)$ com a seguinte propriedade: se $A,B\\in GL_2(\\mathbb{R})$ são tais que $A\\cdot B^m=B^m\\cdot A$ e $A\\cdot B^n=B^n\\cdot A$, então $A$ e $B$ comutam, i.e., $AB=BA$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 2,
+          "topics": [
+            "Combinatorics"
+          ],
+          "problem": "Let $k$ be a positive integer and consider a tree $T$ with $k$ edges. Let $K$ be an infinite complete graph and consider any colouring of the edges of $K$. Suppose that, for every infinite subset $S\\subset V(K)$, there exists a vertex $v$ of $S$ such that infinitely many colours are used on the edges of $K[S]$ incident to $v$. Show that $K$ contains a copy of $T$ with all edges of different colours.\n\nRemark: A tree is a connected graph without cycles. A graph $K$ is complete if it has vertex set $V(K)$ and any two distinct vertices of $V(K)$ form an edge of $K$. Finally, $K[S]$ denotes the subgraph induced by the vertex set $S$, i.e., the graph consisting of all the edges of $K$ that connect two vertices of $S$.",
+          "problem_orig": "Seja $k$ um inteiro positivo e considere uma árvore $T$ com $k$ arestas. Seja $K$ um grafo completo infinito e considere uma coloração qualquer das arestas de $K$. Suponha que, para todo subconjunto infinito $S\\subset V(K)$, existe um vértice $v$ de $S$ tal que uma quantidade infinita de cores é usada nas arestas de $K[S]$ incidentes a $v$. Mostre que $K$ contém uma cópia de $T$ com todas as arestas de cores diferentes.\n\nObservação: Uma árvore é um grafo conexo sem ciclos. Um grafo $K$ é completo se tem conjunto de vértices $V(K)$ e dois vértices distintos quaisquer de $V(K)$ formam uma aresta de $K$. Finalmente, $K[S]$ denota o subgrafo induzido pelo conjunto de vértices $S$, i.e., o grafo constituído por todas as arestas de $K$ que conectam dois vértices de $S$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 3,
+          "topics": [
+            "Algebra",
+            "Analysis"
+          ],
+          "problem": "Let $f(x,y)$ be a polynomial in two real variables such that the polynomials $\\frac{\\partial f}{\\partial x}(x,y)$ and $\\frac{\\partial f}{\\partial y}(x,y)$ are divisible by $x^2+y^2-1$. Prove that there exist a polynomial $g(x,y)$ and a constant $c$ such that\n$$f(x,y)=g(x,y)(x^2+y^2-1)^2+c.$$",
+          "problem_orig": "Seja $f(x,y)$ um polinômio em duas variáveis reais tal que os polinômios $\\frac{\\partial f}{\\partial x}(x,y)$ e $\\frac{\\partial f}{\\partial y}(x,y)$ são divisíveis por $x^2+y^2-1$. Prove que existem um polinômio $g(x,y)$ e uma constante $c$ tais que\n$$f(x,y)=g(x,y)(x^2+y^2-1)^2+c.$$",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 4,
+          "topics": [
+            "Algebra",
+            "Analysis"
+          ],
+          "problem": "Given a positive integer $n$, determine the maximum value of\n$$x_1^3+x_2^3+\\ldots+x_n^3$$\nfor $x_j$, with $1\\le j\\le n$, real numbers satisfying $x_1+x_2+\\ldots+x_n=0$ and $x_1^2+x_2^2+\\ldots+x_n^2=1$.",
+          "problem_orig": "Dado $n$ inteiro positivo determine o valor máximo de\n$$x_1^3+x_2^3+\\ldots+x_n^3$$\npara $x_j$, com $1\\le j\\le n$, números reais satisfazendo $x_1+x_2+\\ldots+x_n=0$ e $x_1^2+x_2^2+\\ldots+x_n^2=1$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 5,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Let $\\mathbb{R}^+$ be the set of positive real numbers and $f:\\mathbb{R}^+\\to\\mathbb{R}^+$ an infinitely differentiable function such that:\n\n1. For every positive integer $k$ and every positive real $x$, $f^{(k)}(x)>0$. ($f^{(k)}$ denotes, as usual, the $k$-th derivative.)\n\n2. For every positive integer $m$, $f(m)$ is a positive integer.\n\nProve that for every positive integer $n$, $f(n)\\ge 2^{n-1}$.",
+          "problem_orig": "Sejam $\\mathbb{R}^+$ o conjunto dos números reais positivos e $f:\\mathbb{R}^+\\to\\mathbb{R}^+$ uma função infinitamente diferenciável tal que:\n\n1. Para todo $k$ inteiro positivo e para todo real positivo $x$, $f^{(k)}(x)>0$. ($f^{(k)}$ representa como de costume a $k$-ésima derivada).\n\n2. Para todo $m$ inteiro positivo, $f(m)$ é inteiro positivo.\n\nProve que para todo inteiro positivo $n$, $f(n)\\ge 2^{n-1}$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 6,
+          "topics": [
+            "Combinatorics",
+            "Geometry"
+          ],
+          "problem": "Consider $4n$ points in the plane, no three collinear. Using these points as vertices, we can form $\\binom{4n}{3}$ triangles. Show that there exists a point $X$ of the plane that belongs to the interior of at least $2n^3$ of these triangles.",
+          "problem_orig": "Considere $4n$ pontos no plano, sem três colineares. Utilizando esses pontos como vértices, podemos formar $\\binom{4n}{3}$ triângulos. Mostre que existe um ponto $X$ do plano que pertence ao interior de pelo menos $2n^3$ desses triângulos.",
+          "orig_lang": "pt"
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "problems": [
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 1,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Let $I$ and $0$ be the identity and zero square matrices, both of size $2019$. Is there a square matrix $A$ with rational entries and size $2019$ such that:\n\n(a) $A^3+6A^2-2I=0$?\n\n(b) $A^4+6A^3-2I=0$?",
+          "problem_orig": "Sejam $I$ e $0$ as matrizes quadradas identidade e nula, ambas de tamanho $2019$. Existe uma matriz quadrada $A$ com entradas racionais e tamanho $2019$ tal que:\n\n(a) $A^3+6A^2-2I=0$?\n\n(b) $A^4+6A^3-2I=0$?",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 2,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Let $\\exp^{[0]}:\\mathbb{R}\\to\\mathbb{R}$ be given by $\\exp^{[0]}(x)=x$, $\\forall x\\in\\mathbb{R}$, and define recursively, for each positive integer $n$, the functions $\\exp^{[n]}:\\mathbb{R}\\to\\mathbb{R}$ by\n$$\\exp^{[n]}(x)=e^{\\exp^{[n-1]}(x)},\\quad\\forall x\\in\\mathbb{R},$$\nwhere $e$ denotes Euler's number. Let also $\\log^{[0]}:\\mathbb{R}\\to\\mathbb{R}$ be given by $\\log^{[0]}(x)=x$, $\\forall x\\in\\mathbb{R}$, and define recursively, for each positive integer $n$, the functions $\\log^{[n]}:(\\exp^{[n-1]}(0),+\\infty)\\to\\mathbb{R}$ by\n$$\\log^{[n]}(x)=\\log(\\log^{[n-1]}(x)),\\quad\\forall x\\in(\\exp^{[n-1]}(0),+\\infty),$$\nwhere $\\log$ is the natural logarithm. In other words: $\\exp^{[n]}$ denotes the composition of the exponential function $n$ times, and $\\log^{[n]}$ denotes the composition of the logarithm function $n$ times, where the composition can be made.\n\nProve that there exists a continuous increasing function $f:(0,+\\infty)\\to\\mathbb{R}$ such that for every $n\\in\\mathbb{N}$ we have:\n$$\\left\\{\\begin{array}{l}\\displaystyle\\lim_{x\\to+\\infty}\\frac{f(x)}{\\exp^{[n]}(\\log^{[n]}(x)+1)}=+\\infty\\\\[2ex]\\displaystyle\\lim_{x\\to+\\infty}\\frac{f(x)}{\\exp^{[n+1]}(\\log^{[n]}(x)-1)}=0.\\end{array}\\right.$$",
+          "problem_orig": "Seja $\\exp^{[0]}:\\mathbb{R}\\to\\mathbb{R}$ dada por $\\exp^{[0]}(x)=x$, $\\forall x\\in\\mathbb{R}$, e defina recursivamente, para cada inteiro positivo $n$, as funções $\\exp^{[n]}:\\mathbb{R}\\to\\mathbb{R}$ por\n$$\\exp^{[n]}(x)=e^{\\exp^{[n-1]}(x)},\\quad\\forall x\\in\\mathbb{R},$$\nonde $e$ representa o número de Euler. Seja também $\\log^{[0]}:\\mathbb{R}\\to\\mathbb{R}$ dada por $\\log^{[0]}(x)=x$, $\\forall x\\in\\mathbb{R}$, e defina recursivamente, para cada inteiro positivo $n$, as funções $\\log^{[n]}:(\\exp^{[n-1]}(0),+\\infty)\\to\\mathbb{R}$ por\n$$\\log^{[n]}(x)=\\log(\\log^{[n-1]}(x)),\\quad\\forall x\\in(\\exp^{[n-1]}(0),+\\infty),$$\nonde $\\log$ é o logaritmo natural. Em outras palavras: $\\exp^{[n]}$ representa a composição da função exponencial $n$ vezes, e $\\log^{[n]}$ representa a composição da função logaritmo $n$ vezes, onde a composição puder ser feita.\n\nProve que existe uma função contínua e crescente $f:(0,+\\infty)\\to\\mathbb{R}$ tal que para todo $n\\in\\mathbb{N}$ temos:\n$$\\left\\{\\begin{array}{l}\\displaystyle\\lim_{x\\to+\\infty}\\frac{f(x)}{\\exp^{[n]}(\\log^{[n]}(x)+1)}=+\\infty\\\\[2ex]\\displaystyle\\lim_{x\\to+\\infty}\\frac{f(x)}{\\exp^{[n+1]}(\\log^{[n]}(x)-1)}=0.\\end{array}\\right.$$",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Day 1",
+          "number": 3,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Positive reals $a$, $b$, $c$ are given. Prove that the system of equations\n$$\\left\\{\\begin{array}{l}2x+y+z=\\sqrt{c^2+z^2}+\\sqrt{c^2+y^2}\\\\ x+2y+z=\\sqrt{b^2+x^2}+\\sqrt{b^2+z^2}\\\\ x+y+2z=\\sqrt{a^2+x^2}+\\sqrt{a^2+y^2}\\end{array}\\right.$$\nhas exactly one real solution $(x,y,z)$ with $x,y,z\\ge 0$.",
+          "problem_orig": "São dados reais positivos $a$, $b$, $c$. Prove que o sistema de equações\n$$\\left\\{\\begin{array}{l}2x+y+z=\\sqrt{c^2+z^2}+\\sqrt{c^2+y^2}\\\\ x+2y+z=\\sqrt{b^2+x^2}+\\sqrt{b^2+z^2}\\\\ x+y+2z=\\sqrt{a^2+x^2}+\\sqrt{a^2+y^2}\\end{array}\\right.$$\npossui exatamente uma solução real $(x,y,z)$ com $x,y,z\\ge 0$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 4,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Determine all functions $f:\\mathbb{R}\\to\\mathbb{R}$ such that for all $x,y\\in\\mathbb{R}$\n$$f(xf(y)+f(x))+f(y^2)=f(x)+yf(x+y).$$",
+          "problem_orig": "Determine todas as funções $f:\\mathbb{R}\\to\\mathbb{R}$ tais que para quaisquer $x,y\\in\\mathbb{R}$ vale que\n$$f(xf(y)+f(x))+f(y^2)=f(x)+yf(x+y).$$",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 5,
+          "topics": [
+            "Number Theory",
+            "Analysis"
+          ],
+          "problem": "Let $M,k$ be positive integers. Let $X_{M,k}$ be the set of numbers of the form $p_1^{\\alpha_1}p_2^{\\alpha_2}\\cdots p_r^{\\alpha_r}$ where $p_1,p_2,\\ldots,p_r$ are primes such that $M\\le p_1<p_2<\\cdots<p_r$ and $\\alpha_1,\\alpha_2,\\ldots,\\alpha_r$ are integers greater than or equal to $k$. Prove that there exist positive reals $c(M,k)$ and $\\beta(M,k)$ such that\n$$\\lim_{n\\to\\infty}\\frac{|X_{M,k}\\cap\\{0,1,\\ldots,n\\}|}{n^{\\beta(M,k)}}=c(M,k),$$\nand determine the value of $\\beta(M,k)$.",
+          "problem_orig": "Sejam $M,k$ inteiros positivos. Seja $X_{M,k}$ o conjunto dos números da forma $p_1^{\\alpha_1}p_2^{\\alpha_2}\\cdots p_r^{\\alpha_r}$ onde $p_1,p_2,\\ldots,p_r$ são primos tais que $M\\le p_1<p_2<\\cdots<p_r$ e $\\alpha_1,\\alpha_2,\\ldots,\\alpha_r$ são inteiros maiores ou iguais a $k$. Prove que existem reais positivos $c(M,k)$ e $\\beta(M,k)$ tais que\n$$\\lim_{n\\to\\infty}\\frac{|X_{M,k}\\cap\\{0,1,\\ldots,n\\}|}{n^{\\beta(M,k)}}=c(M,k),$$\ne determine o valor de $\\beta(M,k)$.",
+          "orig_lang": "pt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Day 2",
+          "number": 6,
+          "topics": [
+            "Combinatorics",
+            "Probability"
+          ],
+          "problem": "In a secret Santa draw, suppose that nobody draws themselves. We say that the secret Santa is \"rigged\" if there are two people A and B such that A drew B and B drew A. For each positive integer $n$, let $f(n)$ be the number of secret Santa draws with $n$ people that are not \"rigged\", i.e., $f(n)$ is the number of permutations $\\sigma$ of $\\{1,2,\\ldots,n\\}$ such that:\n\n• $\\sigma(i)\\ne i$ for all $i=1,2,\\ldots,n$;\n\n• there are no $1\\le i<j\\le n$ such that $\\sigma(i)=j$ and $\\sigma(j)=i$.\n\nDetermine the limit\n$$\\lim_{n\\to+\\infty}\\frac{f(n)}{n!}.$$",
+          "problem_orig": "Em um amigo oculto, suponha que ninguém tira a si mesmo. Dizemos que o amigo oculto tem “marmelada” se existirem duas pessoas A e B tais que A tirou B e B tirou A. Para cada inteiro positivo $n$, seja $f(n)$ o número de amigos ocultos com $n$ pessoas onde não há “marmelada”, i.e. $f(n)$ é igual ao número de permutações $\\sigma$ de $\\{1,2,\\ldots,n\\}$ tais que:\n\n• $\\sigma(i)\\ne i$ para todo $i=1,2,\\ldots,n$;\n\n• não existem $1\\le i<j\\le n$ tais que $\\sigma(i)=j$ e $\\sigma(j)=i$.\n\nDetermine o limite\n$$\\lim_{n\\to+\\infty}\\frac{f(n)}{n!}.$$",
+          "orig_lang": "pt"
         }
       ]
     },
