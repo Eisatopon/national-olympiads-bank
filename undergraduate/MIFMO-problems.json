@@ -1,0 +1,781 @@
+{
+  "competition": "Mathematical Competition for Students of Vilnius University (MIFMO)",
+  "source_archive": "https://www4352.vu.lt/matematikos-olimpiados/mifmo/",
+  "publication_basis": "Official papers of the organisers. No original-source badges.",
+  "coverage_note": "2006–2008 and 2010–2026, 86 problems, 1 figure; official Vilnius University papers (English in 2006–2008 and from 2014; 2010–2013 in Lithuanian, stored with the original; 2013 with the organisers' English version). No 2009 paper in the archive. No source checks.",
+  "years": [
+    {
+      "year": 2006,
+      "problems": [
+        {
+          "number": 1,
+          "topics": [
+            "Combinatorics"
+          ],
+          "problem": "Let $n$ be a positive integer exceeding 1. How many permutations $\\{a_1, a_2, \\cdots, a_n\\}$ of $\\{1, 2, \\cdots, n\\}$ are there which maximize the value of the sum\n$$|a_2-a_1|+|a_3-a_2|+\\cdots+|a_{i+1}-a_i|+\\cdots+|a_n-a_{n-1}|$$\nover all permutations? What is the value of this maximum sum?"
+        },
+        {
+          "number": 2,
+          "topics": [
+            "Algebra",
+            "Combinatorics"
+          ],
+          "problem": "How many $n\\times n$ invertible matrices $A$ are there for which all the entries of both $A$ and $A^{-1}$ are either 0 or 1?"
+        },
+        {
+          "number": 3,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Let $a$ be a nonzero real and $u$ and $v$ be real 3-vectors. Solve the equation\n$$2ax+(v\\times x)+u=0$$\nfor the vector $x$."
+        },
+        {
+          "number": 4,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Prove that\n$$\\int_0^1 x^x\\,dx=1-\\frac{1}{2^2}+\\frac{1}{3^3}-\\frac{1}{4^4}+\\frac{1}{5^5}+\\cdots.$$"
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "problems": [
+        {
+          "number": 1,
+          "topics": [
+            "Number Theory"
+          ],
+          "problem": "Find all non-empty finite sets $S$ of positive integers such that if $m, n\\in S$, then $(m+n)/\\gcd(m,n)\\in S$."
+        },
+        {
+          "number": 2,
+          "topics": [
+            "Combinatorics"
+          ],
+          "problem": "Suppose that a $6\\times 6$ square grid of unit squares (chessboard) is tiled by $1\\times 2$ rectangles (dominoes). Prove that it can be decomposed into two rectangles, tiled by disjoint subsets of the dominoes. Is the same thing true for an $8\\times 8$ array?"
+        },
+        {
+          "number": 3,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "$A$ is a subset of a finite group $G$, and $A$ contains more than one half of the elements of $G$. Prove that each element of $G$ is the product of two elements of $A$."
+        },
+        {
+          "number": 4,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Prove that the integral\n$$\\int_0^\\infty\\frac{\\sin^2 x}{\\pi^2-x^2}\\,dx$$\nexists and evaluate it."
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "problems": [
+        {
+          "number": 1,
+          "topics": [
+            "Number Theory"
+          ],
+          "problem": "Let $n$ be a positive integer. Find\n$$\\prod_{\\substack{1\\leq x\\leq n\\\\ (x,n)=1}}x\\pmod n.$$"
+        },
+        {
+          "number": 2,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Let $a_1, a_2, \\ldots, a_n, b_1, b_2, \\ldots, b_n$ be positive real numbers such that $a_1<a_2<\\ldots<a_n$, $b_1<b_2<\\ldots<b_n$ and\n$$\\begin{gathered}a_1+a_2+\\ldots+a_n=b_1+b_2+\\ldots+b_n,\\\\ a_1^2+a_2^2+\\ldots+a_n^2=b_1^2+b_2^2+\\ldots+b_n^2,\\\\ \\cdots\\cdots\\cdots\\\\ a_1^n+a_2^n+\\ldots+a_n^n=b_1^n+b_2^n+\\ldots+b_n^n.\\end{gathered}$$\nShow that $a_k=b_k$ for every $k=1, 2, \\ldots, n$."
+        },
+        {
+          "number": 3,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Find all positive integers $n$ such that there exists a continuous function $f:\\mathbb{R}\\to\\mathbb{R}$ which is exactly $n$-to-one (i.e. for every $y\\in\\mathbb{R}$ the set $f^{-1}(y)$ has exactly $n$ elements)."
+        },
+        {
+          "number": 4,
+          "topics": [
+            "Number Theory"
+          ],
+          "problem": "For a positive real number $\\alpha$, define\n$$S(\\alpha)=\\{[n\\alpha]: n=1, 2, 3, \\ldots\\}.$$\nProve that $\\{1, 2, 3, \\ldots\\}$ cannot be expressed by the disjoint union of three sets $S(\\alpha)$, $S(\\beta)$ and $S(\\gamma)$."
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "problems": [
+        {
+          "day": 1,
+          "paper_label": "Junior group (semesters 1–3)",
+          "number": 1,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "A matrix $A$ has the following property: there is a positive integer $n$ such that the power $A^n=4A^3+3A^2+2A+\\mathbb{I}$ ($\\mathbb{I}$ is the identity matrix). Prove that $A$ is a nonsingular matrix.",
+          "problem_orig": "Matrica $A$ turi savybę: yra natūralus skaičius $n$, kad matricos laipsnis $A^n=4A^3+3A^2+2A+\\mathbb{I}$ ($\\mathbb{I}$ – vienetinė matrica). Įrodykite, kad $A$ yra neišsigimusi matrica.",
+          "orig_lang": "lt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Junior group (semesters 1–3)",
+          "number": 2,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Let $a, b, c, d$ be positive real numbers, $a>b$. Prove that the function $f(x)=ca^x-db^x$ takes any value $y\\in\\mathbb{R}$ at most 2 times.",
+          "problem_orig": "Tegul $a, b, c, d$ – teigiami realūs skaičiai, $a>b$. Įrodykite, kad funkcija $f(x)=ca^x-db^x$ bet kurią reikšmę $y\\in\\mathbb{R}$ įgyja ne daugiau kaip 2 kartus.",
+          "orig_lang": "lt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Junior group (semesters 1–3)",
+          "number": 3,
+          "topics": [
+            "Number Theory"
+          ],
+          "problem": "The number $N=p_1p_2\\ldots p_n$ is equal to the product of the first $n\\geq 2$ primes $p_j$, $1\\leq j\\leq n$. Prove that neither $N+1$ nor $N-1$ is the square of a positive integer.",
+          "problem_orig": "Skaičius $N=p_1p_2\\ldots p_n$ yra lygus pirmų $n\\geq 2$ pirminių skaičių $p_j$, $1\\leq j\\leq n$, sandaugai. Įrodykite, kad nei $N+1$, nei $N-1$ nėra natūralaus skaičiaus kvadratas.",
+          "orig_lang": "lt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Junior group (semesters 1–3)",
+          "number": 4,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "A sequence $a_n$ is defined by the equality $a_{n+2}=3a_{n+1}-2a_n$; moreover, the first terms $a_2>a_1$ are positive integers. Prove that $a_{2010}\\geq 2^{2009}$.",
+          "problem_orig": "Seka $a_n$ apibrėžta lygybe $a_{n+2}=3a_{n+1}-2a_n$, be to, pirmi nariai $a_2>a_1$ yra natūralieji skaičiai. Įrodykite, kad $a_{2010}\\geq 2^{2009}$.",
+          "orig_lang": "lt"
+        },
+        {
+          "day": 1,
+          "paper_label": "Junior group (semesters 1–3)",
+          "number": 5,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "We shall call a function $f:\\mathbb{R}\\to\\mathbb{R}$ sufficiently terrible if at every point $x\\in\\mathbb{R}$ it takes a finite real value $y=f(x)$, but in every open interval of the real line the function takes arbitrarily large values. Construct an example of a sufficiently terrible function.",
+          "problem_orig": "Funkciją $f:\\mathbb{R}\\to\\mathbb{R}$ vadinsime pakankamai baisia, jeigu kiekviename taške $x\\in\\mathbb{R}$ ji įgyja baigtinę realią reikšmę $y=f(x)$, tačiau bet kuriame realių skaičių tiesės atvirame intervale funkcija įgyja neaprėžtai dideles reikšmes. Sukonstruokite pakankamai baisios funkcijos pavyzdį.",
+          "orig_lang": "lt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Senior group (semesters 4–8)",
+          "number": 1,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "The charming student Monika would like to find out whether the series\n$$\\sum_{n=2}^{\\infty}\\frac{1}{n\\ln n}$$\nconverges. Could anyone help the student Monika?",
+          "problem_orig": "Žavioji studentė Monika norėtų sužinoti, ar konverguoja eilutė\n$$\\sum_{n=2}^{\\infty}\\frac{1}{n\\ln n}.$$\nAr kas nors galėtų padėti studentei Monikai?",
+          "orig_lang": "lt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Senior group (semesters 4–8)",
+          "number": 2,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Matrices $A$ and $B$ are similar if there exists a nonsingular matrix $T$ such that $B=TAT^{-1}$. Determine whether the matrices\n$$A=\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix},\\qquad B=\\begin{pmatrix}-1&1\\\\-2&1\\end{pmatrix}$$\nare similar.",
+          "problem_orig": "Matricos $A$ ir $B$ yra panašios, jei egzistuoja neišsigimusi matrica $T$, tokia kad $B=TAT^{-1}$. Nustatykite, ar matricos\n$$A=\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix},\\qquad B=\\begin{pmatrix}-1&1\\\\-2&1\\end{pmatrix}$$\nyra panašios.",
+          "orig_lang": "lt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Senior group (semesters 4–8)",
+          "number": 3,
+          "topics": [
+            "Number Theory"
+          ],
+          "problem": "Find all pairs $(m, n)$ of positive integers which satisfy the inequality\n$$\\left|\\sqrt2-\\frac mn\\right|<\\frac{1}{n^3}.$$",
+          "problem_orig": "Raskite visas natūralių skaičių poras $(m, n)$, kurios tenkina nelygybę\n$$\\left|\\sqrt2-\\frac mn\\right|<\\frac{1}{n^3}.$$",
+          "orig_lang": "lt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Senior group (semesters 4–8)",
+          "number": 4,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "We shall call a function $f:\\mathbb{R}\\to\\mathbb{R}$ sufficiently terrible if at every point $x\\in\\mathbb{R}$ it takes a finite real value $y=f(x)$, but in every open interval of the real line the function takes arbitrarily large values. Construct an example of a sufficiently terrible function.",
+          "problem_orig": "Funkciją $f:\\mathbb{R}\\to\\mathbb{R}$ vadinsime pakankamai baisia, jeigu kiekviename taške $x\\in\\mathbb{R}$ ji įgyja baigtinę realią reikšmę $y=f(x)$, tačiau bet kuriame realių skaičių tiesės atvirame intervale funkcija įgyja neaprėžtai dideles reikšmes. Sukonstruokite pakankamai baisios funkcijos pavyzdį.",
+          "orig_lang": "lt"
+        },
+        {
+          "day": 2,
+          "paper_label": "Senior group (semesters 4–8)",
+          "number": 5,
+          "topics": [
+            "Combinatorics"
+          ],
+          "problem": "The legendary super-mathematician cat Micius calls a collection of sets\n$$A_1, A_2, \\ldots, A_n$$\ndear to the heart if each of these sets has 3 elements and any two of them, say $A_i$ and $A_j$, $i\\neq j$, have exactly one common element.\na) Find such a collection of $n=7$ sets in which $A_1\\cap A_2\\cap\\cdots\\cap A_7=\\varnothing$.\nb) Micius thinks that in every collection of $n\\geq 8$ sets that is dear to the heart there always exists an element which belongs to all the sets $A_k$, $1\\leq k\\leq n$. Is Micius right? Prove it.",
+          "problem_orig": "Legendinis katinas super-matematikas Micius aibių rinkinį\n$$A_1, A_2, \\ldots, A_n$$\nvadina mielu širdžiai, jei kiekviena iš tų aibių turi po 3 elementus ir bet kurios dvi iš jų, sakykim, $A_i$ ir $A_j$, $i\\neq j$, turi lygiai vieną bendrą elementą.\na) Raskite tokį rinkinį iš $n=7$ aibių, kuriame $A_1\\cap A_2\\cap\\cdots\\cap A_7=\\varnothing$.\nb) Micius mano, kad visuose mieluose širdžiai rinkiniuose iš $n\\geq 8$ aibių visada egzistuoja elementas, kuris priklauso visoms aibėms $A_k$, $1\\leq k\\leq n$. Ar Micius teisus? Įrodykite.",
+          "orig_lang": "lt"
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "problems": [
+        {
+          "number": 1,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "The charming student Monika was given the $2\\times 2$ matrix\n$$A=\\begin{pmatrix}3&-1\\\\1&-1\\end{pmatrix}.$$\nThe strict algebra lecturer told her to find all $2\\times 2$ matrices $B$ which commute with $A$, that is, $A\\cdot B=B\\cdot A$. Can you help the student Monika?",
+          "problem_orig": "Žaviajai studentei Monikai buvo duota $2\\times 2$ matrica\n$$A=\\begin{pmatrix}3&-1\\\\1&-1\\end{pmatrix}.$$\nGriežtasis MIF algebros dėstytojas liepė rasti visas tokias $2\\times 2$ matricas $B$, kurios komutuoja su $A$, tai yra, $A\\cdot B=B\\cdot A$. Ar galite pagelbėti studentei Monikai?",
+          "orig_lang": "lt"
+        },
+        {
+          "number": 2,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Two continuous functions $f(x)$ and $g(x)$, defined on the set of real numbers, have the property that $f(g(x))=g(f(x))$ for all $x\\in\\mathbb{R}$. It is known that the equation $f(x)=g(x)$ has no real solutions. Prove that then the equation $f(f(x))=g(g(x))$ has no real solutions either.",
+          "problem_orig": "Dvi tolydžios funkcijos $f(x)$ ir $g(x)$, apibrėžtos realiųjų skaičių aibėje, turi savybę, kad $f(g(x))=g(f(x))$ visiems $x\\in\\mathbb{R}$. Yra žinoma, kad lygtis $f(x)=g(x)$ neturi realiųjų sprendinių. Įrodykite, kad tada ir lygtis $f(f(x))=g(g(x))$ neturi realiųjų sprendinių.",
+          "orig_lang": "lt"
+        },
+        {
+          "number": 3,
+          "topics": [
+            "Geometry",
+            "Algebra"
+          ],
+          "problem": "The vertices of an equilateral triangle $ABC$ lie on the plane curve\n$$x^3+3xy+y^3=1.$$\nFind the coordinates of the vertices of the triangle $ABC$ and compute its area.",
+          "problem_orig": "Lygiakraščio trikampio $ABC$ viršūnės guli ant plokštumos kreivės\n$$x^3+3xy+y^3=1.$$\nRaskite trikampio $ABC$ viršūnių koordinates ir suskaičiuokite plotą.",
+          "orig_lang": "lt"
+        },
+        {
+          "number": 4,
+          "topics": [
+            "Number Theory"
+          ],
+          "problem": "For any positive real number $\\alpha\\in\\mathbb{R}$, $\\alpha>0$, the cat Micius defines the set\n$$S(\\alpha)=\\{[n\\alpha]: n=1, 2, 3, \\ldots\\},$$\nwhere $[x]$ denotes the integer part of the number $x\\in\\mathbb{R}$. The cat Micius conjectured that the union of three such disjoint sets $S(\\alpha)$, $S(\\beta)$ and $S(\\gamma)$ can never be equal to the whole set $\\mathbb{N}$ of positive integers:\n$$\\mathbb{N}=\\{1, 2, 3, 4, \\ldots\\}.$$\nProve the conjecture of the cat Micius.",
+          "problem_orig": "Katinas Micius bet kuriam teigiamam realiam skaičiui $\\alpha\\in\\mathbb{R}$, $\\alpha>0$ apibrėžia aibę\n$$S(\\alpha)=\\{[n\\alpha]: n=1, 2, 3, \\ldots\\},$$\nkur $[x]$ žymi skaičiaus $x\\in\\mathbb{R}$ sveikąją dalį. Katinas Micius iškėlė hipotezę, kad trijų tokių nesikertančių aibių $S(\\alpha)$, $S(\\beta)$ ir $S(\\gamma)$ sąjunga niekada negali būti lygi visai natūraliųjų skaičių aibei $\\mathbb{N}$:\n$$\\mathbb{N}=\\{1, 2, 3, 4, \\ldots\\}.$$\nĮrodykite katino Miciaus hipotezę.",
+          "orig_lang": "lt"
+        }
+      ]
+    },
+    {
+      "year": 2012,
+      "problems": [
+        {
+          "number": 1,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "The charming student Monika wondered whether there exists a $2\\times 2$ matrix $B$ with integer entries such that\n$$B^2=\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}?$$",
+          "problem_orig": "Žaviajai studentei Monikai parūpo, ar egzistuoja tokia $2\\times 2$ matrica $B$ su sveikais koeficientais, kad\n$$B^2=\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}?$$",
+          "orig_lang": "lt"
+        },
+        {
+          "number": 2,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "The cat Micius defined a sequence $\\varepsilon(n)$ of real numbers which satisfies the identity\n$$e=\\left(1+\\frac1n\\right)^{n+\\varepsilon(n)}$$\n(the number $e=2.718\\ldots$). The cat Micius asks you to prove that the sequence $\\varepsilon(n)$ converges and to compute its limit\n$$\\lim_{n\\to\\infty}\\varepsilon(n).$$",
+          "problem_orig": "Katinas Micius apibrėžė realiųjų skaičių seką $\\varepsilon(n)$, kuri tenkina tapatybę\n$$e=\\left(1+\\frac1n\\right)^{n+\\varepsilon(n)}$$\n(skaičius $e=2.718\\ldots$). Katinas Micius prašo įrodyti, kad seka $\\varepsilon(n)$ konverguoja ir suskaičiuoti jos ribą\n$$\\lim_{n\\to\\infty}\\varepsilon(n).$$",
+          "orig_lang": "lt"
+        },
+        {
+          "number": 3,
+          "topics": [
+            "Number Theory"
+          ],
+          "problem": "For which numbers $n\\in\\mathbb{Z}$ do there exist a number $k\\in\\mathbb{N}$ and a sequence $(\\varepsilon_j)_{j=1}^k$ with terms $\\varepsilon_j\\in\\{-1, 1\\}$ such that\n$$n=\\sum_{j=1}^k\\varepsilon_j\\cdot j^2?$$",
+          "problem_orig": "Kuriems skaičiams $n\\in\\mathbb{Z}$ egzistuoja toks skaičius $k\\in\\mathbb{N}$ ir tokia seka $(\\varepsilon_j)_{j=1}^k$ su nariais $\\varepsilon_j\\in\\{-1, 1\\}$, kad\n$$n=\\sum_{j=1}^k\\varepsilon_j\\cdot j^2?$$",
+          "orig_lang": "lt"
+        },
+        {
+          "number": 4,
+          "topics": [
+            "Number Theory"
+          ],
+          "problem": "The diligent student Simona says that for any triple of integers $a, b, c\\in\\mathbb{Z}$ there always exists a positive integer $n\\in\\mathbb{N}$ such that the expression\n$$n^3+an^2+bn+c$$\nis not the square of any integer. Prove the claim of the diligent student Simona.",
+          "problem_orig": "Stropioji studentė Simona sako, kad bet kuriam sveikųjų skaičių trejetui $a, b, c\\in\\mathbb{Z}$, visada egzistuoja toks natūralus skaičius $n\\in\\mathbb{N}$, kad reiškinys\n$$n^3+an^2+bn+c$$\nnėra jokio sveikojo skaičiaus kvadratas. Įrodykite stropiosios studentės Simonos teiginį.",
+          "orig_lang": "lt"
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "problems": [
+        {
+          "number": 1,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Evaluate the integral\n$$\\int_0^\\pi\\frac{x\\sin x}{1+\\cos^2 x}\\,dx.$$",
+          "problem_orig": "Čiakui Norisui pavyko suintegruoti integralą\n$$\\int_0^\\pi\\frac{x\\sin x}{1+\\cos^2 x}\\,dx.$$\nSuintegruokite Čiako Noriso integralą.",
+          "orig_lang": "lt"
+        },
+        {
+          "number": 2,
+          "topics": [
+            "Algebra",
+            "Analysis"
+          ],
+          "problem": "A polynomial $p(x)\\in\\mathbb{R}[x]$ is called positive if $p(y)>0$ for each $y\\in\\mathbb{R}$. Suppose that $p(x)\\in\\mathbb{R}[x]$ is positive. Prove that the polynomials\n$$p(x)-p'(x)+\\frac{p''(x)}{2!}-\\frac{p'''(x)}{3!}+\\cdots$$\nand\n$$p(x)+p'(x)+p''(x)+p'''(x)+\\cdots$$\nare both positive.",
+          "problem_orig": "Stropioji studentė Simona daugianarį $p(x)\\in\\mathbb{R}[x]$ vadina teigiamu, jeigu daugianario reikšmė $p(y)>0$ visiems skaičiams $y\\in\\mathbb{R}$. Tarkime, kad $p(x)\\in\\mathbb{R}[x]$ yra teigiamas daugianaris. Įrodykite, kad daugianariai\n$$p(x)-p'(x)+\\frac{p''(x)}{2!}-\\frac{p'''(x)}{3!}+\\cdots$$\nir\n$$p(x)+p'(x)+p''(x)+p'''(x)+\\cdots$$\ntaip pat abu yra teigiami.",
+          "orig_lang": "lt"
+        },
+        {
+          "number": 3,
+          "topics": [
+            "Combinatorics"
+          ],
+          "problem": "Define a selfish set to be a set which has its own cardinality (number of elements) as an element. Find, with proof, the number of subsets of $\\{1, 2, \\ldots, n\\}$ which are minimal selfish sets, that is, selfish sets none of whose proper subsets is selfish.",
+          "problem_orig": "Baigtinė aibė $A$, sudaryta iš $n$ elementų, yra vadinama savanaudiškąja, jeigu patsai aibės elementų skaičius $n$ yra aibės $A$ elementas. Savanaudiškoji aibė $A$ yra minimali, jeigu joks tikrinis jos poibis $B\\subsetneq A$ nėra savanaudiškoji aibė. Žavioji studentė Monika nori apskaičiuoti, kiek aibės $\\{1, 2, \\ldots, n\\}$ poibių $A$ yra minimalios savanaudiškosios aibės. Raskite tokių aibių skaičių, o savo atsakymą pagrįskite.",
+          "orig_lang": "lt"
+        },
+        {
+          "number": 4,
+          "topics": [
+            "Number Theory",
+            "Algebra"
+          ],
+          "problem": "For each positive integer $n$, let $d_n$ denote the greatest common divisor of the four entries of the matrix\n$$\\begin{pmatrix}3&2\\\\4&3\\end{pmatrix}^n+\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}.$$\n(For example, $d_1=\\gcd(4, 2, 4, 4)=2$.) Prove that $\\lim_{n\\to\\infty}d_n=\\infty$.",
+          "problem_orig": "Kiekvienam skaičiui $n\\in\\mathbb{N}$, katinas super-matematikas Micius nagrinėja matricos\n$$\\begin{pmatrix}3&2\\\\4&3\\end{pmatrix}^n+\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}$$\nelementų didžiausiąjį bendrąjį daliklį, kurį Micius žymi $d_n$. Pavyzdžiui,\n$$d_1=\\gcd(4, 2, 4, 4)=2.$$\nĮrodykite, kad\n$$\\lim_{n\\to\\infty}d_n=\\infty.$$",
+          "orig_lang": "lt"
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "problems": [
+        {
+          "number": 1,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Find all real $y$ for which the equation $x^2+x\\sin(\\pi y)+2\\cos(\\pi y)=0$ has two roots of the form $x_1=\\sin z$ and $x_2=\\cos z$, where $z=z(y)\\in[0, 1]$."
+        },
+        {
+          "number": 2,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Suppose $a_0>a_1>a_2>a_3>\\ldots$ is a decreasing sequence of positive numbers satisfying $\\sum_{k=0}^\\infty a_k=1$. Is there a constant $C$ for which the inequality\n$$(n+1)^2\\sum_{k=n}^\\infty a_k^3\\leqslant C$$\nholds for each integer $n\\geqslant 0$? If so, find the smallest such constant."
+        },
+        {
+          "number": 3,
+          "topics": [
+            "Number Theory"
+          ],
+          "problem": "Let $a\\geqslant 2$ and $b$ be two integers. Prove that the sequence $a^{n^{2014}}+b$, $n=1, 2, 3, \\ldots$, contains infinitely many composite numbers. (An integer $n\\geqslant 2$ is called composite if it is not a prime number.)"
+        },
+        {
+          "number": 4,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Let $S$ be a nonempty set, and let $*$ be an operation which to any $a, b\\in S$ assigns some element $a*b\\in S$ and satisfies the associativity property $(a*b)*c=a*(b*c)$ for all $a, b, c\\in S$. Assume that for each $a\\in S$ there is a unique $b=b(a)\\in S$ satisfying $a*b*a=a$.\na) Prove that $S$ contains an idempotent. (An element $e\\in S$ is called idempotent if $e*e=e$.)\nb) Prove that $S$ contains a unique idempotent."
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "problems": [
+        {
+          "number": 1,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Let $A$ be the set of all real numbers that can be written as $n-\\sqrt[3]{m}$ with some $m, n\\in\\mathbb{Z}$.\na) Is $\\sqrt2$ an element of the set $A$?\nb) Is $\\sqrt2$ a limit point of the set $A$?"
+        },
+        {
+          "number": 2,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Find the value of the integral\n$$\\int_{\\pi/6}^{\\pi/3}\\frac{\\cos x\\,dx}{\\cos x+2\\sin x}.$$"
+        },
+        {
+          "number": 3,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Find all functions $f:\\mathbb{R}^+\\to\\mathbb{R}^+$ satisfying\n$$f(f(f(x)))+5f(f(x))+2f(x)=8x$$\nfor each $x\\in\\mathbb{R}^+$. (Here, $\\mathbb{R}^+$ is the set of all nonnegative real numbers.)"
+        },
+        {
+          "number": 4,
+          "topics": [
+            "Number Theory"
+          ],
+          "problem": "Let $n$ be a positive integer.\na) Prove that there exists a positive integer $m$ divisible by $n$ whose decimal expansion contains only digits from the set $\\{0, 1, 8, 9\\}$.\nb) Prove that such an integer $m$ as in part a) can be chosen in the interval $[n, n^4]$."
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "problems": [
+        {
+          "number": 1,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Let $S$ be the set of all real numbers $x$ satisfying $x^4+36\\leqslant 13x^2$. Find the largest and the smallest values of $x^3-3x$ when $x\\in S$."
+        },
+        {
+          "number": 2,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Prove that for every matrix $A\\in M_2(\\mathbb{R})$ there exist two matrices $B, C\\in M_2(\\mathbb{R})$ such that\n$$A=B^3+C^3.$$\n(Here, $M_2(\\mathbb{R})$ denotes the set of $2\\times 2$ matrices with real coefficients.)"
+        },
+        {
+          "number": 3,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Let\n$$P(x)=x^{2016}+a_1x^{2015}+a_2x^{2014}+\\cdots+a_{2015}x+a_{2016}$$\nbe a polynomial of degree 2016 whose coefficients $a_j$ belong to the set $\\{-1, 1\\}$ for each $j=1, 2, \\ldots, 2016$. Prove that $P$ has less than 2016 distinct real roots."
+        },
+        {
+          "number": 4,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Find the value of the limit\n$$\\lim_{n\\to\\infty}\\sum_{i=0}^n\\sum_{j=0}^n\\frac{1}{(i+j+1)\\,i!\\,j!}.$$"
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "problems": [
+        {
+          "number": 1,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Let $R$ be the region consisting of all the points $(x, y)$ in the Cartesian plane $\\mathbb{R}^2$ satisfying two inequalities $|x|-y^2\\leqslant 1$ and $|y|\\leqslant 1$. Find the area of $R$."
+        },
+        {
+          "number": 2,
+          "topics": [
+            "Number Theory"
+          ],
+          "problem": "Find all prime numbers in the infinite sequence of integers\n$$101,\\ 10101,\\ 1010101,\\ 101010101,\\ldots.$$"
+        },
+        {
+          "number": 3,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Let $n\\geqslant 2$ be a fixed positive integer. Find all positive integers $k$ with the property that the $k$th derivative $f^{(k)}(x)$ of an arbitrary infinitely many times differentiable function $f:\\mathbb{R}\\to\\mathbb{R}$ with at least $n$ distinct zeros in the interval $[0, 1]$ (namely, $f(a_1)=f(a_2)=\\cdots=f(a_n)=0$ for some $a_1<a_2<\\cdots<a_n\\in[0, 1]$) has at least one zero in the interval $[0, 1]$."
+        },
+        {
+          "number": 4,
+          "topics": [
+            "Number Theory"
+          ],
+          "problem": "Find all pairs of positive integers $(m, n)$ satisfying\n$$m^{n^m}=n^{m^n}.$$"
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "problems": [
+        {
+          "number": 1,
+          "topics": [
+            "Combinatorics"
+          ],
+          "problem": "Is it possible to place the integers from 1 to 10 in the unshaded boxes of the table (see the figure) in such a way that the four sums of numbers in two rows of four boxes and in two columns of three boxes\na) are all equal to 20?\nb) are all equal to 16?\n\nhttps://raw.githubusercontent.com/Eisatopon/national-olympiads-bank/main/images/mifmo_2018_p1_fig.png"
+        },
+        {
+          "number": 2,
+          "topics": [
+            "Number Theory"
+          ],
+          "problem": "Is it true that for each positive integer $n$ there exists a positive integer $m$ such that $n\\mid m$ and the sum of the digits of $m$ equals $n$?"
+        },
+        {
+          "number": 3,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Find all pairs of positive integers $(m, n)$ for which there exists a polynomial with real coefficients $P(x, y)$ satisfying the following four conditions\n(1) $\\deg_x P=m$,\n(2) $\\deg_y P=n$,\n(3) $P(x, y)>0$ for all $(x, y)\\in\\mathbb{R}^2$,\n(4) $\\inf_{(x, y)\\in\\mathbb{R}^2}P(x, y)=0$\nor prove that there are no such pairs $(m, n)$."
+        },
+        {
+          "number": 4,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Let $f:\\mathbb{R}\\to\\mathbb{R}$ be a non-decreasing function satisfying $f(1)>2$ and $f(2)<3$. Prove that $f(x)=x+1$ for some $x\\in(1, 2)$."
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "problems": [
+        {
+          "number": 1,
+          "topics": [
+            "Number Theory",
+            "Algebra"
+          ],
+          "problem": "Show that there are infinitely many pairs of irrational numbers $(a, b)$ such that\n$$\\frac{2a+3b+2019(ab)^3}{(ab+1)^2}\\in\\mathbb{Q}.$$"
+        },
+        {
+          "number": 2,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Prove that there exist $3\\times 3$ matrices $A$ and $B$ such that $ABAB=0$ and $BABA\\neq 0$."
+        },
+        {
+          "number": 3,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Let $S$ be the set $\\{2^k: k\\in\\mathbb{Z}\\}$ and let $f:[1, \\infty)\\to(0, \\infty)$ be a continuous function with the following property: for each $a\\in S$ the equation $f(x)=ax^2$ has a solution in $x\\in[1, \\infty)$.\na) Prove that for each $a>0$ there exist infinitely many $x>1$ satisfying $f(x)=ax^2$.\nb) Is there a function $f$ as described above which is increasing in $[1, \\infty)$?"
+        },
+        {
+          "number": 4,
+          "topics": [
+            "Combinatorics"
+          ],
+          "problem": "A group of Facebook contains 2019 members. Some of them are friends. Anybody can send a message to any of its friends. Suppose Angela and Theresa have the largest and the smallest number of friends respectively (any other member of the group has less friends than Angela and more friends than Theresa). Let $N$ be the sum of the friends of Angela and Theresa (joint friends are counted twice). Donald and Vladimir are also members of the group, but they are not friends. Find the smallest possible $N$ such that Donald can always send a message to Vladimir so that at most 3 other members of the group will be able to read it during its transfer."
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "problems": [
+        {
+          "number": 1,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Let $r$ be a fixed positive number, and let $\\mathcal{D}_r$ be a class of functions $f:[0, +\\infty)\\to\\mathbb{R}$ which are continuous in $[0, +\\infty)$ and satisfy\n$$\\lim_{x\\to 0+}\\frac{f(x)}{x^r}=0.$$\nFind all positive numbers $t$ such that for every $f\\in\\mathcal{D}_r$ the quotient\n$$\\frac{f(x)-f(0)}{x^t}$$\ntends to a finite limit as $x\\to 0+$."
+        },
+        {
+          "number": 2,
+          "topics": [
+            "Combinatorics"
+          ],
+          "problem": "Call an ordered triplet of sets $(A, B, C)$ nice if\n$$|A\\cap B|=|B\\cap C|=|C\\cap A|=2$$\nand $A\\cap B\\cap C=\\emptyset$. How many ordered triplets $(A, B, C)$ of subsets of the set $\\{1, 2, \\ldots, 10\\}$ are nice?\n(Here, $|S|$ denotes the number of elements of $S$.)"
+        },
+        {
+          "number": 3,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Let $a_n$, $n=1, 2, 3, \\ldots$, be a sequence of real numbers satisfying $a_1=1$ and\n$$a_{n+1}(a_n^2-3)+4a_n=\\sqrt3(a_n^2+1)$$\nfor $n=1, 2, 3, \\ldots$. Find $a_{50}$."
+        },
+        {
+          "number": 4,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Do there exist two nonconstant polynomials with real coefficients $P$ and $Q$ satisfying\n$$P(x)^5+P(x)^4=Q(x)^{11}+2Q(x)^{10}$$\nfor all real $x$?"
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "problems": [
+        {
+          "number": 1,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Does there exist an uncountable set of real numbers $S$ such that\n$$|s_1+\\cdots+s_n|<10$$\nfor every $n\\in\\mathbb{N}$ and every finite subset $\\{s_1, \\ldots, s_n\\}$ of $S$?"
+        },
+        {
+          "number": 2,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Find all functions $f:\\mathbb{Z}\\to\\mathbb{Z}$ satisfying\n$$f(x+y)=f(x)+f(y)+2xy$$\nfor $x, y\\in\\mathbb{Z}$ and $f(100)=1000$."
+        },
+        {
+          "number": 3,
+          "topics": [
+            "Algebra",
+            "Combinatorics"
+          ],
+          "problem": "Alex and Sveta play a game in which they take turns filling entries of an initially empty table with 2020 rows and 2021 columns. Alex plays first. At each turn, a player chooses a number and places it in a vacant entry. Alex can only choose numbers of the form $a\\sqrt2$, with $a\\in\\mathbb{Z}$, while Sveta can only choose rational numbers. The game ends when all the entries are filled. Alex wins if the rank of the resulting matrix is at least 1011, Sveta wins if the rank is at most 1010. Which player has a winning strategy?"
+        },
+        {
+          "number": 4,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Find all continuous functions $f:[1, 8]\\to\\mathbb{R}$ satisfying\n$$10\\int_1^8 f(x)\\,dx-15\\int_1^2 f^2(x^3)\\,dx-30\\int_1^2 f(x^3)\\,dx=38.$$"
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "problems": [
+        {
+          "number": 1,
+          "topics": [
+            "Number Theory"
+          ],
+          "problem": "a) Prove that there exist infinitely many integers $n$ such that $n$, $n+1$ and $n+2$ are each the sum of two squares of integers.\nb) Does there exist an integer $n$ such that each of the numbers $n$, $n+1$, $n+2$ and $n+3$ is the sum of two squares of integers?"
+        },
+        {
+          "number": 2,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Find the value of\n$$\\int_0^\\pi\\cos^{2022}(x)\\cos(100x)\\,dx.$$"
+        },
+        {
+          "number": 3,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Let $f:(\\mathbb{Z}, \\mathbb{Z})\\to\\mathbb{Z}$ be a function satisfying\n$$f(x, x)=f(y, y)$$\nfor all $x, y\\in\\mathbb{Z}$ and\n$$f(x, f(y, z))=f(x, y)+z$$\nfor all $x, y, z\\in\\mathbb{Z}$. (Here, $\\mathbb{Z}$ denotes the set of all integers.)\nFind all possible values of $f(1000, 2022)$."
+        },
+        {
+          "number": 4,
+          "topics": [
+            "Combinatorics"
+          ],
+          "problem": "A subset of a group of students is called an ideal company if\n(i) it contains at least one girl and at least one boy;\n(ii) each boy of this subset likes every girl of this subset;\n(iii) nobody can be added to this subset without violation of rule (ii).\nFind the maximal number of ideal companies in a group of 10 girls and 20 boys."
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "problems": [
+        {
+          "number": 1,
+          "topics": [
+            "Analysis",
+            "Algebra"
+          ],
+          "problem": "Let $m$ and $n$ be two positive integers. Prove that each function $f:\\mathbb{R}\\to\\mathbb{R}$ satisfying $f(x)=f(-x)$ and $f(x)+f(m-x)=n$ for every $x\\in\\mathbb{R}$ is periodic and give an example of such a function which is continuous and not a constant."
+        },
+        {
+          "number": 2,
+          "topics": [
+            "Combinatorics"
+          ],
+          "problem": "You have infinitely many boxes, and you randomly put 3 balls into them. The boxes are labeled $1, 2, 3, \\ldots$. Each ball has probability $\\frac{1}{2^n}$ of being put into box labelled $n$. The balls are placed independently of each other. What is the probability that some box will contain at least 2 balls?"
+        },
+        {
+          "number": 3,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Consider all possible four term sequences of real numbers $x_1, x_2, x_3, x_4$ satisfying the following three conditions:\n(i) $x_3=x_1+x_2$;\n(ii) $x_4=x_3+x_2$;\n(iii) there exist real numbers $a, b, c$ such that $\\cos(x_i)=ai^2+bi+c$ for $i=1, 2, 3, 4$.\nDetermine the maximal value of\n$$\\cos(x_1)-\\cos(x_4).$$"
+        },
+        {
+          "number": 4,
+          "topics": [
+            "Number Theory"
+          ],
+          "problem": "For any integers $a$ and $b$ let $S(a, b)$ be the infinite set of integers of the form $n^2+an+b$, where $n$ runs through all integers. Find the largest positive integer $m$ for which there exist $m$ pairs of positive integers $(a_i, b_i)$, $i=1, \\ldots, m$, such that the $m$ sets $S(a_i, b_i)$, $i=1, \\ldots, m$, are pairwise disjoint, namely, $S(a_i, b_i)\\cap S(a_j, b_j)=\\emptyset$ whenever $1\\leqslant i<j\\leqslant m$."
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "problems": [
+        {
+          "number": 1,
+          "topics": [
+            "Combinatorics"
+          ],
+          "problem": "As a monkey was carrying three coconuts to the top of a multistory building, one of the nuts fell to the ground from the 16th floor and crashed. The monkey decided to determine the lowest floor (from the first to 16th) for the nut to crash when dropped to the ground. The monkey still has two coconuts. Any of those two can be dropped from any of the floors, and then picked up and used again for a new trial if it did not crash. Is it true that at most five trials are enough for the monkey to determine the lowest floor from which a coconut crashes?"
+        },
+        {
+          "number": 2,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Let $n>m$ be positive integers. Suppose that a complex number $z_0$, with $|z_0|=1$, is a root of the polynomial $z^n-z^m+1$. Prove that $z_0$ is a root of unity, i.e., there exists a positive integer $N$ such that $z_0^N=1$."
+        },
+        {
+          "number": 3,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Find all functions $f:(0, +\\infty)\\to(0, +\\infty)$ satisfying\n$$f^2(x)\\geqslant f(x+y)(f(x)+y)$$\nfor all $x, y>0$."
+        },
+        {
+          "number": 4,
+          "topics": [
+            "Number Theory"
+          ],
+          "problem": "Do there exist positive integers $a_1\\leqslant a_2\\leqslant\\ldots\\leqslant a_{101}$ such that\n$$a_1a_2\\ldots a_{101}=\\sum_{1\\leqslant i<j\\leqslant 101}\\operatorname{lcm}(a_i, a_j),$$\nwhere $\\operatorname{lcm}(a, b)$ stands for the least common multiple of positive integers $a$ and $b$?"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "problems": [
+        {
+          "number": 1,
+          "topics": [
+            "Combinatorics"
+          ],
+          "problem": "There are 20 clubs in a football league of some country. It turned out that after 19 rounds, when any two clubs played one game between themselves, the total number of points collected by all 20 teams is 554. (In football, after a game between two teams is finished, the winner gets 3 points, the loser gets 0 points, while both teams get 1 point each in case their game ends in a draw.)\nFind the minimum number of clubs such that each of them has at least one draw."
+        },
+        {
+          "number": 2,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Let $a$ be a real number. For each integer $m\\geqslant 0$, define a sequence $\\{a_m(j)\\}$, $j=0, 1, 2, \\ldots$, by the conditions\n$$a_m(0)=\\frac{a}{2^m}\\quad\\text{and}\\quad a_m(j+1)=(a_m(j))^2+2a_m(j)\\quad\\text{for}\\quad j=0, 1, 2, \\ldots.$$\nShow that the limit $\\lim_{n\\to\\infty}a_n(n+5)$ exists and find it."
+        },
+        {
+          "number": 3,
+          "topics": [
+            "Number Theory"
+          ],
+          "problem": "A positive integer $n\\geqslant 2$ is called an $m$-powerful number if in the prime factorization of $n$ each prime appears with exponent at least $m$. Find all pairs of integers $(m, k)$, where $m\\geqslant 2$ and $k\\geqslant 3$, for which there exists an increasing arithmetic progression $a_1<a_2<\\cdots<a_k$ consisting of $m$-powerful numbers."
+        },
+        {
+          "number": 4,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Find all polynomials $P$ with real coefficients satisfying $P(0)=1$ and $P(x)P(2x^2)=P(2x^3+x)$ for all $x\\in\\mathbb{R}$."
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "problems": [
+        {
+          "number": 1,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Find the smallest positive integer $k$ with the following property: there exist five distinct integers $m_1, m_2, m_3, m_4, m_5$ such that the polynomial\n$$P(x)=(x-m_1)(x-m_2)(x-m_3)(x-m_4)(x-m_5)$$\nhas exactly $k$ nonzero coefficients."
+        },
+        {
+          "number": 2,
+          "topics": [
+            "Number Theory"
+          ],
+          "problem": "Let $\\mathcal{S}$ be the set of all positive integers that can be written as\n$$\\frac{1}{a_1}+\\frac{2}{a_2}+\\cdots+\\frac{10}{a_{10}},$$\nwhere $a_1, a_2, \\ldots, a_{10}$ are (not necessarily distinct) positive integers.\n(i) Prove that $1\\in\\mathcal{S}$.\n(ii) Prove that $12\\in\\mathcal{S}$.\n(iii) Find the largest element of $\\mathcal{S}$.\n(iv) Find the set $\\mathcal{S}$."
+        },
+        {
+          "number": 3,
+          "topics": [
+            "Analysis"
+          ],
+          "problem": "Show that for each $a>0$ the integral\n$$\\int_0^{\\pi/2}\\frac{(\\cos x)^a}{(\\sin x)^a+(\\cos x)^a}\\,dx$$\nis convergent and find its value."
+        },
+        {
+          "number": 4,
+          "topics": [
+            "Algebra"
+          ],
+          "problem": "Let $A$ and $B$ be $2\\times 2$ matrices with integer entries such that $A$, $A+B$, $A+2B$, $A+3B$, and $A+4B$ are all invertible matrices whose inverses have integer entries. Show that for each $t\\in\\mathbb{Z}$ the matrix $A+tB$ is invertible and that its inverse has integer entries."
+        }
+      ]
+    }
+  ]
+}
